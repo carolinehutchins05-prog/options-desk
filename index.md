@@ -42,51 +42,58 @@ title: Options Desk
 <div class="stack"><span>Python</span><span>pandas</span><span>Black Scholes modeling</span><span>Live option chains</span><span>Jekyll</span><span>GitHub Pages</span></div>
 </section>
 
-<div class="latest-head"><span class="eyebrow">Latest daily run</span><span class="meta">Live Verdict, 2026-11-30</span></div>
+<div class="latest-head"><span class="eyebrow">Latest daily run</span><span class="meta">Premarket Plan, 2026-12-01</span></div>
 
 <div class="report" markdown="1">
 
-# Calls and Puts Verdict, November 30, 2026
-Live chain grading 10:37 to 11:20 AM ET. Read only research.
+# Premarket Calls and Puts, December 1, 2026
+Provisional plan on last night's closing chains. The 10:00 AM run confirms on live quotes.
 
-- Unusual Whales not reached this run.
-- **SPY** $733.05 vs its 200 day $733.34. Still under, so no Core call clears. Tactical tier only.
+## Today's Catalysts
+- **SPY** closed $732.92 vs its 200 day $731.27, premarket $735.46. Core calls are open again.
+- **RBRK** beat but trades down 15.7% premarket. **NIO** beat, down 4.5%. **CPRT** reported, down 4.1%.
+- **MRVL**, **CRDO**, **MDB**, **OKTA** report after the close.
+- ISM Manufacturing and JOLTS at 10 AM, payrolls Friday. No new entry before ISM prints.
 
 ## Best Available
-Tactical tier. Trend puts lose on average in the backtest, so keep these small and short.
+Tactical tier, closing marks. The backtest showed trend puts lose on average, so puts stay small and short.
 
-## IWM PUT: Best Available, Tactical
-- Why: small caps flat while SPY and QQQ rally, into ISM (Dec 1) and jobs (Dec 4).
-- Trend: $273.70, 1.2% under its 50 day $276.93, RSI 50.
-- Contract: Jan 15 $275 put, mark $8.70, delta 0.49, IV 22.5%
-- Liquidity: Spread 0.9%, open interest 32,298, volume today 181, volume to OI 0.01
-- Plan: Jan 15 expiry, sell within about 3 to 5 trading days, or at +50% ($13.05), stop at 50% down ($4.35). Entry only if IWM loses $272.50.
+## AMZN CALL: Best Available, Tactical
+- Why: best liquid call on the board, no dated catalyst.
+- Trend: premarket $255.36, right on its 50 day $255.27, RSI 51.
+- Contract: Jan 15 $260 call, mark $12.93, delta 0.54, IV 33.1%
+- Liquidity: Spread 1.9%, open interest 19,623, volume 2,215, volume to OI 0.11
+- Plan: Jan 15 expiry, sell within about 3 to 5 trading days, or at +50% ($19.39), stop at 50% down ($6.46). Enter only if it holds the 50 day.
 
-<aside class="oc" aria-label="IWM contract detail"><div class="oc-title">IWM $275 put, Jan 15, 46 days left, stock $273.70</div><div class="oc-facts"><div><span>Cost to buy</span><b>$870</b></div><div><span>Most you can lose</span><b>$870</b></div><div><span>Each $1 the stock moves</span><b>about $49</b></div><div><span>Breakeven at expiry</span><b>$266.30 (down 2.7%)</b></div></div><table class="oc-table"><thead><tr><th>Stock moves</th><th>Stock price</th><th>In 1 day</th><th>In 5 days</th></tr></thead><tbody><tr><th scope="row">down 5%</th><td>$260.01</td><td class="up">$824</td><td class="up">$802</td></tr><tr><th scope="row">down 3%</th><td>$265.49</td><td class="up">$451</td><td class="up">$423</td></tr><tr><th scope="row">down 1%</th><td>$270.96</td><td class="up">$131</td><td class="up">$99</td></tr><tr><th scope="row">up 1%</th><td>$276.44</td><td class="dn">($133)</td><td class="dn">($167)</td></tr><tr><th scope="row">up 3%</th><td>$281.91</td><td class="dn">($344)</td><td class="dn">($377)</td></tr><tr><th scope="row">up 5%</th><td>$287.38</td><td class="dn">($507)</td><td class="dn">($536)</td></tr><tr><th scope="row">up 10%</th><td>$301.07</td><td class="dn">($744)</td><td class="dn">($762)</td></tr></tbody></table><p class="oc-plan"><b>Plan per contract</b> Stop at $4.35 costs about ($435). Target at $13.05 makes about $435.</p><p class="oc-foot">Profit or loss for one contract (100 shares), from an options pricing model that holds implied volatility flat and includes time decay. An estimate, not a prediction. Parentheses mean a loss.</p></aside>
+<aside class="oc" aria-label="AMZN contract detail"><div class="oc-title">AMZN $260 call, Jan 15, 45 days left, stock $260.22</div><div class="oc-facts"><div><span>Cost to buy</span><b>$1,293</b></div><div><span>Most you can lose</span><b>$1,293</b></div><div><span>Each $1 the stock moves</span><b>about $54</b></div><div><span>Breakeven at expiry</span><b>$272.93 (up 4.9%)</b></div></div><table class="oc-table"><thead><tr><th>Stock moves</th><th>Stock price</th><th>In 1 day</th><th>In 5 days</th></tr></thead><tbody><tr><th scope="row">down 5%</th><td>$247.21</td><td class="dn">($608)</td><td class="dn">($662)</td></tr><tr><th scope="row">down 3%</th><td>$252.41</td><td class="dn">($398)</td><td class="dn">($456)</td></tr><tr><th scope="row">down 1%</th><td>$257.62</td><td class="dn">($152)</td><td class="dn">($213)</td></tr><tr><th scope="row">up 1%</th><td>$262.82</td><td class="up">$131</td><td class="up">$69</td></tr><tr><th scope="row">up 3%</th><td>$268.03</td><td class="up">$448</td><td class="up">$387</td></tr><tr><th scope="row">up 5%</th><td>$273.23</td><td class="up">$797</td><td class="up">$738</td></tr><tr><th scope="row">up 10%</th><td>$286.24</td><td class="up">$1,793</td><td class="up">$1,744</td></tr></tbody></table><p class="oc-plan"><b>Plan per contract</b> Stop at $6.46 costs about ($647). Target at $19.39 makes about $646.</p><p class="oc-foot">Profit or loss for one contract (100 shares), from an options pricing model that holds implied volatility flat and includes time decay. An estimate, not a prediction. Parentheses mean a loss.</p></aside>
 
-## QQQ PUT: Best Available, Tactical
-- Why: 6.7% under its 50 day, today's 1.2% gain is a bounce inside the downtrend.
-- Trend: $658.77 vs 50 day $705.73, RSI 44.
-- Contract: Dec 31 $655 put, mark $18.85, delta 0.44, IV 28.3%
-- Liquidity: Spread 0.6%, open interest 1,697, volume today 127, volume to OI 0.07
-- Plan: Dec 31 expiry, sell within about 3 to 5 trading days, or at +50% ($28.27), stop at 50% down ($9.42). Entry only after QQQ falls back under $651.
+## NOW PUT: Best Available, Tactical
+- Why: deep downtrend, no dated catalyst.
+- Trend: $90.97 vs falling 50 day $123.10, RSI 30, oversold.
+- Contract: Jan 15 $95 put, mark $8.60, delta 0.56, IV 49.7%
+- Liquidity: Spread 1.2%, open interest 3,409, volume 388, volume to OI 0.11
+- Plan: Jan 15 expiry, sell within about 3 to 5 trading days, or at +50% ($12.90), stop at 50% down ($4.30). Wait for a failed bounce.
 
-<aside class="oc" aria-label="QQQ contract detail"><div class="oc-title">QQQ $655 put, Dec 31, 31 days left, stock $658.77</div><div class="oc-facts"><div><span>Cost to buy</span><b>$1,885</b></div><div><span>Most you can lose</span><b>$1,885</b></div><div><span>Each $1 the stock moves</span><b>about $44</b></div><div><span>Breakeven at expiry</span><b>$636.15 (down 3.4%)</b></div></div><table class="oc-table"><thead><tr><th>Stock moves</th><th>Stock price</th><th>In 1 day</th><th>In 5 days</th></tr></thead><tbody><tr><th scope="row">down 5%</th><td>$625.83</td><td class="up">$1,821</td><td class="up">$1,717</td></tr><tr><th scope="row">down 3%</th><td>$639.01</td><td class="up">$983</td><td class="up">$861</td></tr><tr><th scope="row">down 1%</th><td>$652.18</td><td class="up">$274</td><td class="up">$142</td></tr><tr><th scope="row">up 1%</th><td>$665.36</td><td class="dn">($306)</td><td class="dn">($438)</td></tr><tr><th scope="row">up 3%</th><td>$678.53</td><td class="dn">($763)</td><td class="dn">($887)</td></tr><tr><th scope="row">up 5%</th><td>$691.71</td><td class="dn">($1,112)</td><td class="dn">($1,220)</td></tr><tr><th scope="row">up 10%</th><td>$724.65</td><td class="dn">($1,617)</td><td class="dn">($1,679)</td></tr></tbody></table><p class="oc-plan"><b>Plan per contract</b> Stop at $9.42 costs about ($943). Target at $28.27 makes about $942.</p><p class="oc-foot">Profit or loss for one contract (100 shares), from an options pricing model that holds implied volatility flat and includes time decay. An estimate, not a prediction. Parentheses mean a loss.</p></aside>
+<aside class="oc" aria-label="NOW contract detail"><div class="oc-title">NOW $95 put, Jan 15, 45 days left, stock $90.68</div><div class="oc-facts"><div><span>Cost to buy</span><b>$860</b></div><div><span>Most you can lose</span><b>$860</b></div><div><span>Each $1 the stock moves</span><b>about $56</b></div><div><span>Breakeven at expiry</span><b>$86.40 (down 4.7%)</b></div></div><table class="oc-table"><thead><tr><th>Stock moves</th><th>Stock price</th><th>In 1 day</th><th>In 5 days</th></tr></thead><tbody><tr><th scope="row">down 5%</th><td>$86.15</td><td class="up">$273</td><td class="up">$251</td></tr><tr><th scope="row">down 3%</th><td>$87.96</td><td class="up">$155</td><td class="up">$131</td></tr><tr><th scope="row">down 1%</th><td>$89.77</td><td class="up">$45</td><td class="up">$20</td></tr><tr><th scope="row">up 1%</th><td>$91.59</td><td class="dn">($56)</td><td class="dn">($83)</td></tr><tr><th scope="row">up 3%</th><td>$93.40</td><td class="dn">($150)</td><td class="dn">($178)</td></tr><tr><th scope="row">up 5%</th><td>$95.21</td><td class="dn">($235)</td><td class="dn">($264)</td></tr><tr><th scope="row">up 10%</th><td>$99.75</td><td class="dn">($415)</td><td class="dn">($443)</td></tr></tbody></table><p class="oc-plan"><b>Plan per contract</b> Stop at $4.30 costs about ($430). Target at $12.90 makes about $430.</p><p class="oc-foot">Profit or loss for one contract (100 shares), from an options pricing model that holds implied volatility flat and includes time decay. An estimate, not a prediction. Parentheses mean a loss.</p></aside>
 
-- Third put: **BAC** Jan 15 $49 put, blocked by volume (35 today).
-- Calls: nothing passes the tactical tier. Closest was **KO** Jan 15 $95 call, blocked by spread 4.4% and delta 0.64.
+## QCOM PUT: Best Available, Tactical
+- Why: under its 50 day, chips bouncing premarket.
+- Trend: $172.02 premarket, RSI 51.
+- Contract: Jan 15 $180 put, mark $17.25, delta 0.57, IV 51.1%
+- Liquidity: Spread 3.5%, open interest 5,468, volume 192, volume to OI 0.04
+- Plan: Jan 15 expiry, sell within about 3 to 5 trading days, or at +50% ($25.88), stop at 50% down ($8.62). Wait for the bounce to fail.
 
-## Gapped Past Entry
-- **ZS** up 6.5% to $255.03. Jan 15 $260 call break even 10% away, IV 61%. Dead.
+<aside class="oc" aria-label="QCOM contract detail"><div class="oc-title">QCOM $180 put, Jan 15, 45 days left, stock $170.73</div><div class="oc-facts"><div><span>Cost to buy</span><b>$1,725</b></div><div><span>Most you can lose</span><b>$1,725</b></div><div><span>Each $1 the stock moves</span><b>about $57</b></div><div><span>Breakeven at expiry</span><b>$162.75 (down 4.7%)</b></div></div><table class="oc-table"><thead><tr><th>Stock moves</th><th>Stock price</th><th>In 1 day</th><th>In 5 days</th></tr></thead><tbody><tr><th scope="row">down 5%</th><td>$162.19</td><td class="up">$522</td><td class="up">$479</td></tr><tr><th scope="row">down 3%</th><td>$165.61</td><td class="up">$297</td><td class="up">$251</td></tr><tr><th scope="row">down 1%</th><td>$169.02</td><td class="up">$87</td><td class="up">$38</td></tr><tr><th scope="row">up 1%</th><td>$172.44</td><td class="dn">($108)</td><td class="dn">($160)</td></tr><tr><th scope="row">up 3%</th><td>$175.85</td><td class="dn">($288)</td><td class="dn">($342)</td></tr><tr><th scope="row">up 5%</th><td>$179.27</td><td class="dn">($453)</td><td class="dn">($508)</td></tr><tr><th scope="row">up 10%</th><td>$187.80</td><td class="dn">($804)</td><td class="dn">($860)</td></tr></tbody></table><p class="oc-plan"><b>Plan per contract</b> Stop at $8.62 costs about ($863). Target at $25.88 makes about $863.</p><p class="oc-foot">Profit or loss for one contract (100 shares), from an options pricing model that holds implied volatility flat and includes time decay. An estimate, not a prediction. Parentheses mean a loss.</p></aside>
 
-## Dropped for spread
-- JNJ $280C 10.7%, XLV $183C 12%, XLF $57C 6.1%, XLP $91C 5.9%, KO $97.50C 6.0%, WFC $82.50P 5.3%, PFE $29P 6.9%, SLB $50P 6.7%, XOM $160P 5.5%
+## Rejected, and why
+- **RBRK**: gapping down 15.7% under its 50 day. A put would chase the gap.
+- **NIO**: under a falling 50 day, stock under $5.
+- **CPRT**: print is a down gap, no call into it.
+- **COIN**: far under a falling 50 day, crypto bounce argues against a put.
+- **MRVL**: reports tonight, inside the holding window.
+- **ZS**: trend passes, Jan chain spread 7.6% to 10% on yesterday's live quotes.
+- **TGT** call: volume 63, under the tactical floor of 100.
 
-## Rejected
-- **DKS**: down 6.3% today, chain spread 12%.
-- **ADSK**, **DE**: chains dead (spread 13% to 28%).
-- **PLTR**, **INTC**: Dec 11 puts, spread 13% and 14%, open interest under 1,000.
-
-SPY sits right on its 200 day. A close above $733.34 reopens Core calls.
+SPY reclaimed its 200 day on a chip and crypto led bounce inside a correction. A hot ISM or a MRVL miss would favor the puts.
 
 </div>
