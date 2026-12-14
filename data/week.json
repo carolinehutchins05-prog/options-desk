@@ -1,376 +1,390 @@
 {
-  "week_label": "December 7 to 11, 2026",
-  "summary": "The week turned choppy but held together. Stocks fell again Monday, with the S&P 500 down 1.0% to 7,222.54 and the Nasdaq down 1.5% after Nvidia delayed its quarterly filing and Tesla ended merger talks with SpaceX. They bounced Tuesday as the S&P 500 gained 0.48% to 7,257.08 on a software and cybersecurity rally. Tuesday data was mixed, with the October trade deficit widening to $120.3 billion while third quarter productivity was revised up to 4.9%, and a strong 10 year auction kept the yield near 5%. Earnings so far mostly beat, including Synopsys, Lululemon, AutoZone and AeroVironment, while Toll Brothers missed and fell. The heavy part is still ahead. The Fed decides today at 2:00 PM ET with a quarter point hike about 95% priced, Broadcom and Adobe report tonight, November CPI and Costco come Thursday, and government funding runs out Friday night with the Senate and House still split on a stopgap.",
+  "week_label": "December 14 to 18, 2026",
+  "summary": "Stocks start the week on the back foot after the S&P 500 and Dow each fell about 3% last week and the Nasdaq about 2%, the second worst stretch of 2026, as tech sold off around the Fed. The Fed raised rates a quarter point to 4.00 to 4.25% on December 9 in a 12 to 0 vote, and most officials now see two to three more hikes in 2027. Futures put roughly 76% to 80% odds on another hike in January. November CPI came in at 3.7% year over year with core at 2.9%, and Congress passed a stopgap that keeps the government open through March 19, so data will arrive on schedule. This week brings November PPI Tuesday and retail sales Wednesday, then a crowded Thursday with expected rate hikes from the ECB and Bank of England, Bank of Japan's decision that evening, and earnings from Micron, Nike and Accenture. Oracle opens AI earnings Monday night, and Friday is a quarterly options expiration.",
   "stats": [
     {
       "label": "Fed funds target",
-      "value": "3.75 to 4.00%",
-      "sub": "Decision Wednesday, December 9 at 2:00 PM ET"
+      "value": "4.00 to 4.25%",
+      "sub": "Raised a quarter point December 9. Next decision January"
     },
     {
-      "label": "December hike odds",
-      "value": "About 95%",
-      "sub": "Quarter point to 4.00 to 4.25% per CME FedWatch. About 5% for a half point"
+      "label": "January hike odds",
+      "value": "About 76 to 80%",
+      "sub": "Quarter point hike, per CME FedWatch as cited in weekend previews"
     },
     {
-      "label": "November payrolls",
-      "value": "Minus 6,000",
-      "sub": "Versus about 90,000 expected. Prior two months revised down 78,000. Unemployment 4.0%"
+      "label": "November retail sales",
+      "value": "0.0% consensus",
+      "sub": "Prior 0.2%. Out Wednesday 8:30 AM ET"
     },
     {
-      "label": "November CPI consensus",
-      "value": "3.7% y/y",
-      "sub": "Headline 0.0% to minus 0.1% m/m, core 0.2% m/m and 2.9% y/y. Out Thursday 8:30 AM ET"
+      "label": "November PPI",
+      "value": "(0.1) to (0.2)% m/m",
+      "sub": "Core 0.2% m/m expected. Out Tuesday 8:30 AM ET"
     }
   ],
   "headline": {
-    "kicker": "Today",
-    "title": "Wednesday Dec 9: Fed decision at 2:00 PM ET, then Broadcom and Adobe",
-    "body": "The Fed is expected to raise rates a quarter point to 4.00 to 4.25%, its last decision of the year, with new projections and Chair Warsh's press conference at 2:30 PM. The 10 year yield slipped back just under 5% this morning. The key question is whether the dot plot signals one more hike in 2027 or more, with futures already leaning toward another move in January. Broadcom and Adobe report after the close, and November CPI follows Thursday morning."
+    "kicker": "Biggest day",
+    "title": "Thursday Dec 17: ECB and Bank of England decisions, then Micron and Nike",
+    "body": "The Bank of England (7:00 AM ET) and ECB (8:15 AM ET) are both expected to raise rates a quarter point, with jobless claims, the Philadelphia Fed survey and housing starts out at 8:30 AM. After the close Micron reports with a consensus near $38 per share on about $62 billion of revenue, the biggest single test of AI demand this week, along with Nike. The Bank of Japan's decision lands that night US time, with a hike to 1.50% expected."
   },
   "spotlight": [
     {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "when": "Wed Dec 9, after the close",
-      "eps": "3.75 to 3.89",
-      "rev": "About $34.9B to $35.6B",
-      "watch": "AI chip and custom accelerator revenue, plus the fiscal 2027 AI outlook. It reports hours after the Fed, so guidance will set the tone for chips after Friday's selloff."
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "when": "Mon Dec 14, after the close",
+      "eps": "1.82 to 1.89",
+      "rev": "About $21.3B",
+      "watch": "Cloud growth against its own 65% to 71% guide and remaining performance obligations. It is the first AI infrastructure report after last week's tech selloff."
     },
     {
-      "ticker": "ADBE",
-      "name": "Adobe",
-      "when": "Wed Dec 9, after the close",
-      "eps": "6.09 to 6.46",
-      "rev": "About $6.83B to $6.97B",
-      "watch": "First report under a new chief executive. Watch fiscal 2027 guidance against its own quarter guide of $6.80B to $6.85B and whether AI features are lifting subscription growth."
+      "ticker": "MU",
+      "name": "Micron",
+      "when": "Thu Dec 17, after the close",
+      "eps": "37.96 to 38.29",
+      "rev": "About $61.5B to $62.0B",
+      "watch": "Gross margin outlook and memory pricing for the next quarter. Previews say it carries close to half of the week's earnings weight, so guidance can move all of the chip group."
     },
     {
-      "ticker": "COST",
-      "name": "Costco",
-      "when": "Thu Dec 10, 4:15 PM ET",
-      "eps": "4.91 to 5.02",
-      "rev": "About $74.7B to $76.0B",
-      "watch": "Comparable sales and membership fee growth as a read on the consumer, coming the same day as CPI."
+      "ticker": "NKE",
+      "name": "Nike",
+      "when": "Thu Dec 17, after the close",
+      "eps": "0.36 to 0.38",
+      "rev": "About $11.1B",
+      "watch": "Holiday quarter outlook, China sales and margins. Consensus implies a steep profit drop from 53 cents a year ago, so the turnaround timeline matters more than the beat."
     }
   ],
   "days": [
     {
-      "date": "Dec 7",
+      "date": "Dec 14",
       "key": "mon",
       "label": "Monday",
       "short": "Mon",
       "macro": [
         {
-          "time": "3:00 PM",
-          "name": "Consumer credit (Oct)",
-          "imp": "low",
-          "cons": "About $13B to $14B",
-          "prior": "6.0% annual rate (Sep, revised)",
-          "note": "Consumer credit rose $6.2 billion in October, about half of the roughly $13 billion to $14 billion expected, as credit card balances fell $2.9 billion.",
-          "react": "Little direct market reaction. Falling card balances add to signs of a more cautious consumer after the weak jobs report."
-        },
-        {
           "time": "Times vary",
-          "name": "3 year Treasury note auction",
-          "imp": "low",
+          "name": "Fed speaker: St. Louis Fed President Musalem",
+          "imp": "med",
           "cons": "None",
           "prior": "None",
-          "note": "First of three coupon auctions this week, ahead of the 10 year and 30 year.",
-          "react": "Weak demand would push yields up and weigh on rate sensitive stocks. With the 10 year near 5%, auctions get extra attention."
+          "note": "A live interview, among the first comments since last week's hike and the hawkish dot plot.",
+          "react": "Backing more hikes in early 2027 would firm up January pricing and lift short term yields. Any concern about the weak jobs data would pull them lower and help rate sensitive stocks."
         },
         {
-          "time": "Times vary",
-          "name": "Global: Japan GDP and eurozone GDP revisions (Q3)",
+          "time": "8:30 AM",
+          "name": "Global: Canada CPI (Nov)",
           "imp": "low",
-          "cons": "Not found",
-          "prior": "Not found",
-          "note": "Second estimate of Japan's third quarter growth and the eurozone's third estimate. Released Monday.",
-          "react": "Mostly matters for the yen and euro. Little direct effect on US stocks unless Japan's figure shifts Bank of Japan hike talk."
+          "cons": "(0.4)% m/m",
+          "prior": "0.2% m/m",
+          "note": "Canadian inflation one week after the Bank of Canada decision.",
+          "react": "Mostly matters for the Canadian dollar. Little direct effect on US stocks."
+        },
+        {
+          "time": "9:00 PM",
+          "name": "Global: China industrial production and retail sales (Nov)",
+          "imp": "med",
+          "cons": "Industrial production 4.9% to 5.0%, retail sales 0.7%",
+          "prior": "Industrial production 4.8%",
+          "note": "China's monthly activity data, out Monday evening US time. Fixed asset investment is expected to keep shrinking.",
+          "react": "Soft numbers would weigh on copper, miners and China sensitive names overnight. Firm numbers would support commodities and global cyclicals."
         }
       ],
       "am": [],
       "pm": [
         {
-          "t": "TOL",
-          "n": "Toll Brothers",
-          "eps": "4.86",
-          "actual": "4.11"
+          "t": "ORCL",
+          "n": "Oracle",
+          "eps": "1.82",
+          "star": true
         }
       ]
     },
     {
-      "date": "Dec 8",
+      "date": "Dec 15",
       "key": "tue",
       "label": "Tuesday",
       "short": "Tue",
       "macro": [
         {
           "time": "8:30 AM",
-          "name": "Trade balance (Oct)",
-          "imp": "med",
-          "cons": "Not found",
-          "prior": "$104.5B deficit (Sep, revised)",
-          "note": "The October deficit widened to $120.3 billion from $104.5 billion, one of the largest on record, as imports jumped $24.8 billion while exports rose $9.1 billion. Consensus could not be confirmed.",
-          "react": "A wider deficit trims fourth quarter GDP tracking. It was overshadowed by the Fed and drew little visible market reaction."
+          "name": "Producer Price Index (Nov)",
+          "imp": "high",
+          "cons": "Headline (0.1)% to (0.2)% m/m. Core 0.2% m/m",
+          "prior": "Headline 0.3% m/m",
+          "note": "Wholesale inflation, coming after a softer than expected headline CPI. Lower energy should pull the headline down, so core is the number to watch.",
+          "react": "A core reading of 0.4% or more would back the Fed's hiking path, lift yields and the dollar and weigh on tech. A core of 0.1% or less would cool January hike odds and help bonds, small caps and homebuilders. A negative headline is mostly priced in."
         },
         {
           "time": "8:30 AM",
-          "name": "Productivity and unit labor costs, revised (Q3)",
+          "name": "Empire State manufacturing survey (Dec)",
+          "imp": "med",
+          "cons": "10.3",
+          "prior": "7.8",
+          "note": "The New York Fed's first look at December factory activity.",
+          "react": "A big miss would add to slowdown worries and help bonds. A strong print would support industrials but keep pressure on yields."
+        },
+        {
+          "time": "Times vary",
+          "name": "Fed Vice Chair Bowman testifies to the Senate Banking Committee",
+          "imp": "med",
+          "cons": "None",
+          "prior": "None",
+          "note": "Bowman also gives recorded remarks at a Financial Stability Board event earlier in the day. Testimony on supervision can still touch on the rate outlook.",
+          "react": "Hawkish rate comments would lift short yields. Signals of looser bank rules could help bank stocks."
+        },
+        {
+          "time": "Times vary",
+          "name": "Anthropic IPO lockup ends",
+          "imp": "med",
+          "cons": "None",
+          "prior": "None",
+          "note": "About 303 million Anthropic shares become free to trade as the post IPO lockup ends. One preview says Monday, but most coverage points to Tuesday. The stock is set to join the Nasdaq 100 on December 21 after a seven session rally to a post IPO high.",
+          "react": "Unlocked shares do not have to be sold, but supply risk can cap the stock after a big run. Index inclusion buying later in the week may offset some of it."
+        },
+        {
+          "time": "2:00 AM",
+          "name": "Global: UK unemployment",
           "imp": "low",
-          "cons": "Not found",
-          "prior": "Productivity 3.6%, unit labor costs (0.7)% (preliminary)",
-          "note": "Third quarter productivity was revised up to a 4.9% annual rate from 3.6%, the strongest since 2020, and unit labor costs were revised to a 2.0% decline from a 0.7% decline.",
-          "react": "A friendly inflation signal on paper, since faster productivity eases wage pressure, but it did not change expectations for a Fed hike Wednesday."
-        },
-        {
-          "time": "Times vary",
-          "name": "FOMC meeting begins and 10 year note auction",
-          "imp": "med",
-          "cons": "None",
-          "prior": "None",
-          "note": "The Fed's two day meeting started, with no announcement until Wednesday. The Treasury sold $39 billion of 10 year notes at 4.977%, an auction strategists called strong.",
-          "react": "Solid demand helped steady bonds, with the 10 year yield ending Tuesday near 5.00%. Stocks rose, led by software and cybersecurity."
-        },
-        {
-          "time": "Times vary",
-          "name": "SpaceX IPO lockup ends",
-          "imp": "med",
-          "cons": "None",
-          "prior": "None",
-          "note": "About 797.6 million SpaceX shares, roughly 5.9% of the company, became free to sell after Tuesday's close, the last restricted shares from its June IPO. The stock closed Monday at $128.20, below its $135 IPO price, then rose about 5% Tuesday ahead of the unlock.",
-          "react": "Eligible shares do not have to be sold, but supply risk can weigh on the stock from Wednesday. Tesla ended merger talks with SpaceX on Monday, so that link is off the table."
-        },
-        {
-          "time": "Times vary",
-          "name": "Global: RBA decision and China trade (Nov)",
-          "imp": "med",
-          "cons": "Not found",
-          "prior": "Not found",
-          "note": "The RBA held rates steady with hawkish guidance that inflation will stay above target. China's November exports rose 30.2% from a year earlier and imports jumped 41.8%, leaving a $117.5 billion surplus.",
-          "react": "The Australian dollar still slid despite the hawkish hold. Strong China trade data eased some global demand worries."
+          "cons": "4.6%",
+          "prior": "4.6%",
+          "note": "UK labor data two days before the Bank of England decision.",
+          "react": "A rise in unemployment would trim BoE hike bets and weigh on the pound."
         }
       ],
-      "am": [
-        {
-          "t": "AZO",
-          "n": "AutoZone",
-          "eps": "35.45",
-          "actual": "37.51"
-        },
-        {
-          "t": "GME",
-          "n": "GameStop",
-          "eps": "0.20",
-          "actual": "0.30"
-        }
-      ],
+      "am": [],
       "pm": [
         {
-          "t": "SNPS",
-          "n": "Synopsys",
-          "eps": "3.92",
-          "actual": "4.42"
-        },
-        {
-          "t": "LULU",
-          "n": "Lululemon",
-          "eps": "0.98",
-          "actual": "1.18"
-        },
-        {
-          "t": "CASY",
-          "n": "Casey's",
-          "eps": "5.74",
-          "actual": "5.95"
-        },
-        {
-          "t": "AVAV",
-          "n": "AeroVironment",
-          "eps": "0.43",
-          "actual": "0.89"
+          "t": "HEI",
+          "n": "HEICO",
+          "eps": "1.64"
         }
       ]
     },
     {
-      "date": "Dec 9",
+      "date": "Dec 16",
       "key": "wed",
       "label": "Wednesday",
       "short": "Wed",
       "macro": [
         {
-          "time": "10:00 AM",
-          "name": "Wholesale inventories (Oct)",
-          "imp": "low",
-          "cons": "Not found",
-          "prior": "Not found",
-          "note": "Stock levels at wholesalers, a minor input for GDP.",
-          "react": "Usually ignored on a Fed day."
+          "time": "8:30 AM",
+          "name": "Retail sales (Nov)",
+          "imp": "high",
+          "cons": "0.0% m/m. Ex autos (0.1)%. Control group 0.4%",
+          "prior": "0.2% m/m. Ex autos 0.6%",
+          "note": "The main read on holiday season spending. Lower gas prices drag the headline, so the control group that feeds GDP matters most.",
+          "react": "A strong control group would argue the economy can take more hikes, lifting yields and the dollar and helping consumer cyclicals. A weak print after the negative November payrolls would raise slowdown fears, help bonds and hurt retailers. Flat headline sales are already priced in."
         },
         {
-          "time": "2:00 PM",
-          "name": "FOMC rate decision and projections",
-          "imp": "high",
-          "cons": "Quarter point hike to 4.00 to 4.25%",
-          "prior": "Hold at 3.75 to 4.00% (Oct 28)",
-          "note": "The last decision of the year, with a new dot plot and economic projections. Futures put a quarter point hike near 95%, with about 5% on a half point. UBS expects the median 2027 dot to show one more hike, with risk of two.",
-          "react": "A hike with dots pointing to a pause would likely pull the 2 year yield and the dollar lower and help growth stocks and small caps. Dots showing two or more hikes in 2027 despite the weak jobs data would lift yields and pressure tech. A surprise hold would rally bonds and stocks but could raise questions about inflation."
-        },
-        {
-          "time": "2:30 PM",
-          "name": "Fed Chair Warsh press conference",
-          "imp": "high",
-          "cons": "None",
-          "prior": "None",
-          "note": "Watch how Warsh weighs the negative November payrolls against inflation still near 3.7%, and any comments on the balance sheet.",
-          "react": "Remarks that downplay the jobs miss would read as hawkish and push yields up. Openness to pausing would help rate sensitive sectors like homebuilders and tech."
+          "time": "9:15 AM",
+          "name": "Industrial production (Nov)",
+          "imp": "med",
+          "cons": "0.1%",
+          "prior": "(0.4)%",
+          "note": "Factory, mining and utility output. Capacity utilization is expected near 76.8%.",
+          "react": "Usually a secondary mover. A second straight drop would add to signs of a cooling economy."
         },
         {
           "time": "9:45 AM",
-          "name": "Global: Bank of Canada decision, RBNZ decision and China CPI (Nov)",
+          "name": "S&P Global flash PMIs (Dec)",
           "imp": "med",
-          "cons": "BoC: quarter point hike to 2.75%",
-          "prior": "BoC 2.50%",
-          "note": "The Bank of Canada decides at 9:45 AM ET, with 24 of 30 economists in a Reuters poll expecting a hike. China CPI, already out, rose 0.6% from a year earlier as expected, while producer prices rose 5.3%, slightly above forecast.",
-          "react": "A Canadian hike is mostly priced, so a hold would be the bigger surprise for the Canadian dollar. Firm China producer prices add to global inflation pressure."
+          "cons": "Manufacturing about 54.0, services about 54.5",
+          "prior": "Not found",
+          "note": "Early December read on business activity and price pressures.",
+          "react": "Strong readings with rising price gauges would back more Fed hikes. Weakness would help bonds."
+        },
+        {
+          "time": "10:00 AM",
+          "name": "NAHB homebuilder sentiment (Dec)",
+          "imp": "low",
+          "cons": "25",
+          "prior": "25",
+          "note": "Builder confidence remains deeply depressed with mortgage rates elevated.",
+          "react": "Little market effect, though homebuilders often trade on it. Lennar reports after the close."
+        },
+        {
+          "time": "2:00 AM",
+          "name": "Global: UK CPI (Nov)",
+          "imp": "med",
+          "cons": "3.6% to 3.9% y/y",
+          "prior": "Not found",
+          "note": "UK inflation one day before the Bank of England decision.",
+          "react": "A hot print would lock in a BoE hike and lift the pound and gilt yields."
         }
       ],
       "am": [
         {
-          "t": "CHWY",
-          "n": "Chewy",
-          "eps": "0.29"
+          "t": "JBL",
+          "n": "Jabil",
+          "eps": "3.95"
         }
       ],
       "pm": [
         {
-          "t": "AVGO",
-          "n": "Broadcom",
-          "eps": "3.75",
-          "star": true
-        },
-        {
-          "t": "ADBE",
-          "n": "Adobe",
-          "eps": "6.09",
-          "star": true
+          "t": "LEN",
+          "n": "Lennar",
+          "eps": "1.44"
         }
       ]
     },
     {
-      "date": "Dec 10",
+      "date": "Dec 17",
       "key": "thu",
       "label": "Thursday",
       "short": "Thu",
       "macro": [
         {
-          "time": "8:30 AM",
-          "name": "Consumer Price Index (Nov)",
+          "time": "7:00 AM",
+          "name": "Global: Bank of England decision",
           "imp": "high",
-          "cons": "Headline 0.0% to minus 0.1% m/m, 3.7% y/y. Core 0.2% m/m, 2.9% y/y",
-          "prior": "Headline 0.4% m/m. Core 0.3% m/m",
-          "note": "The first inflation read after the Fed decision. Lower energy prices are expected to hold the headline flat or slightly negative, with some forecasters seeing core at 3.0% y/y, so core is the number to watch.",
-          "react": "A core print of 0.3% or more would undercut any pause signal from the Fed, lifting yields and the dollar and weighing on tech and small caps. A core of 0.1% or less would boost hopes the hiking cycle is ending and help bonds, growth stocks and homebuilders."
+          "cons": "Quarter point hike to 4.25%",
+          "prior": "4.00%",
+          "note": "Markets price close to 90% odds of a hike, though some analysts expect a hold. The vote split is expected to show one dissent.",
+          "react": "A hold would be the surprise and would hit the pound. A hike with hawkish guidance adds to the global push higher in bond yields."
+        },
+        {
+          "time": "8:15 AM",
+          "name": "Global: ECB decision",
+          "imp": "high",
+          "cons": "Quarter point hike, main rate to 2.90%",
+          "prior": "2.65%",
+          "note": "Would be the ECB's third hike this year. Lagarde's press conference follows at 8:45 AM ET.",
+          "react": "A hike is priced, so guidance on further moves drives the euro. A hawkish tone would lift global yields and the euro and weigh on the dollar."
         },
         {
           "time": "8:30 AM",
-          "name": "Initial jobless claims (week ended Dec 5)",
+          "name": "Initial jobless claims (week ended Dec 12)",
           "imp": "med",
-          "cons": "About 191,000 to 192,000",
-          "prior": "181,000",
-          "note": "Weekly filings for unemployment benefits, watched more closely after the negative jobs report.",
-          "react": "A jump above about 220,000 would confirm a cooling job market and help bonds. Another print near 181,000 would suggest Friday's payroll report overstated weakness."
+          "cons": "About 194,000 to 197,000",
+          "prior": "193,000",
+          "note": "Weekly layoff filings, watched closely after the negative November payrolls.",
+          "react": "A jump above about 220,000 would point to a cooling labor market and help bonds. A low print supports the Fed's January hike case."
+        },
+        {
+          "time": "8:30 AM",
+          "name": "Philadelphia Fed manufacturing survey (Dec)",
+          "imp": "med",
+          "cons": "14",
+          "prior": "6.3",
+          "note": "Mid Atlantic factory activity and price gauges.",
+          "react": "A strong reading with rising prices paid would lift yields. A miss would add to slowdown worries."
+        },
+        {
+          "time": "8:30 AM",
+          "name": "Housing starts and building permits (Nov)",
+          "imp": "med",
+          "cons": "Starts 1.253M to 1.260M. Permits 1.315M",
+          "prior": "Starts 1.309M",
+          "note": "New home construction, with pending home sales at 10:00 AM expected up 1.4%.",
+          "react": "Weak starts with rates near 5% would weigh on builders and materials. Usually a modest market mover."
         },
         {
           "time": "Times vary",
-          "name": "30 year Treasury bond auction and federal budget statement",
-          "imp": "med",
-          "cons": "None",
-          "prior": "Not found",
-          "note": "Reopening of the 30 year bond, plus the monthly federal deficit report.",
-          "react": "Weak demand for long bonds with yields near 5% would steepen the curve and hurt rate sensitive stocks. The deficit figure rarely moves markets."
+          "name": "Global: Bank of Japan decision",
+          "imp": "high",
+          "cons": "Hike to 1.50%",
+          "prior": "1.25%",
+          "note": "Announced in Tokyo on Friday, which is Thursday night US time. Japan CPI comes out the same evening.",
+          "react": "A hike is expected. A hold or dovish tone would weaken the yen. A hawkish signal would lift the yen and global bond yields and could pressure carry trades."
         },
         {
-          "time": "Times vary",
-          "name": "Global: Swiss National Bank decision",
+          "time": "2:00 PM",
+          "name": "Global: Banxico decision",
           "imp": "low",
-          "cons": "Not found",
+          "cons": "Hold",
           "prior": "Not found",
-          "note": "The SNB decides, with Chairman Schlegel speaking. Fed officials may speak on policy again from Friday.",
-          "react": "Mostly matters for the franc. Little direct effect on US markets."
+          "note": "Mexico's central bank, widely expected to hold.",
+          "react": "Mostly matters for the peso."
         }
       ],
       "am": [
         {
-          "t": "CIEN",
-          "n": "Ciena",
-          "eps": "1.66"
+          "t": "ACN",
+          "n": "Accenture",
+          "eps": "3.94"
         },
         {
-          "t": "UEC",
-          "n": "Uranium Energy",
-          "eps": "(0.02)"
+          "t": "CTAS",
+          "n": "Cintas",
+          "eps": "1.36"
+        },
+        {
+          "t": "GIS",
+          "n": "General Mills",
+          "eps": "0.94"
         }
       ],
       "pm": [
         {
-          "t": "COST",
-          "n": "Costco",
-          "eps": "4.93"
+          "t": "MU",
+          "n": "Micron",
+          "eps": "38.23",
+          "star": true
         },
         {
-          "t": "RH",
-          "n": "RH",
-          "eps": "0.67"
+          "t": "NKE",
+          "n": "Nike",
+          "eps": "0.37"
         },
         {
-          "t": "PL",
-          "n": "Planet Labs",
-          "eps": "(0.04)"
+          "t": "BB",
+          "n": "BlackBerry",
+          "eps": "0.05"
         }
       ]
     },
     {
-      "date": "Dec 11",
+      "date": "Dec 18",
       "key": "fri",
       "label": "Friday",
       "short": "Fri",
       "macro": [
         {
           "time": "Times vary",
-          "name": "Government funding deadline",
-          "imp": "high",
-          "cons": "None",
-          "prior": "None",
-          "note": "Federal funding runs out at 11:59 PM ET Friday. The Senate postponed a Monday test vote on a stopgap, and the House and Senate plans differ. The House would extend funding to March 19, while the Senate version adds $12.5 billion for air traffic control. Passing anything in time needs agreement from all 100 senators.",
-          "react": "A last minute deal would likely draw little reaction. A shutdown would delay data such as PPI on December 15 and could add modest pressure to stocks and the dollar."
-        },
-        {
-          "time": "Times vary",
-          "name": "Fed speakers: Goolsbee, Cook and Waller",
+          "name": "Quarterly options expiration",
           "imp": "med",
           "cons": "None",
           "prior": "None",
-          "note": "The first Fed comments after the decision and CPI.",
-          "react": "Their read on the jobs miss and inflation will shape 2027 rate expectations. Hawkish tones would lift short yields."
+          "note": "December stock and index options and index futures expire on the third Friday, often called triple witching.",
+          "react": "Expect heavy volume and possible swings near the close as positions roll. Anthropic's Nasdaq 100 inclusion on December 21 adds index rebalancing flows."
         },
         {
-          "time": "Times vary",
-          "name": "Global: UK GDP (Oct)",
+          "time": "10:00 AM",
+          "name": "University of Michigan consumer sentiment, final (Dec)",
+          "imp": "low",
+          "cons": "55.7",
+          "prior": "Not found",
+          "note": "Final December read on consumer mood and inflation expectations.",
+          "react": "Usually a small mover unless inflation expectations shift sharply."
+        },
+        {
+          "time": "8:30 AM",
+          "name": "Current account (Q3)",
           "imp": "low",
           "cons": "Not found",
           "prior": "Not found",
-          "note": "Monthly UK growth figure.",
-          "react": "Mostly matters for the pound and UK stocks."
+          "note": "Quarterly measure of trade and income flows with the rest of the world.",
+          "react": "Rarely moves markets."
         }
       ],
-      "am": [],
+      "am": [
+        {
+          "t": "DRI",
+          "n": "Darden",
+          "eps": "2.25"
+        },
+        {
+          "t": "CCL",
+          "n": "Carnival",
+          "eps": "0.22"
+        }
+      ],
       "pm": []
     }
   ],
   "notes": [
-    "Earnings shows large market cap names and widely traded movers, not every report. EPS figures are consensus estimates from Robinhood data, with reported results added as they come in, and can differ from other sources, since some providers use adjusted and others use reported figures. Spotlight ranges combine Robinhood with public previews.",
-    "Consensus figures come from public week ahead previews and can change. Where sources differ, a range is shown. Figures not confirmed are marked Not found. One preview listed retail sales for Friday, but others place it on December 16, so it is left off. PPI is scheduled for December 15. No ECB, BoE or Bank of Japan decision falls this week.",
+    "Earnings shows large market cap names and widely traded movers, not every report. EPS figures are consensus estimates from Robinhood data and can differ from other sources, since some providers use adjusted and others use reported figures. Spotlight ranges combine Robinhood with public previews. Some calendars list Nike on December 16.",
+    "Consensus figures come from public week ahead previews and can change. Where sources differ, a range is shown. Figures not confirmed are marked Not found. November PCE is due December 23, outside this week. Congress extended government funding through March 19, so data releases are not at risk.",
     "Reaction notes are scenario thinking, not predictions."
   ]
 }
