@@ -8,6 +8,7 @@ title: Daily log
 # Every run, newest first
 
 <div class="runlist">
+<div class="runrow"><span class="d">Tue, Dec 15</span><a href="2026-12-15-premarket.html">Premarket Plan</a></div>
 <div class="runrow"><span class="d">Mon, Dec 14</span><a href="2026-12-14-verdict.html">Live Verdict</a></div>
 <div class="runrow"><span class="d">Fri, Dec 11</span><a href="2026-12-11-verdict.html">Live Verdict</a></div>
 <div class="runrow"><span class="d">Thu, Dec 10</span><a href="2026-12-10-premarket.html">Premarket Plan</a><a href="2026-12-10-verdict.html">Live Verdict</a></div>
