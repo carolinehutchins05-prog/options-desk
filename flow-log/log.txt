@@ -1,3 +1,5 @@
 2026-12-13 23:38:33 trade_date=2026-12-11 unusual=21 volume_leaders=20 oi_increase=20
 2026-12-15 05:12:41 trade_date=2026-12-14 unusual=12 volume_leaders=20 oi_increase=19
 2026-12-15 08:36:42 trade_date=2026-12-14 unusual=13 volume_leaders=20 oi_increase=20 skipped=files_exist
+2026-12-15 16:44 uw-after-close flow_alerts=50 unusual_screener=37 (bullish 20, bearish 17)
+2026-12-16 08:42 uw-premarket oi_change rows=60 (primary 30, supplemental 30)

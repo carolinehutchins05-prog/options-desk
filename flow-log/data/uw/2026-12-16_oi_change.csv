@@ -1,0 +1,61 @@
+query,option_symbol,underlying,stock_price,last_oi,curr_oi,oi_diff_plain,oi_change_pct,prev_vol,prev_premium,prev_ask_volume,prev_multi_leg_volume,prev_stock_multi_leg_volume,ask_share,multi_share,flag
+primary,EWZ261218C00035830,EWZ,28.71,0,231158,231158,0.0,331,334,331,7,0,1.0,0.02,"adjusted contract, OI migrated"
+primary,EWZ261218C00037830,EWZ,28.71,0,206970,206970,0.0,1,1,1,1,0,1.0,1.0,"adjusted contract, OI migrated"
+primary,EWZ261218C00047830,EWZ,28.71,0,180366,180366,0.0,1,1,1,0,0,1.0,0.0,"adjusted contract, OI migrated"
+primary,EWZ270115C00044830,EWZ,28.71,0,176593,176593,0.0,1,1,1,0,0,1.0,0.0,"adjusted contract, OI migrated"
+primary,EWZ261218C00033830,EWZ,28.71,0,124622,124622,0.0,11,13,10,1,0,0.91,0.09,"adjusted contract, OI migrated"
+primary,EWZ270319C00039830,EWZ,28.71,0,119341,119341,0.0,1,5,0,1,0,0.0,1.0,"adjusted contract, OI migrated"
+primary,EWZ261218C00032830,EWZ,28.71,0,110819,110819,0.0,1,1,1,0,0,1.0,0.0,"adjusted contract, OI migrated"
+primary,EWZ261218P00029830,EWZ,28.71,0,96780,96780,0.0,675,70109,514,126,0,0.76,0.19,"adjusted contract, OI migrated"
+primary,HYG270219P00071000,HYG,76.07,118441,204842,86401,73.0,86401,1209617,1,86400,0,0.0,1.0,spread or hedge (multi leg)
+primary,EWZ261218C00031830,EWZ,28.71,0,81723,81723,0.0,10,11,4,0,0,0.4,0.0,"adjusted contract, OI migrated"
+primary,EWZ261218C00051830,EWZ,28.71,0,73067,73067,0.0,1,1,0,0,0,0.0,0.0,"adjusted contract, OI migrated"
+primary,HYG270219P00075000,HYG,76.07,285896,355631,69735,24.4,84612,4446959,72011,84501,0,0.85,1.0,spread or hedge (multi leg)
+primary,EWZ270115C00034830,EWZ,28.71,0,60347,60347,0.0,16,27,8,1,0,0.5,0.06,"adjusted contract, OI migrated"
+primary,EWZ270115P00029830,EWZ,28.71,0,55893,55893,0.0,1142,174729,625,60,0,0.55,0.05,"adjusted contract, OI migrated"
+primary,XLF270115P00052000,XLF,52.81,70726,125810,55084,77.9,70086,6537578,3603,65850,0,0.05,0.94,spread or hedge (multi leg)
+primary,HYG270219C00076000,HYG,76.07,9254,61719,52465,566.9,55004,3740269,3,0,55000,0.0,1.0,spread or hedge (multi leg)
+primary,GME270319C00025000,GME,20.64,23337,75295,51958,222.6,54864,6086615,35528,430,0,0.65,0.01,mixed
+primary,EWZ270319P00028830,EWZ,28.71,0,51681,51681,0.0,108,18286,41,58,0,0.38,0.54,"adjusted contract, OI migrated"
+primary,EWZ270319C00034830,EWZ,28.71,0,50682,50682,0.0,947,28134,68,0,0,0.07,0.0,"adjusted contract, OI migrated"
+primary,XLF270115P00051000,XLF,52.81,110155,160467,50312,45.7,62705,4140778,1249,60475,0,0.02,0.96,spread or hedge (multi leg)
+primary,EWZ270319C00032830,EWZ,28.71,0,50094,50094,0.0,1252,76342,1093,1,0,0.87,0.0,"adjusted contract, OI migrated"
+primary,EWZ261218P00034830,EWZ,28.71,0,46218,46218,0.0,106,64524,50,98,0,0.47,0.92,"adjusted contract, OI migrated"
+primary,TLT271015C00095000,TLT,82.33,24231,68684,44453,183.5,45001,3240079,1,45000,0,0.0,1.0,spread or hedge (multi leg)
+primary,EWZ261218P00028830,EWZ,28.71,0,43382,43382,0.0,807,31267,183,102,0,0.23,0.13,"adjusted contract, OI migrated"
+primary,EWZ270319P00029830,EWZ,28.71,0,43032,43032,0.0,1393,309656,497,7,0,0.36,0.01,"adjusted contract, OI migrated"
+primary,EWZ261218P00024830,EWZ,28.71,0,40544,40544,0.0,6,6,6,0,0,1.0,0.0,"adjusted contract, OI migrated"
+primary,EWZ270115P00028830,EWZ,28.71,0,39262,39262,0.0,128,12079,35,24,0,0.27,0.19,"adjusted contract, OI migrated"
+primary,EWY270115C00159900,EWY,119.32,0,38613,38613,0.0,50,1535,8,28,0,0.16,0.56,"adjusted contract, OI migrated"
+primary,EWZ261218P00037830,EWZ,28.71,0,38533,38533,0.0,15,13685,9,5,0,0.6,0.33,"adjusted contract, OI migrated"
+primary,EWY270617C00154900,EWY,119.32,0,35545,35545,0.0,268,170755,267,0,0,1.0,0.0,"adjusted contract, OI migrated"
+supplemental_min_last_oi1_min_prem250k,HYG270219P00071000,HYG,76.07,118441,204842,86401,72.9,86401,1209617.00,1,86400,0,0.0,1.0,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,HYG270219P00075000,HYG,76.07,285896,355631,69735,24.4,84612,4446959.00,72011,84501,0,0.85,1.0,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,XLF270115P00052000,XLF,52.81,70726,125810,55084,77.9,70086,6537578.00,3603,65850,0,0.05,0.94,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,HYG270219C00076000,HYG,76.07,9254,61719,52465,566.9,55004,3740269.00,3,0,55000,0.0,1.0,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,GME270319C00025000,GME,20.64,23337,75295,51958,222.6,54864,6086615.00,35528,430,0,0.65,0.01,mixed
+supplemental_min_last_oi1_min_prem250k,XLF270115P00051000,XLF,52.81,110155,160467,50312,45.7,62705,4140778.00,1249,60475,0,0.02,0.96,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,TLT271015C00095000,TLT,82.33,24231,68684,44453,183.5,45001,3240079.00,1,45000,0,0.0,1.0,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,NVDA270319C00140000,NVDA,119.22,19409,54217,34808,179.3,45993,34830606.00,2949,42482,4,0.06,0.92,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,SPY261231P00660000,SPY,688.57,21264,54907,33643,158.2,36399,11024082.00,7500,33513,0,0.21,0.92,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,ANT270115C00140000,ANT,129.22,9905,43543,33638,339.6,35632,24279708.00,12926,33403,12,0.36,0.94,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,GOOGL270219C00355000,GOOGL,262.57,1004,34005,33001,3287.0,33112,3476824.00,70,33015,0,0.0,1.0,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,SPCX261218P00147000,SPCX,149.25,3008,35847,32839,1091.7,37395,10686743.00,10363,135,303,0.28,0.01,mixed
+supplemental_min_last_oi1_min_prem250k,GOOGL270219C00295000,GOOGL,262.57,1992,34773,32781,1645.6,33281,29376721.00,32601,33046,0,0.98,0.99,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,AMC270319C00004000,AMC,3.87,128199,160481,32282,25.2,35124,2543566.00,21937,618,0,0.62,0.02,penny skip
+supplemental_min_last_oi1_min_prem250k,HYG270122P00075000,HYG,76.07,205,29184,28979,14136.1,29040,870122.00,28863,3,0,0.99,0.0,confirmed new opening
+supplemental_min_last_oi1_min_prem250k,PEP270319C00150000,PEP,137.36,26464,55288,28824,108.9,50130,13209065.00,25054,25001,60,0.5,0.5,mixed
+supplemental_min_last_oi1_min_prem250k,IWM270115P00244000,IWM,256.57,190,27206,27016,14218.9,27169,7524100.00,9433,26009,0,0.35,0.96,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,GOOGL270115P00225000,GOOGL,262.57,53298,78339,25041,47.0,28807,4963331.00,2867,304,0,0.1,0.01,mixed
+supplemental_min_last_oi1_min_prem250k,PEP270319C00145000,PEP,137.36,2757,26684,23927,867.9,25084,10310029.00,25,25001,0,0.0,1.0,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,SPY261231P00684000,SPY,688.57,8378,31727,23349,278.7,29072,20224838.00,17146,28667,0,0.59,0.99,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,MSFT270219C00460000,MSFT,422.28,572,23470,22898,4003.1,23207,39166770.00,23093,23026,0,1.0,0.99,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,NVDA270319C00120000,NVDA,119.22,4225,27006,22781,539.2,26288,41161390.00,20901,21327,0,0.8,0.81,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,NVDA270115C00170000,NVDA,119.22,272176,294520,22344,8.2,45537,1890014.00,29168,6096,34,0.64,0.13,mixed
+supplemental_min_last_oi1_min_prem250k,IBIT270319P00009000,IBIT,25.67,93,22083,21990,23645.2,22685,345795.00,102,22000,0,0.0,0.97,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,PCG270219C00016000,PCG,14.77,241,21521,21280,8829.9,21577,1249377.00,20279,20104,0,0.94,0.93,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,ANT261218P00128000,ANT,129.22,853,21527,20674,2423.7,36725,16505726.00,20034,476,0,0.55,0.01,mixed
+supplemental_min_last_oi1_min_prem250k,IEF270219C00093000,IEF,92.17,4457,24988,20531,460.6,22013,1684910.00,0,13,10000,0.0,0.45,mixed
+supplemental_min_last_oi1_min_prem250k,SPCX261221C00155000,SPCX,149.25,384,20526,20142,5245.3,21484,3766592.00,2518,20265,0,0.12,0.94,spread or hedge (multi leg)
+supplemental_min_last_oi1_min_prem250k,ANT270617P00095000,ANT,129.22,20890,40963,20073,96.1,20887,21933271.00,6205,7,0,0.3,0.0,mixed
+supplemental_min_last_oi1_min_prem250k,HYG270617P00073000,HYG,76.07,157049,177115,20066,12.8,20208,1676806.00,114,20010,0,0.01,0.99,spread or hedge (multi leg)
