@@ -1,6 +1,6 @@
 {
   "week_label": "December 14 to 18, 2026",
-  "summary": "Stocks start the week on the back foot after the S&P 500 and Dow each fell about 3% last week and the Nasdaq about 2%, the second worst stretch of 2026, as tech sold off around the Fed. The Fed raised rates a quarter point to 4.00 to 4.25% on December 9 in a 12 to 0 vote, and most officials now see two to three more hikes in 2027. Futures put roughly 76% to 80% odds on another hike in January. November CPI came in at 3.7% year over year with core at 2.9%, and Congress passed a stopgap that keeps the government open through March 19, so data will arrive on schedule. This week brings November PPI Tuesday and retail sales Wednesday, then a crowded Thursday with expected rate hikes from the ECB and Bank of England, Bank of Japan's decision that evening, and earnings from Micron, Nike and Accenture. Oracle opens AI earnings Monday night, and Friday is a quarterly options expiration.",
+  "summary": "The selloff carried into this week. The S&P 500 fell 1.15% Monday and another 1.3% Tuesday to 6,893, and the Dow lost 1.6% Tuesday, erasing its gains for 2026. Tuesday's November PPI showed headline producer prices down 0.1% on cheaper gasoline, but core prices rose 0.4%, double the forecast, and the Empire State survey jumped to 15.9 with the hottest price gauges since 2022. Both keep the Fed's hiking path in focus, with futures near 81% odds of a January hike. Oracle was the bright spot, beating estimates and rising about 10% Tuesday. Wednesday's retail sales came in flat as expected, with October revised up, and stock futures were higher before the open. Still ahead are Lennar tonight, Bank of England and ECB decisions plus Micron, Nike and Accenture Thursday, the Bank of Japan Thursday night, and quarterly options expiration Friday.",
   "stats": [
     {
       "label": "Fed funds target",
@@ -9,39 +9,39 @@
     },
     {
       "label": "January hike odds",
-      "value": "About 76 to 80%",
-      "sub": "Quarter point hike, per CME FedWatch as cited in weekend previews"
+      "value": "About 81%",
+      "sub": "Quarter point hike, per futures pricing cited Wednesday morning"
     },
     {
       "label": "November retail sales",
-      "value": "0.0% consensus",
-      "sub": "Prior 0.2%. Out Wednesday 8:30 AM ET"
+      "value": "0.0% m/m",
+      "sub": "Matched 0.0% consensus. October revised up to 0.3%"
     },
     {
-      "label": "November PPI",
-      "value": "(0.1) to (0.2)% m/m",
-      "sub": "Core 0.2% m/m expected. Out Tuesday 8:30 AM ET"
+      "label": "November core PPI",
+      "value": "0.4% m/m",
+      "sub": "Versus 0.2% expected. Headline fell 0.1%"
     }
   ],
   "headline": {
-    "kicker": "Biggest day",
-    "title": "Thursday Dec 17: ECB and Bank of England decisions, then Micron and Nike",
-    "body": "The Bank of England (7:00 AM ET) and ECB (8:15 AM ET) are both expected to raise rates a quarter point, with jobless claims, the Philadelphia Fed survey and housing starts out at 8:30 AM. After the close Micron reports with a consensus near $38 per share on about $62 billion of revenue, the biggest single test of AI demand this week, along with Nike. The Bank of Japan's decision lands that night US time, with a hike to 1.50% expected."
+    "kicker": "Biggest day left",
+    "title": "Thursday Dec 17: Bank of England and ECB decisions, then Micron and Nike",
+    "body": "The Bank of England (7:00 AM ET) is still expected to hike to 4.25%, though odds slipped to about 74% after softer UK inflation, and the ECB (8:15 AM ET) is expected to raise its main rate to 2.90%. Jobless claims, the Philadelphia Fed survey and housing starts follow at 8:30 AM. After the close Micron reports with a consensus near $38.36 per share, the biggest single test of AI demand this week, along with Nike. The Bank of Japan decision lands that night US time, with a hike to 1.50% expected."
   },
   "spotlight": [
     {
       "ticker": "ORCL",
       "name": "Oracle",
-      "when": "Mon Dec 14, after the close",
+      "when": "Mon Dec 14, after the close. Reported",
       "eps": "1.82 to 1.89",
       "rev": "About $21.3B",
-      "watch": "Cloud growth against its own 65% to 71% guide and remaining performance obligations. It is the first AI infrastructure report after last week's tech selloff."
+      "watch": "Reported $2.04 adjusted EPS versus about $1.82 to $1.89 expected, on $22.1B of revenue, up 38%, with cloud revenue up 80%. Guided next quarter EPS to $2.03 to $2.11. The stock rose about 10% Tuesday even as the broad market fell."
     },
     {
       "ticker": "MU",
       "name": "Micron",
       "when": "Thu Dec 17, after the close",
-      "eps": "37.96 to 38.29",
+      "eps": "37.96 to 38.36",
       "rev": "About $61.5B to $62.0B",
       "watch": "Gross margin outlook and memory pricing for the next quarter. Previews say it carries close to half of the week's earnings weight, so guidance can move all of the chip group."
     },
@@ -95,7 +95,8 @@
           "t": "ORCL",
           "n": "Oracle",
           "eps": "1.82",
-          "star": true
+          "star": true,
+          "actual": "2.04"
         }
       ]
     },
@@ -111,8 +112,8 @@
           "imp": "high",
           "cons": "Headline (0.1)% to (0.2)% m/m. Core 0.2% m/m",
           "prior": "Headline 0.3% m/m",
-          "note": "Wholesale inflation, coming after a softer than expected headline CPI. Lower energy should pull the headline down, so core is the number to watch.",
-          "react": "A core reading of 0.4% or more would back the Fed's hiking path, lift yields and the dollar and weigh on tech. A core of 0.1% or less would cool January hike odds and help bonds, small caps and homebuilders. A negative headline is mostly priced in."
+          "note": "Headline PPI fell 0.1% versus (0.1)% to (0.2)% expected, but core rose 0.4% versus 0.2% expected, and the annual rate eased to 5.7% from 6.3% as gasoline prices dropped 15.6%. Goods prices fell 1.4% while services rose 0.5%.",
+          "react": "The hot core reading backed the Fed's hiking path. Stocks fell for a second day Tuesday, with the Dow down 1.6% to 47,713, the S&P 500 down 1.3% and the Nasdaq down 0.9%, cushioned by Oracle's jump."
         },
         {
           "time": "8:30 AM",
@@ -120,8 +121,8 @@
           "imp": "med",
           "cons": "10.3",
           "prior": "7.8",
-          "note": "The New York Fed's first look at December factory activity.",
-          "react": "A big miss would add to slowdown worries and help bonds. A strong print would support industrials but keep pressure on yields."
+          "note": "Came in at 15.9 versus about 10.3 expected, up from 7.8. The employment index hit a record 25.0, prices paid jumped to 58.0 and prices received reached the highest since June 2022.",
+          "react": "Strong activity with rising price gauges added to the case for more Fed hikes and fed into Tuesday's selloff."
         },
         {
           "time": "Times vary",
@@ -156,7 +157,8 @@
         {
           "t": "HEI",
           "n": "HEICO",
-          "eps": "1.64"
+          "eps": "1.64",
+          "actual": "1.77"
         }
       ]
     },
@@ -172,14 +174,14 @@
           "imp": "high",
           "cons": "0.0% m/m. Ex autos (0.1)%. Control group 0.4%",
           "prior": "0.2% m/m. Ex autos 0.6%",
-          "note": "The main read on holiday season spending. Lower gas prices drag the headline, so the control group that feeds GDP matters most.",
-          "react": "A strong control group would argue the economy can take more hikes, lifting yields and the dollar and helping consumer cyclicals. A weak print after the negative November payrolls would raise slowdown fears, help bonds and hurt retailers. Flat headline sales are already priced in."
+          "note": "Early reports show sales were flat, matching the 0.0% forecast, with sales excluding autos also flat versus (0.1)% expected. October was revised up to 0.3% from 0.2%. The control group figure was not confirmed at publication.",
+          "react": "An in line headline with a small upward revision points to a steady consumer. Stock futures were higher before the release after two down days, and a firm control group would keep January hike odds near 80%. A weak one would help bonds and hurt retailers."
         },
         {
           "time": "9:15 AM",
           "name": "Industrial production (Nov)",
           "imp": "med",
-          "cons": "0.1%",
+          "cons": "0.0% to 0.1%",
           "prior": "(0.4)%",
           "note": "Factory, mining and utility output. Capacity utilization is expected near 76.8%.",
           "react": "Usually a secondary mover. A second straight drop would add to signs of a cooling economy."
@@ -189,7 +191,7 @@
           "name": "S&P Global flash PMIs (Dec)",
           "imp": "med",
           "cons": "Manufacturing about 54.0, services about 54.5",
-          "prior": "Not found",
+          "prior": "Manufacturing 53.8, services 53.8",
           "note": "Early December read on business activity and price pressures.",
           "react": "Strong readings with rising price gauges would back more Fed hikes. Weakness would help bonds."
         },
@@ -206,17 +208,18 @@
           "time": "2:00 AM",
           "name": "Global: UK CPI (Nov)",
           "imp": "med",
-          "cons": "3.6% to 3.9% y/y",
-          "prior": "Not found",
-          "note": "UK inflation one day before the Bank of England decision.",
-          "react": "A hot print would lock in a BoE hike and lift the pound and gilt yields."
+          "cons": "3.7% y/y",
+          "prior": "3.6% y/y",
+          "note": "Held at 3.6% versus 3.7% expected, with core at 2.8% versus 2.9% expected and services inflation at 3.7%.",
+          "react": "The softer print trimmed Bank of England hike odds to about 74% from just over 80% on Tuesday, per LSEG data, so Thursday looks like a closer call."
         }
       ],
       "am": [
         {
           "t": "JBL",
           "n": "Jabil",
-          "eps": "3.95"
+          "eps": "3.95",
+          "actual": "4.96"
         }
       ],
       "pm": [
@@ -239,7 +242,7 @@
           "imp": "high",
           "cons": "Quarter point hike to 4.25%",
           "prior": "4.00%",
-          "note": "Markets price close to 90% odds of a hike, though some analysts expect a hold. The vote split is expected to show one dissent.",
+          "note": "Markets price about 74% odds of a hike after Wednesday's softer UK CPI, down from just over 80%. The consensus vote is 6 to 3, and some analysts now call it a closer call.",
           "react": "A hold would be the surprise and would hit the pound. A hike with hawkish guidance adds to the global push higher in bond yields."
         },
         {
@@ -255,7 +258,7 @@
           "time": "8:30 AM",
           "name": "Initial jobless claims (week ended Dec 12)",
           "imp": "med",
-          "cons": "About 194,000 to 197,000",
+          "cons": "About 195,000",
           "prior": "193,000",
           "note": "Weekly layoff filings, watched closely after the negative November payrolls.",
           "react": "A jump above about 220,000 would point to a cooling labor market and help bonds. A low print supports the Fed's January hike case."
@@ -301,7 +304,7 @@
         {
           "t": "ACN",
           "n": "Accenture",
-          "eps": "3.94"
+          "eps": "3.93"
         },
         {
           "t": "CTAS",
@@ -312,13 +315,23 @@
           "t": "GIS",
           "n": "General Mills",
           "eps": "0.94"
+        },
+        {
+          "t": "KMX",
+          "n": "CarMax",
+          "eps": "0.40"
+        },
+        {
+          "t": "FDS",
+          "n": "FactSet",
+          "eps": "5.01"
         }
       ],
       "pm": [
         {
           "t": "MU",
           "n": "Micron",
-          "eps": "38.23",
+          "eps": "38.36",
           "star": true
         },
         {
@@ -383,7 +396,7 @@
     }
   ],
   "notes": [
-    "Earnings shows large market cap names and widely traded movers, not every report. EPS figures are consensus estimates from Robinhood data and can differ from other sources, since some providers use adjusted and others use reported figures. Spotlight ranges combine Robinhood with public previews. Some calendars list Nike on December 16.",
+    "Earnings shows large market cap names and widely traded movers, not every report. EPS figures are consensus estimates from Robinhood data and can differ from other sources, since some providers use adjusted and others use reported figures. Reported figures are Robinhood actuals. Spotlight ranges combine Robinhood with public previews. Some calendars list Nike on December 16.",
     "Consensus figures come from public week ahead previews and can change. Where sources differ, a range is shown. Figures not confirmed are marked Not found. November PCE is due December 23, outside this week. Congress extended government funding through March 19, so data releases are not at risk.",
     "Reaction notes are scenario thinking, not predictions."
   ]
