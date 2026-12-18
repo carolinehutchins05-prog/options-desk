@@ -5,3 +5,5 @@
 2026-12-16 08:42 uw-premarket oi_change rows=60 (primary 30, supplemental 30)
 2026-12-16 16:19 uw-after-close flow_alerts=50 unusual_screener=36 (bullish 20, bearish 16)
 2026-12-17 08:55 uw-premarket oi_change rows=30
+2026-12-17 16:26:59 uw-after-close 2026-12-17: flow_alerts=50 rows, unusual_screener=40 rows (20 bull, 20 bear)
+2026-12-18T11:59:43 uw_oi_change 2026-12-18 rows=30
