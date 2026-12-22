@@ -1,9 +1,9 @@
 {
- "as_of": "Mon Dec 21, 4:21 PM ET",
+ "as_of": "Tue Dec 22, 3:44 PM ET",
  "snapshot_date": "2026-12-21",
  "spy": {
-  "spy": 731.48,
-  "sma200": 731.88,
+  "spy": 728.06,
+  "sma200": 732.17,
   "above": false
  },
  "contracts_scanned": 707,
