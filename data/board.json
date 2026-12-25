@@ -1,10 +1,10 @@
 {
- "as_of": "Thu Dec 24, 8:56 PM ET",
+ "as_of": "Fri Dec 25, 3:37 PM ET",
  "snapshot_date": "2026-12-24",
  "spy": {
-  "spy": NaN,
-  "sma200": NaN,
-  "above": false
+  "spy": 740.23,
+  "sma200": 732.85,
+  "above": true
  },
  "contracts_scanned": 549,
  "tickers_scanned": 97,
