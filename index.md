@@ -42,102 +42,76 @@ title: Options Desk
 <div class="stack"><span>Python</span><span>pandas</span><span>Black Scholes modeling</span><span>Live option chains</span><span>Jekyll</span><span>GitHub Pages</span></div>
 </section>
 
-<div class="latest-head"><span class="eyebrow">Latest daily run</span><span class="meta">Premarket Plan, 2026-12-28</span></div>
+<div class="latest-head"><span class="eyebrow">Latest daily run</span><span class="meta">Live Verdict, 2026-12-28</span></div>
 
 <div class="report" markdown="1">
 
-# Premarket Calls and Puts, December 28, 2026
-Provisional plan on Dec 24 closing marks. The 10:00 AM run confirms on live quotes.
+# Calls and Puts Verdict, December 28, 2026
+Oil Drop Swing: OFF, WTI 5 day change down 0.8% ($80.63), turns ON at $73.75.
+Live chain grading at 10:01 ET. Read only research, no trades placed.
 
-## Today's Catalysts
-- Chip export bill: due to become law unsigned around Jan 1. It bans NVDA Blackwell sales to China. NVDA is down 1.8% premarket, MU down 2.9%.
-- AI spending: the Financial Times says OpenAI missed its fourth quarter targets. ORCL is down 2.9%.
-- US strike on Cuba: LMT up 0.9%, defense firm. XOM up 0.7% on Gulf tanker attacks.
-- SPY closed at 740.23, above its 200 day, so calls are allowed. Two sources put that average at 732.85 and 737.04.
-- SPY is 736.20 premarket, between the two. Treat calls as SPY caution zone, half size, if it opens under 737.
-- Fed minutes Wednesday 2 PM. Markets closed Friday, thin volume all week.
+## Market Gate
+- **SPY** $735.54, down 0.6% and 0.2% under its 200 day ($737.04). Caution zone: calls only on stocks above their own 50 and 200 day, half size.
 
 ## Best Available
-- No contract cleared every Core gate. Feb 19 at the money break evens sit 4% to 8% out, over the 3% limit.
-- All six below pass the Tactical gates on closing marks. AAPL closed two cents under its 50 day.
-- The premarket gap changes several of them, so read each condition.
-
-## AAPL CALL: Best Available, Tactical
-- Why: green premarket while chips and AI names sell off. This is relative strength, no dated catalyst.
-- Trend: 345.67 vs 50 day 345.69, flat to rising, RSI 51.6. Premarket 346.06 is back above it.
-- Contract: Feb 19 $345 call, mark $15.23, delta 0.55, IV 25.4%, 53 days, break even $360.23, up 4.2%, just under the 52 week high of $360.83.
-- Liquidity: Spread 1.6%, open interest 4,382, volume 369 on Dec 24, volume to OI 0.08
-- Plan: Feb 19 expiry, sell within about 3 to 5 trading days, or at +50% ($22.85), stop at 50% down ($7.62). Reports around Jan 28, sell long before it.
-- Condition: only valid if AAPL holds above $345.70 after the open.
-
-<aside class="oc" aria-label="AAPL contract detail"><div class="oc-title">AAPL $345 call, Feb 19, 53 days left, stock $345.67</div><div class="oc-facts"><div><span>Cost to buy</span><b>$1,523</b></div><div><span>Most you can lose</span><b>$1,523</b></div><div><span>Each $1 the stock moves</span><b>about $55</b></div><div><span>Breakeven at expiry</span><b>$360.23 (up 4.2%)</b></div></div><table class="oc-table"><thead><tr><th>Stock moves</th><th>Stock price</th><th>In 1 day</th><th>In 5 days</th></tr></thead><tbody><tr><th scope="row">down 5%</th><td>$328.39</td><td class="dn">($792)</td><td class="dn">($844)</td></tr><tr><th scope="row">down 3%</th><td>$335.30</td><td class="dn">($523)</td><td class="dn">($581)</td></tr><tr><th scope="row">down 1%</th><td>$342.21</td><td class="dn">($198)</td><td class="dn">($259)</td></tr><tr><th scope="row">up 1%</th><td>$349.13</td><td class="up">$182</td><td class="up">$120</td></tr><tr><th scope="row">up 3%</th><td>$356.04</td><td class="up">$615</td><td class="up">$555</td></tr><tr><th scope="row">up 5%</th><td>$362.95</td><td class="up">$1,098</td><td class="up">$1,041</td></tr><tr><th scope="row">up 10%</th><td>$380.24</td><td class="up">$2,480</td><td class="up">$2,435</td></tr></tbody></table><p class="oc-plan"><b>Plan per contract</b> Stop at $7.62 costs about ($761). Target at $22.85 makes about $762.</p><p class="oc-foot">Profit or loss for one contract (100 shares), from an options pricing model that holds implied volatility flat and includes time decay. An estimate, not a prediction. Parentheses mean a loss.</p></aside>
-
-## AMZN CALL: Best Available, Tactical
-- Why: strongest megacap trend outside chips. No dated catalyst this week.
-- Trend: 274.21 vs 50 day 257.70 rising, RSI 58.7. Premarket 272.25.
-- Contract: Jan 22 $280 call, mark $5.85, delta 0.42, IV 25.9%, 25 days, break even $285.85, up 4.2%, under the 52 week high of $287.20.
-- Liquidity: Spread 3.4%, open interest 2,084, volume 936 on Dec 24, volume to OI 0.45
-- Plan: Jan 22 expiry, sell within about 3 to 5 trading days, or at +50% ($8.78), stop at 50% down ($2.93). Reports around Feb 4, after expiry.
-- Condition: at 272 the delta slips to about 0.37 and fails. Needs AMZN back near $274, or a closer strike that clears.
-
-<aside class="oc" aria-label="AMZN contract detail"><div class="oc-title">AMZN $280 call, Jan 22, 25 days left, stock $274.21</div><div class="oc-facts"><div><span>Cost to buy</span><b>$585</b></div><div><span>Most you can lose</span><b>$585</b></div><div><span>Each $1 the stock moves</span><b>about $42</b></div><div><span>Breakeven at expiry</span><b>$285.85 (up 4.2%)</b></div></div><table class="oc-table"><thead><tr><th>Stock moves</th><th>Stock price</th><th>In 1 day</th><th>In 5 days</th></tr></thead><tbody><tr><th scope="row">down 5%</th><td>$260.50</td><td class="dn">($412)</td><td class="dn">($454)</td></tr><tr><th scope="row">down 3%</th><td>$265.98</td><td class="dn">($293)</td><td class="dn">($349)</td></tr><tr><th scope="row">down 1%</th><td>$271.47</td><td class="dn">($123)</td><td class="dn">($190)</td></tr><tr><th scope="row">up 1%</th><td>$276.95</td><td class="up">$104</td><td class="up">$29</td></tr><tr><th scope="row">up 3%</th><td>$282.44</td><td class="up">$391</td><td class="up">$314</td></tr><tr><th scope="row">up 5%</th><td>$287.92</td><td class="up">$735</td><td class="up">$662</td></tr><tr><th scope="row">up 10%</th><td>$301.63</td><td class="up">$1,804</td><td class="up">$1,754</td></tr></tbody></table><p class="oc-plan"><b>Plan per contract</b> Stop at $2.93 costs about ($292). Target at $8.78 makes about $293.</p><p class="oc-foot">Profit or loss for one contract (100 shares), from an options pricing model that holds implied volatility flat and includes time decay. An estimate, not a prediction. Parentheses mean a loss.</p></aside>
-
-## TSLA CALL: Best Available, Tactical
-- Why: Q4 deliveries expected around Jan 2.
-- Trend: 393.52 vs 50 day 382.97 rising, RSI 55.6. Supertrend is still down. Premarket 387.87.
-- Contract: Jan 22 $400 call, mark $13.05, delta 0.47, IV 34.8%, 25 days, break even $413.05, up 5.0%, right at the limit.
-- Liquidity: Spread 2.3%, open interest 2,105, volume 435 on Dec 24, volume to OI 0.21
-- Plan: Jan 22 expiry, sell within about 3 to 5 trading days, or at +50% ($19.58), stop at 50% down ($6.53). Reports around Jan 27, after expiry.
-- Condition: at 388 the break even is about 5.6% away and it fails. Needs TSLA back near $393. Sell by Dec 31, before deliveries.
-
-<aside class="oc" aria-label="TSLA contract detail"><div class="oc-title">TSLA $400 call, Jan 22, 25 days left, stock $393.52</div><div class="oc-facts"><div><span>Cost to buy</span><b>$1,305</b></div><div><span>Most you can lose</span><b>$1,305</b></div><div><span>Each $1 the stock moves</span><b>about $47</b></div><div><span>Breakeven at expiry</span><b>$413.05 (up 5.0%)</b></div></div><table class="oc-table"><thead><tr><th>Stock moves</th><th>Stock price</th><th>In 1 day</th><th>In 5 days</th></tr></thead><tbody><tr><th scope="row">down 5%</th><td>$373.84</td><td class="dn">($746)</td><td class="dn">($851)</td></tr><tr><th scope="row">down 3%</th><td>$381.71</td><td class="dn">($507)</td><td class="dn">($629)</td></tr><tr><th scope="row">down 1%</th><td>$389.58</td><td class="dn">($207)</td><td class="dn">($342)</td></tr><tr><th scope="row">up 1%</th><td>$397.46</td><td class="up">$157</td><td class="up">$15</td></tr><tr><th scope="row">up 3%</th><td>$405.33</td><td class="up">$585</td><td class="up">$443</td></tr><tr><th scope="row">up 5%</th><td>$413.20</td><td class="up">$1,075</td><td class="up">$937</td></tr><tr><th scope="row">up 10%</th><td>$432.87</td><td class="up">$2,534</td><td class="up">$2,425</td></tr></tbody></table><p class="oc-plan"><b>Plan per contract</b> Stop at $6.53 costs about ($652). Target at $19.58 makes about $653.</p><p class="oc-foot">Profit or loss for one contract (100 shares), from an options pricing model that holds implied volatility flat and includes time decay. An estimate, not a prediction. Parentheses mean a loss.</p></aside>
-
-Puts are tactical. Tested trend puts lose on average, so keep them small and short.
+- Calls: none pass, even at the tactical tier.
+- Closest was the **WMT** Feb 19 $125 call. Only 29 contracts traded, the gate is 100.
+- **QQQ** Feb 19 $690 call was blocked by a falling 50 day.
+- Puts: trend puts lose on average in the backtest. Keep them small and pick one, not all three.
 
 ## NVDA PUT: Best Available, Tactical
 - Why: the chip export bill bans Blackwell sales to China and is due to become law around Jan 1.
-- Trend: 141.83 vs 50 day 167.21 falling, RSI 50.5. Premarket 139.27.
-- Contract: Feb 19 $150 put, mark $14.55, delta 0.57, IV 46.0%, 53 days, break even $135.45, down 4.5%.
-- Liquidity: Spread 1.4%, open interest 42,522, volume 580 on Dec 24, volume to OI 0.01
-- Plan: Feb 19 expiry, sell within about 3 to 5 trading days, or at +50% ($21.83), stop at 50% down ($7.28). Reports around Feb 24, after expiry.
-- Condition: do not chase the gap. Near 139 the $145 put is the closer strike, delta about 0.54, break even about 4.9% away. A bounce is the better entry.
+- Trend: $139.43, 16.6% under a falling 50 day ($167.21). RSI 50.5 at the last close.
+- Contract: Jan 22 $140 put, mark $7.10, delta 0.48, IV 48.0%, 25 days, break even $132.90, 4.7% away.
+- Liquidity: Spread 2.8%, open interest 2,004, volume today 285, volume to OI 0.14. Open interest clears by only 4.
+- Entry: a bounce into $140 to $142 that stalls. Do not buy a fresh drop.
+- Stop: $3.55 on the contract, or **NVDA** back above $142.
+- Plan: Jan 22 expiry, sell by Thursday Dec 31, before the bill takes effect, or at 50% gain ($10.65).
 
-<aside class="oc" aria-label="NVDA contract detail"><div class="oc-title">NVDA $150 put, Feb 19, 53 days left, stock $141.83</div><div class="oc-facts"><div><span>Cost to buy</span><b>$1,455</b></div><div><span>Most you can lose</span><b>$1,455</b></div><div><span>Each $1 the stock moves</span><b>about $57</b></div><div><span>Breakeven at expiry</span><b>$135.45 (down 4.5%)</b></div></div><table class="oc-table"><thead><tr><th>Stock moves</th><th>Stock price</th><th>In 1 day</th><th>In 5 days</th></tr></thead><tbody><tr><th scope="row">down 5%</th><td>$134.74</td><td class="up">$438</td><td class="up">$409</td></tr><tr><th scope="row">down 3%</th><td>$137.58</td><td class="up">$250</td><td class="up">$219</td></tr><tr><th scope="row">down 1%</th><td>$140.41</td><td class="up">$75</td><td class="up">$41</td></tr><tr><th scope="row">up 1%</th><td>$143.25</td><td class="dn">($89)</td><td class="dn">($124)</td></tr><tr><th scope="row">up 3%</th><td>$146.08</td><td class="dn">($239)</td><td class="dn">($277)</td></tr><tr><th scope="row">up 5%</th><td>$148.92</td><td class="dn">($378)</td><td class="dn">($416)</td></tr><tr><th scope="row">up 10%</th><td>$156.01</td><td class="dn">($673)</td><td class="dn">($712)</td></tr></tbody></table><p class="oc-plan"><b>Plan per contract</b> Stop at $7.28 costs about ($727). Target at $21.83 makes about $728.</p><p class="oc-foot">Profit or loss for one contract (100 shares), from an options pricing model that holds implied volatility flat and includes time decay. An estimate, not a prediction. Parentheses mean a loss.</p></aside>
+<aside class="oc" aria-label="NVDA contract detail"><div class="oc-title">NVDA $140 put, Jan 22, 25 days left, stock $139.43</div><div class="oc-facts"><div><span>Cost to buy</span><b>$710</b></div><div><span>Most you can lose</span><b>$710</b></div><div><span>Each $1 the stock moves</span><b>about $48</b></div><div><span>Breakeven at expiry</span><b>$132.90 (down 4.7%)</b></div></div><table class="oc-table"><thead><tr><th>Stock moves</th><th>Stock price</th><th>In 1 day</th><th>In 5 days</th></tr></thead><tbody><tr><th scope="row">down 5%</th><td>$132.46</td><td class="up">$378</td><td class="up">$330</td></tr><tr><th scope="row">down 3%</th><td>$135.25</td><td class="up">$208</td><td class="up">$155</td></tr><tr><th scope="row">down 1%</th><td>$138.04</td><td class="up">$56</td><td class="">$0</td></tr><tr><th scope="row">up 1%</th><td>$140.82</td><td class="dn">($78)</td><td class="dn">($135)</td></tr><tr><th scope="row">up 3%</th><td>$143.61</td><td class="dn">($194)</td><td class="dn">($251)</td></tr><tr><th scope="row">up 5%</th><td>$146.40</td><td class="dn">($294)</td><td class="dn">($348)</td></tr><tr><th scope="row">up 10%</th><td>$153.37</td><td class="dn">($478)</td><td class="dn">($522)</td></tr></tbody></table><p class="oc-plan"><b>Plan per contract</b> Stop at $3.55 costs about ($355). Target at $10.65 makes about $355.</p><p class="oc-foot">Profit or loss for one contract (100 shares), from an options pricing model that holds implied volatility flat and includes time decay. An estimate, not a prediction. Parentheses mean a loss.</p></aside>
 
-## MSFT PUT: Best Available, Tactical
-- Why: AI spending doubts after the report that OpenAI missed its fourth quarter targets.
-- Trend: 466.63 vs 50 day 495.65 falling, RSI 47.1. Premarket 464.03.
-- Contract: Feb 19 $470 put, mark $26.03, delta 0.48, IV 35.1%, 53 days, break even $443.97, down 4.9%.
-- Liquidity: Spread 3.3%, open interest 3,662, volume 148 on Dec 24, volume to OI 0.04
-- Plan: Feb 19 expiry, sell within about 3 to 5 trading days, or at +50% ($39.05), stop at 50% down ($13.02). Reports around Jan 27, sell long before it.
-- Condition: spread clears the tactical limit only.
+## SPY PUT: Best Available, Tactical
+- Why: chips and AI names are pulling the index under its 200 day. No dated catalyst to buy into.
+- Trend: $735.54, under a falling 50 day ($738.61) and the 200 day ($737.04). RSI 57.4 at the last close.
+- Contract: Feb 19 $740 put, mark $15.51, delta 0.50, IV 13.8%, 53 days, break even $724.49, 1.5% away.
+- Liquidity: Spread 1.0%, open interest 9,636, volume today 201, volume to OI 0.02
+- Entry: a bounce toward $737 that fails.
+- Stop: $7.76 on the contract, or **SPY** back above $740.25.
+- Plan: Feb 19 expiry, sell before the Fed minutes Wednesday 2 PM, or at 50% gain ($23.27).
 
-<aside class="oc" aria-label="MSFT contract detail"><div class="oc-title">MSFT $470 put, Feb 19, 53 days left, stock $466.63</div><div class="oc-facts"><div><span>Cost to buy</span><b>$2,603</b></div><div><span>Most you can lose</span><b>$2,603</b></div><div><span>Each $1 the stock moves</span><b>about $48</b></div><div><span>Breakeven at expiry</span><b>$443.97 (down 4.9%)</b></div></div><table class="oc-table"><thead><tr><th>Stock moves</th><th>Stock price</th><th>In 1 day</th><th>In 5 days</th></tr></thead><tbody><tr><th scope="row">down 5%</th><td>$443.30</td><td class="up">$1,264</td><td class="up">$1,187</td></tr><tr><th scope="row">down 3%</th><td>$452.63</td><td class="up">$708</td><td class="up">$625</td></tr><tr><th scope="row">down 1%</th><td>$461.96</td><td class="up">$208</td><td class="up">$120</td></tr><tr><th scope="row">up 1%</th><td>$471.30</td><td class="dn">($237)</td><td class="dn">($327)</td></tr><tr><th scope="row">up 3%</th><td>$480.63</td><td class="dn">($629)</td><td class="dn">($719)</td></tr><tr><th scope="row">up 5%</th><td>$489.96</td><td class="dn">($971)</td><td class="dn">($1,059)</td></tr><tr><th scope="row">up 10%</th><td>$513.29</td><td class="dn">($1,624)</td><td class="dn">($1,701)</td></tr></tbody></table><p class="oc-plan"><b>Plan per contract</b> Stop at $13.02 costs about ($1,301). Target at $39.05 makes about $1,302.</p><p class="oc-foot">Profit or loss for one contract (100 shares), from an options pricing model that holds implied volatility flat and includes time decay. An estimate, not a prediction. Parentheses mean a loss.</p></aside>
+<aside class="oc" aria-label="SPY contract detail"><div class="oc-title">SPY $740 put, Feb 19, 53 days left, stock $735.54</div><div class="oc-facts"><div><span>Cost to buy</span><b>$1,551</b></div><div><span>Most you can lose</span><b>$1,551</b></div><div><span>Each $1 the stock moves</span><b>about $50</b></div><div><span>Breakeven at expiry</span><b>$724.49 (down 1.5%)</b></div></div><table class="oc-table"><thead><tr><th>Stock moves</th><th>Stock price</th><th>In 1 day</th><th>In 5 days</th></tr></thead><tbody><tr><th scope="row">down 5%</th><td>$698.76</td><td class="up">$2,468</td><td class="up">$2,461</td></tr><tr><th scope="row">down 3%</th><td>$713.47</td><td class="up">$1,326</td><td class="up">$1,301</td></tr><tr><th scope="row">down 1%</th><td>$728.18</td><td class="up">$380</td><td class="up">$341</td></tr><tr><th scope="row">up 1%</th><td>$742.90</td><td class="dn">($345)</td><td class="dn">($390)</td></tr><tr><th scope="row">up 3%</th><td>$757.61</td><td class="dn">($853)</td><td class="dn">($895)</td></tr><tr><th scope="row">up 5%</th><td>$772.32</td><td class="dn">($1,179)</td><td class="dn">($1,212)</td></tr><tr><th scope="row">up 10%</th><td>$809.09</td><td class="dn">($1,497)</td><td class="dn">($1,507)</td></tr></tbody></table><p class="oc-plan"><b>Plan per contract</b> Stop at $7.76 costs about ($775). Target at $23.27 makes about $776.</p><p class="oc-foot">Profit or loss for one contract (100 shares), from an options pricing model that holds implied volatility flat and includes time decay. An estimate, not a prediction. Parentheses mean a loss.</p></aside>
 
-## GOOG PUT: Best Available, Tactical
-- Why: falling with AI names. No company catalyst, so this is the weakest of the three.
-- Trend: 289.20 vs 50 day 289.57 falling, RSI 58.3 on the GOOGL shares. Premarket 285.48.
-- Contract: Feb 19 $300 put, mark $22.10, delta 0.55, IV 37.3%, 53 days, break even $277.90, down 3.9%.
-- Liquidity: Spread 2.7%, open interest 2,315, volume 116 on Dec 24, volume to OI 0.05
-- Plan: Feb 19 expiry, sell within about 3 to 5 trading days, or at +50% ($33.15), stop at 50% down ($11.05). Reports around Feb 3, sell long before it.
-- Condition: bid size was only 12, so check the exit before buying. Void if GOOG is back above $289.60.
+## TLT PUT: Best Available, Tactical
+- Why: the 10 year yield is near 5.03% and markets price about an 85% chance of a January hike. TLT is the long Treasury bond fund.
+- Trend: $79.65, 1.5% under its 50 day ($80.86). That average is still rising, so this is the weakest trend of the three. RSI 42.1.
+- Contract: Feb 19 $80 put, mark $1.45, delta 0.49, IV 12.4%, 53 days, break even $78.55, 1.4% away.
+- Liquidity: Spread 2.1%, open interest 34,250, volume today 1,229, volume to OI 0.04
+- Entry: a break below $79.60.
+- Stop: $0.73 on the contract, or **TLT** back above $80.86.
+- Plan: Feb 19 expiry, sell before the Fed minutes Wednesday 2 PM, or at 50% gain ($2.18). TLT moves slowly, so 50% gain in two days is unlikely.
 
-<aside class="oc" aria-label="GOOG contract detail"><div class="oc-title">GOOG $300 put, Feb 19, 53 days left, stock $289.20</div><div class="oc-facts"><div><span>Cost to buy</span><b>$2,210</b></div><div><span>Most you can lose</span><b>$2,210</b></div><div><span>Each $1 the stock moves</span><b>about $55</b></div><div><span>Breakeven at expiry</span><b>$277.90 (down 3.9%)</b></div></div><table class="oc-table"><thead><tr><th>Stock moves</th><th>Stock price</th><th>In 1 day</th><th>In 5 days</th></tr></thead><tbody><tr><th scope="row">down 5%</th><td>$274.74</td><td class="up">$887</td><td class="up">$842</td></tr><tr><th scope="row">down 3%</th><td>$280.52</td><td class="up">$503</td><td class="up">$453</td></tr><tr><th scope="row">down 1%</th><td>$286.31</td><td class="up">$151</td><td class="up">$95</td></tr><tr><th scope="row">up 1%</th><td>$292.09</td><td class="dn">($171)</td><td class="dn">($229)</td></tr><tr><th scope="row">up 3%</th><td>$297.88</td><td class="dn">($461)</td><td class="dn">($522)</td></tr><tr><th scope="row">up 5%</th><td>$303.66</td><td class="dn">($720)</td><td class="dn">($782)</td></tr><tr><th scope="row">up 10%</th><td>$318.12</td><td class="dn">($1,243)</td><td class="dn">($1,301)</td></tr></tbody></table><p class="oc-plan"><b>Plan per contract</b> Stop at $11.05 costs about ($1,105). Target at $33.15 makes about $1,105.</p><p class="oc-foot">Profit or loss for one contract (100 shares), from an options pricing model that holds implied volatility flat and includes time decay. An estimate, not a prediction. Parentheses mean a loss.</p></aside>
+<aside class="oc" aria-label="TLT contract detail"><div class="oc-title">TLT $80 put, Feb 19, 53 days left, stock $79.65</div><div class="oc-facts"><div><span>Cost to buy</span><b>$145</b></div><div><span>Most you can lose</span><b>$145</b></div><div><span>Each $1 the stock moves</span><b>about $49</b></div><div><span>Breakeven at expiry</span><b>$78.55 (down 1.4%)</b></div></div><table class="oc-table"><thead><tr><th>Stock moves</th><th>Stock price</th><th>In 1 day</th><th>In 5 days</th></tr></thead><tbody><tr><th scope="row">down 5%</th><td>$75.67</td><td class="up">$270</td><td class="up">$270</td></tr><tr><th scope="row">down 3%</th><td>$77.26</td><td class="up">$144</td><td class="up">$141</td></tr><tr><th scope="row">down 1%</th><td>$78.85</td><td class="up">$41</td><td class="up">$37</td></tr><tr><th scope="row">up 1%</th><td>$80.45</td><td class="dn">($36)</td><td class="dn">($40)</td></tr><tr><th scope="row">up 3%</th><td>$82.04</td><td class="dn">($87)</td><td class="dn">($91)</td></tr><tr><th scope="row">up 5%</th><td>$83.63</td><td class="dn">($117)</td><td class="dn">($120)</td></tr><tr><th scope="row">up 10%</th><td>$87.62</td><td class="dn">($142)</td><td class="dn">($143)</td></tr></tbody></table><p class="oc-plan"><b>Plan per contract</b> Stop at $0.73 costs about ($72). Target at $2.18 makes about $73.</p><p class="oc-foot">Profit or loss for one contract (100 shares), from an options pricing model that holds implied volatility flat and includes time decay. An estimate, not a prediction. Parentheses mean a loss.</p></aside>
 
-## Rejected
-- LMT, GD calls: right catalyst, dead chains. Open interest 8 and 92.
-- XOM, CVX calls: both sit below a falling 50 day.
-- MP call: already up 5.5% premarket, 50 day not clearly rising. USAR is still under its 50 day.
-- DIS, V calls: 52 week high within the last 3 sessions.
-- PLTR call: RSI 73. META and NFLX calls: 50 day not rising.
-- WMT call: clears the tactical numbers, but it is a defensive name outside this desk's focus.
-- ORCL put: closed above its 50 day. CRM put: RSI 31, too washed out.
-- AMD, COIN puts: IV about 61% and 76%.
-- Jan 15 contracts from the options board: 18 days left, under the 21 day floor.
+## Gapped Past Entry
+- **TSLA** calls: down 3.1% to $381.24, now under the 50 day ($382.97). **Dead today.**
+- **AAPL** call: $343.15, lost its 50 day ($345.69). The premarket condition failed.
+- **AMZN** Jan 22 $280 call: delta slipped to 0.39 and the spread is 5.9%.
+- **NVDA** Feb 19 $150 put: delta is now 0.62 and only 21 traded. The Jan 22 $140 put replaces it.
+
+## Rejected, and why
+- **MSFT** Feb 19 $465 put: break even 5.1% away, limit 5%. The $470 put has a 5.0% spread and no volume.
+- **GOOG** Feb 19 $300 put: delta 0.61, spread 4.5%, no volume today.
+- **IWM** Feb 19 $270 put: 97 traded, 3 short of the gate. Everything else passes, so recheck later. $736, spread 1.5%.
+- **TSLA** Jan 29 $390 put: passes the numbers, but the stock is already down 3.1% and sits just above its 200 day ($378.92). $2,470.
+- **BAC** Feb 19 $47.50 put: volume 24. Reports Jan 15.
+- **NFLX** Feb 19 $65 call: break even 7.4% away and the 50 day is falling.
+- **MCHP**, **GLNG** calls: insiders bought both, but the 50 day is falling. **DAL** call: open interest 66.
+- **AMD** put: IV 64%. **BRK.B** call: trend passes, spread 5.5%.
 
 ## Dropped for spread
-- RTX Feb $210C 6.0%, GM Feb $90C 5.6%, AMZN Jan 22 $275C 4.3%, TSM Feb $350P 5.8%, MU Feb $760P 7.0%, AMAT Feb $300P 11.4%
+- AVGO Feb $400C 4.7%, JPM Feb $310P 7.4%, UNH Feb $350P 5.6%, SMH Feb $440P 5.2%, XLK Feb $165P 10.2%, CMG Feb $37.50C 9.3%, OXY Feb $52.50C about 15%
 
-The tape is set up for chips and AI to lag while energy, staples and health care hold. A delay or veto of the chip bill, or SPY back above 740, would break the put side.
+## Bottom Line
+Tech is leading down and nothing on the call side has both trend and a tradeable contract. **SPY** back above $740.25, or a delay to the chip bill, ends the put case.
 
 </div>
