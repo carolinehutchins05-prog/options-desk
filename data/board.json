@@ -1,39 +1,382 @@
 {
- "as_of": "Fri Dec 25, 3:37 PM ET",
- "snapshot_date": "2026-12-24",
+ "as_of": "Mon Dec 28, 5:23 PM ET",
+ "snapshot_date": "2026-12-28",
  "spy": {
-  "spy": 740.23,
-  "sma200": 732.85,
+  "spy": 738.58,
+  "sma200": 733.25,
   "above": true
  },
- "contracts_scanned": 549,
- "tickers_scanned": 97,
- "calls_core": [],
+ "contracts_scanned": 459,
+ "tickers_scanned": 75,
+ "calls_core": [
+  {
+   "ticker": "SPY",
+   "name": "",
+   "side": "call",
+   "expiry": "Feb 19",
+   "expiry_iso": "2027-02-19",
+   "dte": 53,
+   "strike": 745.0,
+   "mid": 14.01,
+   "bid": 13.95,
+   "ask": 14.07,
+   "spread_pct": 0.9,
+   "oi": 9220,
+   "volume": 1799,
+   "delta": 0.49,
+   "iv_pct": 13.4,
+   "rv_pct": 13.3,
+   "sigma_move_pct": 1.9,
+   "ret_sigma_pct": 44,
+   "usd_sigma": 624,
+   "breakeven_pct": 2.8,
+   "spot": 738.58,
+   "rsi": 56,
+   "trend": "above its 50 day",
+   "earnings": "ETF, no earnings",
+   "earnings_flag": "after",
+   "cost": 1401,
+   "stop_price": 7.0,
+   "target_price": 21.02,
+   "table": [
+    {
+     "move": -3,
+     "stock": 716.42,
+     "d1": -854,
+     "d5": -929
+    },
+    {
+     "move": -1,
+     "stock": 731.19,
+     "d1": -366,
+     "d5": -462
+    },
+    {
+     "move": 1,
+     "stock": 745.97,
+     "d1": 349,
+     "d5": 242
+    },
+    {
+     "move": 3,
+     "stock": 760.74,
+     "d1": 1290,
+     "d5": 1185
+    },
+    {
+     "move": 5,
+     "stock": 775.51,
+     "d1": 2423,
+     "d5": 2331
+    },
+    {
+     "move": 10,
+     "stock": 812.44,
+     "d1": 5776,
+     "d5": 5718
+    }
+   ]
+  }
+ ],
  "calls_tactical": [
   {
-   "ticker": "AVGO",
-   "name": "Broadcom",
+   "ticker": "QQQ",
+   "name": "",
    "side": "call",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 400.0,
-   "mid": 14.43,
-   "bid": 14.15,
-   "ask": 14.7,
-   "spread_pct": 3.8,
-   "oi": 19248,
-   "volume": 1015,
-   "delta": 0.51,
-   "iv_pct": 37.9,
-   "rv_pct": 58.6,
-   "sigma_move_pct": 8.3,
-   "ret_sigma_pct": 131,
-   "usd_sigma": 1919,
-   "breakeven_pct": 4.0,
-   "spot": 398.38,
+   "expiry": "Jan 29",
+   "expiry_iso": "2027-01-29",
+   "dte": 32,
+   "strike": 690.0,
+   "mid": 10.08,
+   "bid": 9.97,
+   "ask": 10.19,
+   "spread_pct": 2.2,
+   "oi": 3076,
+   "volume": 1529,
+   "delta": 0.41,
+   "iv_pct": 17.5,
+   "rv_pct": 28.3,
+   "sigma_move_pct": 4.0,
+   "ret_sigma_pct": 127,
+   "usd_sigma": 1298,
+   "breakeven_pct": 3.2,
+   "spot": 678.67,
+   "rsi": 56,
+   "trend": "above its 50 day",
+   "earnings": "ETF, no earnings",
+   "earnings_flag": "after",
+   "cost": 1008,
+   "stop_price": 5.04,
+   "target_price": 15.12,
+   "table": [
+    {
+     "move": -3,
+     "stock": 658.31,
+     "d1": -658,
+     "d5": -750
+    },
+    {
+     "move": -1,
+     "stock": 671.88,
+     "d1": -304,
+     "d5": -432
+    },
+    {
+     "move": 1,
+     "stock": 685.46,
+     "d1": 243,
+     "d5": 92
+    },
+    {
+     "move": 3,
+     "stock": 699.03,
+     "d1": 997,
+     "d5": 844
+    },
+    {
+     "move": 5,
+     "stock": 712.6,
+     "d1": 1942,
+     "d5": 1807
+    },
+    {
+     "move": 10,
+     "stock": 746.54,
+     "d1": 4880,
+     "d5": 4807
+    }
+   ]
+  },
+  {
+   "ticker": "PLTR",
+   "name": "Palantir Technologies",
+   "side": "call",
+   "expiry": "Jan 22",
+   "expiry_iso": "2027-01-22",
+   "dte": 25,
+   "strike": 205.0,
+   "mid": 10.25,
+   "bid": 10.05,
+   "ask": 10.45,
+   "spread_pct": 3.9,
+   "oi": 3075,
+   "volume": 215,
+   "delta": 0.56,
+   "iv_pct": 42.1,
+   "rv_pct": 46.1,
+   "sigma_move_pct": 6.5,
+   "ret_sigma_pct": 70,
+   "usd_sigma": 727,
+   "breakeven_pct": 4.1,
+   "spot": 206.82,
+   "rsi": 67,
+   "trend": "above its 50 day",
+   "earnings": "after expiry",
+   "earnings_flag": "after",
+   "cost": 1025,
+   "stop_price": 5.12,
+   "target_price": 15.38,
+   "table": [
+    {
+     "move": -3,
+     "stock": 200.62,
+     "d1": -375,
+     "d5": -486
+    },
+    {
+     "move": -1,
+     "stock": 204.75,
+     "d1": -177,
+     "d5": -292
+    },
+    {
+     "move": 1,
+     "stock": 208.89,
+     "d1": 51,
+     "d5": -63
+    },
+    {
+     "move": 3,
+     "stock": 213.02,
+     "d1": 309,
+     "d5": 199
+    },
+    {
+     "move": 5,
+     "stock": 217.16,
+     "d1": 593,
+     "d5": 491
+    },
+    {
+     "move": 10,
+     "stock": 227.5,
+     "d1": 1401,
+     "d5": 1326
+    }
+   ]
+  },
+  {
+   "ticker": "SPY",
+   "name": "",
+   "side": "call",
+   "expiry": "Jan 29",
+   "expiry_iso": "2027-01-29",
+   "dte": 32,
+   "strike": 745.0,
+   "mid": 9.1,
+   "bid": 9.06,
+   "ask": 9.14,
+   "spread_pct": 0.9,
+   "oi": 9240,
+   "volume": 457,
+   "delta": 0.45,
+   "iv_pct": 12.5,
+   "rv_pct": 13.3,
+   "sigma_move_pct": 1.9,
+   "ret_sigma_pct": 65,
+   "usd_sigma": 594,
+   "breakeven_pct": 2.1,
+   "spot": 738.58,
+   "rsi": 56,
+   "trend": "above its 50 day",
+   "earnings": "ETF, no earnings",
+   "earnings_flag": "after",
+   "cost": 910,
+   "stop_price": 4.55,
+   "target_price": 13.65,
+   "table": [
+    {
+     "move": -3,
+     "stock": 716.42,
+     "d1": -692,
+     "d5": -756
+    },
+    {
+     "move": -1,
+     "stock": 731.19,
+     "d1": -327,
+     "d5": -433
+    },
+    {
+     "move": 1,
+     "stock": 745.97,
+     "d1": 334,
+     "d5": 207
+    },
+    {
+     "move": 3,
+     "stock": 760.74,
+     "d1": 1305,
+     "d5": 1189
+    },
+    {
+     "move": 5,
+     "stock": 775.51,
+     "d1": 2523,
+     "d5": 2434
+    },
+    {
+     "move": 10,
+     "stock": 812.44,
+     "d1": 6053,
+     "d5": 6005
+    }
+   ]
+  },
+  {
+   "ticker": "BRK-B",
+   "name": "Berkshire Hathaway",
+   "side": "call",
+   "expiry": "Feb 19",
+   "expiry_iso": "2027-02-19",
+   "dte": 53,
+   "strike": 590.0,
+   "mid": 16.08,
+   "bid": 15.8,
+   "ask": 16.35,
+   "spread_pct": 3.4,
+   "oi": 2529,
+   "volume": 790,
+   "delta": 0.55,
+   "iv_pct": 15.9,
+   "rv_pct": 12.9,
+   "sigma_move_pct": 1.8,
+   "ret_sigma_pct": 29,
+   "usd_sigma": 471,
+   "breakeven_pct": 2.7,
+   "spot": 590.16,
    "rsi": 66,
    "trend": "above its 50 day",
+   "earnings": "after expiry",
+   "earnings_flag": "after",
+   "cost": 1608,
+   "stop_price": 8.04,
+   "target_price": 24.11,
+   "table": [
+    {
+     "move": -3,
+     "stock": 572.46,
+     "d1": -863,
+     "d5": -944
+    },
+    {
+     "move": -1,
+     "stock": 584.26,
+     "d1": -379,
+     "d5": -471
+    },
+    {
+     "move": 1,
+     "stock": 596.06,
+     "d1": 261,
+     "d5": 165
+    },
+    {
+     "move": 3,
+     "stock": 607.86,
+     "d1": 1045,
+     "d5": 955
+    },
+    {
+     "move": 5,
+     "stock": 619.67,
+     "d1": 1954,
+     "d5": 1874
+    },
+    {
+     "move": 10,
+     "stock": 649.18,
+     "d1": 4575,
+     "d5": 4524
+    }
+   ]
+  }
+ ],
+ "puts_tactical": [
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "side": "put",
+   "expiry": "Feb 19",
+   "expiry_iso": "2027-02-19",
+   "dte": 53,
+   "strike": 150.0,
+   "mid": 14.43,
+   "bid": 14.3,
+   "ask": 14.55,
+   "spread_pct": 1.7,
+   "oi": 42522,
+   "volume": 436,
+   "delta": -0.58,
+   "iv_pct": 47.0,
+   "rv_pct": 57.7,
+   "sigma_move_pct": 8.1,
+   "ret_sigma_pct": 48,
+   "usd_sigma": 691,
+   "breakeven_pct": -4.4,
+   "spot": 141.85,
+   "rsi": 47,
+   "trend": "below its 50 day",
    "earnings": "after expiry",
    "earnings_flag": "after",
    "cost": 1442,
@@ -42,925 +385,175 @@
    "table": [
     {
      "move": -3,
-     "stock": 386.43,
-     "d1": -624,
-     "d5": -820
+     "stock": 146.11,
+     "d1": -266,
+     "d5": -318
     },
     {
      "move": -1,
-     "stock": 394.4,
-     "d1": -295,
-     "d5": -509
+     "stock": 143.27,
+     "d1": -116,
+     "d5": -166
     },
     {
      "move": 1,
-     "stock": 402.36,
-     "d1": 103,
-     "d5": -116
-    },
-    {
-     "move": 3,
-     "stock": 410.33,
-     "d1": 569,
-     "d5": 356
-    },
-    {
-     "move": 5,
-     "stock": 418.3,
-     "d1": 1099,
-     "d5": 902
-    },
-    {
-     "move": 10,
-     "stock": 438.22,
-     "d1": 2650,
-     "d5": 2514
-    }
-   ]
-  },
-  {
-   "ticker": "ORCL",
-   "name": "Oracle Corporation",
-   "side": "call",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 120.0,
-   "mid": 5.45,
-   "bid": 5.35,
-   "ask": 5.55,
-   "spread_pct": 3.7,
-   "oi": 16511,
-   "volume": 4086,
-   "delta": 0.53,
-   "iv_pct": 45.2,
-   "rv_pct": 67.7,
-   "sigma_move_pct": 9.5,
-   "ret_sigma_pct": 123,
-   "usd_sigma": 682,
-   "breakeven_pct": 4.5,
-   "spot": 120.04,
-   "rsi": 58,
-   "trend": "above its 50 day",
-   "earnings": "after expiry",
-   "earnings_flag": "after",
-   "cost": 545,
-   "stop_price": 2.72,
-   "target_price": 8.17,
-   "table": [
-    {
-     "move": -3,
-     "stock": 116.44,
-     "d1": -206,
-     "d5": -278
-    },
-    {
-     "move": -1,
-     "stock": 118.84,
-     "d1": -98,
-     "d5": -175
-    },
-    {
-     "move": 1,
-     "stock": 121.24,
-     "d1": 27,
-     "d5": -51
-    },
-    {
-     "move": 3,
-     "stock": 123.64,
-     "d1": 169,
-     "d5": 93
-    },
-    {
-     "move": 5,
-     "stock": 126.04,
-     "d1": 327,
-     "d5": 256
-    },
-    {
-     "move": 10,
-     "stock": 132.04,
-     "d1": 782,
-     "d5": 729
-    }
-   ]
-  },
-  {
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "side": "call",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 275.0,
-   "mid": 7.05,
-   "bid": 7.0,
-   "ask": 7.1,
-   "spread_pct": 1.4,
-   "oi": 77865,
-   "volume": 2159,
-   "delta": 0.51,
-   "iv_pct": 26.5,
-   "rv_pct": 35.3,
-   "sigma_move_pct": 5.0,
-   "ret_sigma_pct": 108,
-   "usd_sigma": 766,
-   "breakeven_pct": 2.9,
-   "spot": 274.21,
-   "rsi": 63,
-   "trend": "above its 50 day",
-   "earnings": "after expiry",
-   "earnings_flag": "after",
-   "cost": 705,
-   "stop_price": 3.52,
-   "target_price": 10.57,
-   "table": [
-    {
-     "move": -3,
-     "stock": 265.98,
-     "d1": -373,
-     "d5": -463
-    },
-    {
-     "move": -1,
-     "stock": 271.47,
-     "d1": -165,
-     "d5": -270
-    },
-    {
-     "move": 1,
-     "stock": 276.95,
-     "d1": 112,
-     "d5": 3
-    },
-    {
-     "move": 3,
-     "stock": 282.44,
-     "d1": 456,
-     "d5": 354
-    },
-    {
-     "move": 5,
-     "stock": 287.92,
-     "d1": 859,
-     "d5": 772
-    },
-    {
-     "move": 10,
-     "stock": 301.63,
-     "d1": 2048,
-     "d5": 2004
-    }
-   ]
-  },
-  {
-   "ticker": "GEV",
-   "name": "GE Vernova",
-   "side": "call",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 820.0,
-   "mid": 30.95,
-   "bid": 30.6,
-   "ask": 31.3,
-   "spread_pct": 2.3,
-   "oi": 6081,
-   "volume": 91,
-   "delta": 0.5,
-   "iv_pct": 41.5,
-   "rv_pct": 54.0,
-   "sigma_move_pct": 7.6,
-   "ret_sigma_pct": 107,
-   "usd_sigma": 3340,
-   "breakeven_pct": 4.6,
-   "spot": 813.74,
-   "rsi": 55,
-   "trend": "above its 50 day",
-   "earnings": "after expiry",
-   "earnings_flag": "after",
-   "cost": 3095,
-   "stop_price": 15.48,
-   "target_price": 46.43,
-   "table": [
-    {
-     "move": -3,
-     "stock": 789.33,
-     "d1": -1236,
-     "d5": -1676
-    },
-    {
-     "move": -1,
-     "stock": 805.6,
-     "d1": -566,
-     "d5": -1044
-    },
-    {
-     "move": 1,
-     "stock": 821.88,
-     "d1": 235,
-     "d5": -259
-    },
-    {
-     "move": 3,
-     "stock": 838.15,
-     "d1": 1164,
-     "d5": 677
-    },
-    {
-     "move": 5,
-     "stock": 854.43,
-     "d1": 2214,
-     "d5": 1753
-    },
-    {
-     "move": 10,
-     "stock": 895.11,
-     "d1": 5291,
-     "d5": 4949
-    }
-   ]
-  },
-  {
-   "ticker": "META",
-   "name": "Meta Platforms",
-   "side": "call",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 750.0,
-   "mid": 16.6,
-   "bid": 16.4,
-   "ask": 16.8,
-   "spread_pct": 2.4,
-   "oi": 67258,
-   "volume": 1586,
-   "delta": 0.43,
-   "iv_pct": 30.1,
-   "rv_pct": 37.4,
-   "sigma_move_pct": 5.3,
-   "ret_sigma_pct": 105,
-   "usd_sigma": 1771,
-   "breakeven_pct": 4.0,
-   "spot": 736.89,
-   "rsi": 67,
-   "trend": "above its 50 day",
-   "earnings": "after expiry",
-   "earnings_flag": "after",
-   "cost": 1660,
-   "stop_price": 8.3,
-   "target_price": 24.9,
-   "table": [
-    {
-     "move": -3,
-     "stock": 714.78,
-     "d1": -873,
-     "d5": -1121
-    },
-    {
-     "move": -1,
-     "stock": 729.52,
-     "d1": -405,
-     "d5": -704
-    },
-    {
-     "move": 1,
-     "stock": 744.26,
-     "d1": 219,
-     "d5": -110
-    },
-    {
-     "move": 3,
-     "stock": 759.0,
-     "d1": 1003,
-     "d5": 672
-    },
-    {
-     "move": 5,
-     "stock": 773.73,
-     "d1": 1941,
-     "d5": 1632
-    },
-    {
-     "move": 10,
-     "stock": 810.58,
-     "d1": 4830,
-     "d5": 4635
-    }
-   ]
-  },
-  {
-   "ticker": "CMG",
-   "name": "Chipotle Mexican Grill",
-   "side": "call",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 37.5,
-   "mid": 1.05,
-   "bid": 1.03,
-   "ask": 1.07,
-   "spread_pct": 3.8,
-   "oi": 5797,
-   "volume": 281,
-   "delta": 0.48,
-   "iv_pct": 32.0,
-   "rv_pct": 41.3,
-   "sigma_move_pct": 5.8,
-   "ret_sigma_pct": 103,
-   "usd_sigma": 110,
-   "breakeven_pct": 3.7,
-   "spot": 37.17,
-   "rsi": 53,
-   "trend": "above its 50 day",
-   "earnings": "after expiry",
-   "earnings_flag": "after",
-   "cost": 105,
-   "stop_price": 0.53,
-   "target_price": 1.58,
-   "table": [
-    {
-     "move": -3,
-     "stock": 36.05,
-     "d1": -52,
-     "d5": -67
-    },
-    {
-     "move": -1,
-     "stock": 36.8,
-     "d1": -25,
-     "d5": -41
-    },
-    {
-     "move": 1,
-     "stock": 37.54,
-     "d1": 11,
-     "d5": -7
-    },
-    {
-     "move": 3,
-     "stock": 38.29,
-     "d1": 53,
-     "d5": 36
-    },
-    {
-     "move": 5,
-     "stock": 39.03,
-     "d1": 103,
-     "d5": 87
-    },
-    {
-     "move": 10,
-     "stock": 40.89,
-     "d1": 251,
-     "d5": 241
-    }
-   ]
-  },
-  {
-   "ticker": "NFLX",
-   "name": "Netflix",
-   "side": "call",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 66.0,
-   "mid": 1.85,
-   "bid": 1.82,
-   "ask": 1.88,
-   "spread_pct": 3.2,
-   "oi": 6712,
-   "volume": 1097,
-   "delta": 0.49,
-   "iv_pct": 30.8,
-   "rv_pct": 37.4,
-   "sigma_move_pct": 5.3,
-   "ret_sigma_pct": 93,
-   "usd_sigma": 176,
-   "breakeven_pct": 3.4,
-   "spot": 65.59,
-   "rsi": 63,
-   "trend": "above its 50 day",
-   "earnings": "after expiry",
-   "earnings_flag": "after",
-   "cost": 185,
-   "stop_price": 0.93,
-   "target_price": 2.78,
-   "table": [
-    {
-     "move": -3,
-     "stock": 63.62,
-     "d1": -92,
-     "d5": -117
-    },
-    {
-     "move": -1,
-     "stock": 64.93,
-     "d1": -43,
-     "d5": -71
-    },
-    {
-     "move": 1,
-     "stock": 66.25,
-     "d1": 21,
-     "d5": -9
-    },
-    {
-     "move": 3,
-     "stock": 67.56,
-     "d1": 98,
-     "d5": 69
-    },
-    {
-     "move": 5,
-     "stock": 68.87,
-     "d1": 188,
-     "d5": 162
-    },
-    {
-     "move": 10,
-     "stock": 72.15,
-     "d1": 456,
-     "d5": 441
-    }
-   ]
-  },
-  {
-   "ticker": "PLTR",
-   "name": "Palantir Technologies",
-   "side": "call",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 210.0,
-   "mid": 7.35,
-   "bid": 7.25,
-   "ask": 7.45,
-   "spread_pct": 2.7,
-   "oi": 19261,
-   "volume": 435,
-   "delta": 0.49,
-   "iv_pct": 39.3,
-   "rv_pct": 46.6,
-   "sigma_move_pct": 6.6,
-   "ret_sigma_pct": 93,
-   "usd_sigma": 691,
-   "breakeven_pct": 4.4,
-   "spot": 208.16,
-   "rsi": 68,
-   "trend": "above its 50 day",
-   "earnings": "after expiry",
-   "earnings_flag": "after",
-   "cost": 735,
-   "stop_price": 3.67,
-   "target_price": 11.02,
-   "table": [
-    {
-     "move": -3,
-     "stock": 201.92,
-     "d1": -310,
-     "d5": -415
-    },
-    {
-     "move": -1,
-     "stock": 206.08,
-     "d1": -143,
-     "d5": -259
-    },
-    {
-     "move": 1,
-     "stock": 210.24,
-     "d1": 58,
-     "d5": -62
-    },
-    {
-     "move": 3,
-     "stock": 214.4,
-     "d1": 294,
-     "d5": 176
-    },
-    {
-     "move": 5,
-     "stock": 218.57,
-     "d1": 563,
-     "d5": 451
-    },
-    {
-     "move": 10,
-     "stock": 228.98,
-     "d1": 1355,
-     "d5": 1275
-    }
-   ]
-  },
-  {
-   "ticker": "TSLA",
-   "name": "Tesla, Inc.",
-   "side": "call",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 400.0,
-   "mid": 10.72,
-   "bid": 10.65,
-   "ask": 10.8,
-   "spread_pct": 1.4,
-   "oi": 35870,
-   "volume": 2483,
-   "delta": 0.45,
-   "iv_pct": 34.4,
-   "rv_pct": 38.8,
-   "sigma_move_pct": 5.5,
-   "ret_sigma_pct": 91,
-   "usd_sigma": 985,
-   "breakeven_pct": 4.4,
-   "spot": 393.52,
-   "rsi": 54,
-   "trend": "above its 50 day",
-   "earnings": "after expiry",
-   "earnings_flag": "after",
-   "cost": 1072,
-   "stop_price": 5.36,
-   "target_price": 16.09,
-   "table": [
-    {
-     "move": -3,
-     "stock": 381.71,
-     "d1": -501,
-     "d5": -663
-    },
-    {
-     "move": -1,
-     "stock": 389.58,
-     "d1": -225,
-     "d5": -413
-    },
-    {
-     "move": 1,
-     "stock": 397.46,
-     "d1": 124,
-     "d5": -77
-    },
-    {
-     "move": 3,
-     "stock": 405.33,
-     "d1": 549,
-     "d5": 347
-    },
-    {
-     "move": 5,
-     "stock": 413.2,
-     "d1": 1047,
-     "d5": 856
-    },
-    {
-     "move": 10,
-     "stock": 432.87,
-     "d1": 2554,
-     "d5": 2422
-    }
-   ]
-  },
-  {
-   "ticker": "V",
-   "name": "Visa Inc.",
-   "side": "call",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 450.0,
-   "mid": 6.97,
-   "bid": 6.9,
-   "ask": 7.05,
-   "spread_pct": 2.2,
-   "oi": 2295,
-   "volume": 173,
-   "delta": 0.48,
-   "iv_pct": 17.6,
-   "rv_pct": 17.9,
-   "sigma_move_pct": 2.5,
-   "ret_sigma_pct": 72,
-   "usd_sigma": 505,
-   "breakeven_pct": 2.1,
-   "spot": 447.41,
-   "rsi": 67,
-   "trend": "above its 50 day",
-   "earnings": "after expiry",
-   "earnings_flag": "after",
-   "cost": 698,
-   "stop_price": 3.49,
-   "target_price": 10.46,
-   "table": [
-    {
-     "move": -3,
-     "stock": 433.99,
-     "d1": -492,
-     "d5": -569
-    },
-    {
-     "move": -1,
-     "stock": 442.94,
-     "d1": -232,
-     "d5": -344
-    },
-    {
-     "move": 1,
-     "stock": 451.88,
-     "d1": 188,
-     "d5": 64
-    },
-    {
-     "move": 3,
-     "stock": 460.83,
-     "d1": 770,
-     "d5": 661
-    },
-    {
-     "move": 5,
-     "stock": 469.78,
-     "d1": 1485,
-     "d5": 1405
-    },
-    {
-     "move": 10,
-     "stock": 492.15,
-     "d1": 3574,
-     "d5": 3540
-    }
-   ]
-  }
- ],
- "puts_tactical": [
-  {
-   "ticker": "MU",
-   "name": "Micron Technology",
-   "side": "put",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 780.0,
-   "mid": 51.25,
-   "bid": 50.6,
-   "ask": 51.9,
-   "spread_pct": 2.5,
-   "oi": 4720,
-   "volume": 288,
-   "delta": -0.54,
-   "iv_pct": 55.5,
-   "rv_pct": 90.0,
-   "sigma_move_pct": 12.7,
-   "ret_sigma_pct": 124,
-   "usd_sigma": 6431,
-   "breakeven_pct": -4.1,
-   "spot": 760.19,
-   "rsi": 49,
-   "trend": "below its 50 day",
-   "earnings": "after expiry",
-   "earnings_flag": "after",
-   "cost": 5125,
-   "stop_price": 25.62,
-   "target_price": 76.88,
-   "table": [
-    {
-     "move": -3,
-     "stock": 783.0,
-     "d1": -1380,
-     "d5": -1952
-    },
-    {
-     "move": -1,
-     "stock": 767.79,
-     "d1": -652,
-     "d5": -1212
-    },
-    {
-     "move": 1,
-     "stock": 752.59,
-     "d1": 166,
-     "d5": -367
-    },
-    {
-     "move": 3,
-     "stock": 737.38,
-     "d1": 1074,
-     "d5": 583
-    },
-    {
-     "move": 5,
-     "stock": 722.18,
-     "d1": 2070,
-     "d5": 1633
-    },
-    {
-     "move": 10,
-     "stock": 684.17,
-     "d1": 4917,
-     "d5": 4641
-    }
-   ]
-  },
-  {
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "side": "put",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 145.0,
-   "mid": 7.92,
-   "bid": 7.85,
-   "ask": 8.0,
-   "spread_pct": 1.9,
-   "oi": 40886,
-   "volume": 1038,
-   "delta": -0.55,
-   "iv_pct": 45.9,
-   "rv_pct": 57.7,
-   "sigma_move_pct": 8.1,
-   "ret_sigma_pct": 89,
-   "usd_sigma": 712,
-   "breakeven_pct": -3.4,
-   "spot": 141.83,
-   "rsi": 48,
-   "trend": "below its 50 day",
-   "earnings": "after expiry",
-   "earnings_flag": "after",
-   "cost": 792,
-   "stop_price": 3.96,
-   "target_price": 11.89,
-   "table": [
-    {
-     "move": -3,
-     "stock": 146.08,
-     "d1": -243,
-     "d5": -331
-    },
-    {
-     "move": -1,
-     "stock": 143.25,
-     "d1": -109,
-     "d5": -195
-    },
-    {
-     "move": 1,
-     "stock": 140.41,
+     "stock": 140.43,
      "d1": 46,
-     "d5": -35
+     "d5": -1
     },
     {
      "move": 3,
-     "stock": 137.58,
+     "stock": 137.59,
      "d1": 221,
-     "d5": 149
+     "d5": 178
     },
     {
      "move": 5,
-     "stock": 134.74,
-     "d1": 416,
-     "d5": 354
+     "stock": 134.76,
+     "d1": 408,
+     "d5": 369
     },
     {
      "move": 10,
-     "stock": 127.65,
-     "d1": 977,
-     "d5": 945
+     "stock": 127.67,
+     "d1": 926,
+     "d5": 899
     }
    ]
   },
   {
-   "ticker": "UNH",
-   "name": "UnitedHealth Group",
+   "ticker": "IWM",
+   "name": "",
    "side": "put",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 350.0,
-   "mid": 11.85,
-   "bid": 11.75,
-   "ask": 11.95,
-   "spread_pct": 1.7,
-   "oi": 6116,
-   "volume": 268,
-   "delta": -0.47,
-   "iv_pct": 36.5,
-   "rv_pct": 27.9,
-   "sigma_move_pct": 3.9,
-   "ret_sigma_pct": 47,
-   "usd_sigma": 566,
-   "breakeven_pct": -3.5,
-   "spot": 350.35,
-   "rsi": 46,
-   "trend": "below its 50 day",
-   "earnings": "Jan 15",
-   "earnings_flag": "before_expiry",
-   "cost": 1185,
-   "stop_price": 5.92,
-   "target_price": 17.77,
-   "table": [
-    {
-     "move": -3,
-     "stock": 360.86,
-     "d1": -475,
-     "d5": -633
-    },
-    {
-     "move": -1,
-     "stock": 353.85,
-     "d1": -212,
-     "d5": -378
-    },
-    {
-     "move": 1,
-     "stock": 346.85,
-     "d1": 113,
-     "d5": -50
-    },
-    {
-     "move": 3,
-     "stock": 339.84,
-     "d1": 503,
-     "d5": 353
-    },
-    {
-     "move": 5,
-     "stock": 332.83,
-     "d1": 956,
-     "d5": 829
-    },
-    {
-     "move": 10,
-     "stock": 315.32,
-     "d1": 2331,
-     "d5": 2277
-    }
-   ]
-  },
-  {
-   "ticker": "JPM",
-   "name": "JPMorgan Chase",
-   "side": "put",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 310.0,
-   "mid": 8.07,
-   "bid": 8.0,
-   "ask": 8.15,
-   "spread_pct": 1.9,
-   "oi": 5702,
-   "volume": 135,
-   "delta": -0.45,
-   "iv_pct": 30.2,
-   "rv_pct": 20.5,
-   "sigma_move_pct": 2.9,
-   "ret_sigma_pct": 39,
-   "usd_sigma": 320,
-   "breakeven_pct": -3.1,
-   "spot": 311.5,
+   "expiry": "Feb 19",
+   "expiry_iso": "2027-02-19",
+   "dte": 53,
+   "strike": 266.0,
+   "mid": 5.27,
+   "bid": 5.24,
+   "ask": 5.3,
+   "spread_pct": 1.1,
+   "oi": 2386,
+   "volume": 55,
+   "delta": -0.42,
+   "iv_pct": 16.2,
+   "rv_pct": 14.1,
+   "sigma_move_pct": 2.0,
+   "ret_sigma_pct": 41,
+   "usd_sigma": 218,
+   "breakeven_pct": -2.4,
+   "spot": 267.21,
    "rsi": 48,
    "trend": "below its 50 day",
-   "earnings": "Jan 14",
-   "earnings_flag": "before_expiry",
-   "cost": 807,
-   "stop_price": 4.04,
-   "target_price": 12.11,
+   "earnings": "ETF, no earnings",
+   "earnings_flag": "after",
+   "cost": 527,
+   "stop_price": 2.63,
+   "target_price": 7.9,
    "table": [
     {
      "move": -3,
-     "stock": 320.85,
-     "d1": -382,
-     "d5": -489
+     "stock": 275.23,
+     "d1": -277,
+     "d5": -302
     },
     {
      "move": -1,
-     "stock": 314.62,
-     "d1": -171,
-     "d5": -290
+     "stock": 269.88,
+     "d1": -116,
+     "d5": -144
     },
     {
      "move": 1,
-     "stock": 308.38,
-     "d1": 104,
-     "d5": -14
+     "stock": 264.54,
+     "d1": 108,
+     "d5": 80
     },
     {
      "move": 3,
-     "stock": 302.15,
-     "d1": 449,
-     "d5": 342
+     "stock": 259.19,
+     "d1": 402,
+     "d5": 379
     },
     {
      "move": 5,
-     "stock": 295.93,
-     "d1": 861,
-     "d5": 775
+     "stock": 253.85,
+     "d1": 764,
+     "d5": 749
     },
     {
      "move": 10,
-     "stock": 280.35,
-     "d1": 2135,
-     "d5": 2112
+     "stock": 240.49,
+     "d1": 1897,
+     "d5": 1903
+    }
+   ]
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "side": "put",
+   "expiry": "Feb 19",
+   "expiry_iso": "2027-02-19",
+   "dte": 53,
+   "strike": 340.0,
+   "mid": 10.6,
+   "bid": 10.5,
+   "ask": 10.7,
+   "spread_pct": 1.9,
+   "oi": 8581,
+   "volume": 244,
+   "delta": -0.41,
+   "iv_pct": 26.1,
+   "rv_pct": 22.8,
+   "sigma_move_pct": 3.2,
+   "ret_sigma_pct": 39,
+   "usd_sigma": 421,
+   "breakeven_pct": -4.3,
+   "spot": 344.33,
+   "rsi": 50,
+   "trend": "below its 50 day",
+   "earnings": "Jan 28",
+   "earnings_flag": "before_expiry",
+   "cost": 1060,
+   "stop_price": 5.3,
+   "target_price": 15.9,
+   "table": [
+    {
+     "move": -3,
+     "stock": 354.66,
+     "d1": -393,
+     "d5": -453
+    },
+    {
+     "move": -1,
+     "stock": 347.77,
+     "d1": -167,
+     "d5": -230
+    },
+    {
+     "move": 1,
+     "stock": 340.89,
+     "d1": 110,
+     "d5": 47
+    },
+    {
+     "move": 3,
+     "stock": 334.0,
+     "d1": 443,
+     "d5": 383
+    },
+    {
+     "move": 5,
+     "stock": 327.11,
+     "d1": 833,
+     "d5": 779
+    },
+    {
+     "move": 10,
+     "stock": 309.9,
+     "d1": 2044,
+     "d5": 2016
     }
    ]
   },
@@ -970,65 +563,133 @@
    "side": "put",
    "expiry": "Feb 19",
    "expiry_iso": "2027-02-19",
-   "dte": 57,
+   "dte": 53,
    "strike": 470.0,
-   "mid": 26.02,
-   "bid": 25.6,
-   "ask": 26.45,
-   "spread_pct": 3.3,
-   "oi": 3522,
-   "volume": 148,
-   "delta": -0.48,
-   "iv_pct": 35.1,
+   "mid": 27.07,
+   "bid": 26.65,
+   "ask": 27.5,
+   "spread_pct": 3.1,
+   "oi": 3572,
+   "volume": 174,
+   "delta": -0.5,
+   "iv_pct": 35.8,
    "rv_pct": 32.8,
    "sigma_move_pct": 4.6,
-   "ret_sigma_pct": 36,
-   "usd_sigma": 940,
-   "breakeven_pct": -4.9,
-   "spot": 466.63,
+   "ret_sigma_pct": 35,
+   "usd_sigma": 974,
+   "breakeven_pct": -4.5,
+   "spot": 463.73,
    "rsi": 49,
    "trend": "below its 50 day",
    "earnings": "Jan 27",
    "earnings_flag": "before_expiry",
-   "cost": 2602,
-   "stop_price": 13.01,
-   "target_price": 39.04,
+   "cost": 2708,
+   "stop_price": 13.54,
+   "target_price": 40.61,
    "table": [
     {
      "move": -3,
-     "stock": 480.63,
-     "d1": -709,
-     "d5": -825
+     "stock": 477.64,
+     "d1": -734,
+     "d5": -858
     },
     {
      "move": -1,
-     "stock": 471.3,
-     "d1": -324,
-     "d5": -440
+     "stock": 468.37,
+     "d1": -334,
+     "d5": -457
     },
     {
      "move": 1,
-     "stock": 461.96,
-     "d1": 113,
-     "d5": 0
+     "stock": 459.09,
+     "d1": 119,
+     "d5": 1
     },
     {
      "move": 3,
-     "stock": 452.63,
-     "d1": 603,
-     "d5": 497
+     "stock": 449.82,
+     "d1": 627,
+     "d5": 516
     },
     {
      "move": 5,
-     "stock": 443.3,
-     "d1": 1149,
-     "d5": 1051
+     "stock": 440.54,
+     "d1": 1189,
+     "d5": 1088
     },
     {
      "move": 10,
-     "stock": 419.97,
-     "d1": 2741,
-     "d5": 2675
+     "stock": 417.36,
+     "d1": 2821,
+     "d5": 2755
+    }
+   ]
+  },
+  {
+   "ticker": "KO",
+   "name": "Coca-Cola Company (The)",
+   "side": "put",
+   "expiry": "Feb 19",
+   "expiry_iso": "2027-02-19",
+   "dte": 53,
+   "strike": 95.0,
+   "mid": 2.75,
+   "bid": 2.7,
+   "ask": 2.79,
+   "spread_pct": 3.3,
+   "oi": 4116,
+   "volume": 251,
+   "delta": -0.46,
+   "iv_pct": 20.5,
+   "rv_pct": 16.2,
+   "sigma_move_pct": 2.3,
+   "ret_sigma_pct": 31,
+   "usd_sigma": 87,
+   "breakeven_pct": -2.7,
+   "spot": 94.86,
+   "rsi": 52,
+   "trend": "below its 50 day",
+   "earnings": "Feb 9",
+   "earnings_flag": "before_expiry",
+   "cost": 274,
+   "stop_price": 1.37,
+   "target_price": 4.12,
+   "table": [
+    {
+     "move": -3,
+     "stock": 97.71,
+     "d1": -121,
+     "d5": -134
+    },
+    {
+     "move": -1,
+     "stock": 95.81,
+     "d1": -53,
+     "d5": -66
+    },
+    {
+     "move": 1,
+     "stock": 93.91,
+     "d1": 33,
+     "d5": 21
+    },
+    {
+     "move": 3,
+     "stock": 92.01,
+     "d1": 139,
+     "d5": 128
+    },
+    {
+     "move": 5,
+     "stock": 90.12,
+     "d1": 264,
+     "d5": 256
+    },
+    {
+     "move": 10,
+     "stock": 85.37,
+     "d1": 645,
+     "d5": 644
     }
    ]
   },
@@ -1036,203 +697,339 @@
    "ticker": "BAC",
    "name": "Bank of America",
    "side": "put",
-   "expiry": "Jan 15",
-   "expiry_iso": "2027-01-15",
-   "dte": 22,
-   "strike": 48.0,
-   "mid": 1.66,
-   "bid": 1.64,
-   "ask": 1.68,
-   "spread_pct": 2.4,
-   "oi": 4663,
-   "volume": 63,
-   "delta": -0.53,
-   "iv_pct": 30.7,
-   "rv_pct": 19.4,
-   "sigma_move_pct": 2.7,
-   "ret_sigma_pct": 33,
-   "usd_sigma": 55,
-   "breakeven_pct": -2.3,
-   "spot": 47.45,
-   "rsi": 50,
+   "expiry": "Feb 19",
+   "expiry_iso": "2027-02-19",
+   "dte": 53,
+   "strike": 47.5,
+   "mid": 1.97,
+   "bid": 1.95,
+   "ask": 1.98,
+   "spread_pct": 1.5,
+   "oi": 6493,
+   "volume": 547,
+   "delta": -0.48,
+   "iv_pct": 27.3,
+   "rv_pct": 18.4,
+   "sigma_move_pct": 2.6,
+   "ret_sigma_pct": 26,
+   "usd_sigma": 51,
+   "breakeven_pct": -3.6,
+   "spot": 47.22,
+   "rsi": 49,
    "trend": "below its 50 day",
    "earnings": "Jan 15",
    "earnings_flag": "before_expiry",
-   "cost": 166,
-   "stop_price": 0.83,
-   "target_price": 2.49,
+   "cost": 196,
+   "stop_price": 0.98,
+   "target_price": 2.95,
    "table": [
     {
      "move": -3,
-     "stock": 48.87,
-     "d1": -72,
-     "d5": -91
+     "stock": 48.63,
+     "d1": -65,
+     "d5": -74
     },
     {
      "move": -1,
-     "stock": 47.92,
-     "d1": -32,
-     "d5": -51
+     "stock": 47.69,
+     "d1": -27,
+     "d5": -36
     },
     {
      "move": 1,
-     "stock": 46.98,
+     "stock": 46.74,
      "d1": 18,
-     "d5": 1
+     "d5": 9
     },
     {
      "move": 3,
-     "stock": 46.03,
-     "d1": 79,
-     "d5": 64
+     "stock": 45.8,
+     "d1": 71,
+     "d5": 62
     },
     {
      "move": 5,
-     "stock": 45.08,
-     "d1": 148,
-     "d5": 137
+     "stock": 44.85,
+     "d1": 130,
+     "d5": 123
     },
     {
      "move": 10,
-     "stock": 42.71,
-     "d1": 353,
-     "d5": 351
+     "stock": 42.49,
+     "d1": 308,
+     "d5": 305
     }
    ]
   },
   {
-   "ticker": "CRM",
-   "name": "Salesforce",
+   "ticker": "WMT",
+   "name": "Walmart",
    "side": "put",
    "expiry": "Feb 19",
    "expiry_iso": "2027-02-19",
-   "dte": 57,
-   "strike": 160.0,
-   "mid": 11.0,
-   "bid": 10.8,
-   "ask": 11.2,
-   "spread_pct": 3.6,
-   "oi": 2425,
-   "volume": 114,
-   "delta": -0.51,
-   "iv_pct": 39.4,
-   "rv_pct": 34.4,
-   "sigma_move_pct": 4.8,
-   "ret_sigma_pct": 30,
-   "usd_sigma": 338,
-   "breakeven_pct": -4.9,
-   "spot": 156.67,
-   "rsi": 26,
+   "dte": 53,
+   "strike": 125.0,
+   "mid": 5.25,
+   "bid": 5.15,
+   "ask": 5.35,
+   "spread_pct": 3.8,
+   "oi": 3845,
+   "volume": 186,
+   "delta": -0.48,
+   "iv_pct": 28.0,
+   "rv_pct": 20.0,
+   "sigma_move_pct": 2.8,
+   "ret_sigma_pct": 25,
+   "usd_sigma": 135,
+   "breakeven_pct": -3.7,
+   "spot": 124.33,
+   "rsi": 50,
    "trend": "below its 50 day",
-   "earnings": "after expiry",
-   "earnings_flag": "after",
-   "cost": 1100,
-   "stop_price": 5.5,
-   "target_price": 16.5,
+   "earnings": "Feb 18",
+   "earnings_flag": "before_expiry",
+   "cost": 525,
+   "stop_price": 2.62,
+   "target_price": 7.88,
    "table": [
     {
      "move": -3,
-     "stock": 161.37,
-     "d1": -267,
-     "d5": -312
+     "stock": 128.06,
+     "d1": -180,
+     "d5": -205
     },
     {
      "move": -1,
-     "stock": 158.24,
-     "d1": -127,
-     "d5": -171
+     "stock": 125.57,
+     "d1": -82,
+     "d5": -107
     },
     {
      "move": 1,
-     "stock": 155.1,
-     "d1": 30,
-     "d5": -13
+     "stock": 123.09,
+     "d1": 35,
+     "d5": 11
     },
     {
      "move": 3,
-     "stock": 151.97,
-     "d1": 202,
-     "d5": 162
+     "stock": 120.6,
+     "d1": 170,
+     "d5": 148
     },
     {
      "move": 5,
-     "stock": 148.84,
-     "d1": 391,
-     "d5": 354
+     "stock": 118.11,
+     "d1": 324,
+     "d5": 305
     },
     {
      "move": 10,
-     "stock": 141.0,
-     "d1": 929,
-     "d5": 903
+     "stock": 111.9,
+     "d1": 782,
+     "d5": 773
     }
    ]
   },
   {
-   "ticker": "GOOG",
-   "name": "Alphabet Inc. (Class C)",
+   "ticker": "GOOGL",
+   "name": "Alphabet Inc. (Class A)",
    "side": "put",
    "expiry": "Feb 19",
    "expiry_iso": "2027-02-19",
-   "dte": 57,
+   "dte": 53,
    "strike": 300.0,
-   "mid": 22.0,
-   "bid": 21.85,
-   "ask": 22.15,
-   "spread_pct": 1.4,
-   "oi": 2396,
-   "volume": 116,
-   "delta": -0.55,
-   "iv_pct": 37.1,
-   "rv_pct": 29.1,
-   "sigma_move_pct": 4.1,
-   "ret_sigma_pct": 28,
-   "usd_sigma": 609,
-   "breakeven_pct": -3.9,
-   "spot": 289.2,
-   "rsi": 56,
+   "mid": 21.3,
+   "bid": 21.0,
+   "ask": 21.6,
+   "spread_pct": 2.8,
+   "oi": 5182,
+   "volume": 89,
+   "delta": -0.54,
+   "iv_pct": 38.7,
+   "rv_pct": 27.0,
+   "sigma_move_pct": 3.8,
+   "ret_sigma_pct": 23,
+   "usd_sigma": 497,
+   "breakeven_pct": -4.2,
+   "spot": 290.79,
+   "rsi": 54,
    "trend": "below its 50 day",
    "earnings": "Feb 3",
    "earnings_flag": "before_expiry",
-   "cost": 2200,
-   "stop_price": 11.0,
-   "target_price": 33.0,
+   "cost": 2130,
+   "stop_price": 10.65,
+   "target_price": 31.95,
    "table": [
     {
      "move": -3,
-     "stock": 297.88,
-     "d1": -491,
-     "d5": -570
+     "stock": 299.51,
+     "d1": -510,
+     "d5": -596
     },
     {
      "move": -1,
-     "stock": 292.09,
-     "d1": -203,
-     "d5": -279
+     "stock": 293.7,
+     "d1": -231,
+     "d5": -314
     },
     {
      "move": 1,
-     "stock": 286.31,
-     "d1": 116,
-     "d5": 44
+     "stock": 287.88,
+     "d1": 79,
+     "d5": 0
     },
     {
      "move": 3,
-     "stock": 280.52,
-     "d1": 466,
-     "d5": 400
+     "stock": 282.07,
+     "d1": 421,
+     "d5": 348
     },
     {
      "move": 5,
-     "stock": 274.74,
-     "d1": 846,
-     "d5": 788
+     "stock": 276.25,
+     "d1": 793,
+     "d5": 727
     },
     {
      "move": 10,
-     "stock": 260.28,
-     "d1": 1923,
-     "d5": 1887
+     "stock": 261.71,
+     "d1": 1850,
+     "d5": 1808
+    }
+   ]
+  },
+  {
+   "ticker": "XOM",
+   "name": "ExxonMobil",
+   "side": "put",
+   "expiry": "Feb 19",
+   "expiry_iso": "2027-02-19",
+   "dte": 53,
+   "strike": 160.0,
+   "mid": 5.85,
+   "bid": 5.75,
+   "ask": 5.95,
+   "spread_pct": 3.4,
+   "oi": 2561,
+   "volume": 91,
+   "delta": -0.43,
+   "iv_pct": 28.6,
+   "rv_pct": 18.0,
+   "sigma_move_pct": 2.5,
+   "ret_sigma_pct": 22,
+   "usd_sigma": 130,
+   "breakeven_pct": -4.5,
+   "spot": 161.4,
+   "rsi": 54,
+   "trend": "below its 50 day",
+   "earnings": "Jan 29",
+   "earnings_flag": "before_expiry",
+   "cost": 585,
+   "stop_price": 2.92,
+   "target_price": 8.77,
+   "table": [
+    {
+     "move": -3,
+     "stock": 166.24,
+     "d1": -205,
+     "d5": -237
+    },
+    {
+     "move": -1,
+     "stock": 163.01,
+     "d1": -93,
+     "d5": -125
+    },
+    {
+     "move": 1,
+     "stock": 159.79,
+     "d1": 43,
+     "d5": 10
+    },
+    {
+     "move": 3,
+     "stock": 156.56,
+     "d1": 201,
+     "d5": 170
+    },
+    {
+     "move": 5,
+     "stock": 153.33,
+     "d1": 384,
+     "d5": 356
+    },
+    {
+     "move": 10,
+     "stock": 145.26,
+     "d1": 942,
+     "d5": 926
+    }
+   ]
+  },
+  {
+   "ticker": "BA",
+   "name": "Boeing",
+   "side": "put",
+   "expiry": "Feb 19",
+   "expiry_iso": "2027-02-19",
+   "dte": 53,
+   "strike": 165.0,
+   "mid": 10.05,
+   "bid": 9.95,
+   "ask": 10.15,
+   "spread_pct": 2.0,
+   "oi": 5100,
+   "volume": 183,
+   "delta": -0.52,
+   "iv_pct": 35.6,
+   "rv_pct": 21.2,
+   "sigma_move_pct": 3.0,
+   "ret_sigma_pct": 20,
+   "usd_sigma": 202,
+   "breakeven_pct": -4.1,
+   "spot": 161.64,
+   "rsi": 49,
+   "trend": "below its 50 day",
+   "earnings": "Jan 26",
+   "earnings_flag": "before_expiry",
+   "cost": 1005,
+   "stop_price": 5.03,
+   "target_price": 15.08,
+   "table": [
+    {
+     "move": -3,
+     "stock": 166.49,
+     "d1": -257,
+     "d5": -301
+    },
+    {
+     "move": -1,
+     "stock": 163.26,
+     "d1": -111,
+     "d5": -153
+    },
+    {
+     "move": 1,
+     "stock": 160.02,
+     "d1": 55,
+     "d5": 14
+    },
+    {
+     "move": 3,
+     "stock": 156.79,
+     "d1": 240,
+     "d5": 202
+    },
+    {
+     "move": 5,
+     "stock": 153.56,
+     "d1": 444,
+     "d5": 410
+    },
+    {
+     "move": 10,
+     "stock": 145.48,
+     "d1": 1031,
+     "d5": 1010
     }
    ]
   }
