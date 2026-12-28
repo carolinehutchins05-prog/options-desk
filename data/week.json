@@ -1,6 +1,6 @@
 {
-  "week_label": "December 21 to 25, 2026",
-  "summary": "A holiday shortened week with almost everything packed into Wednesday. Stocks close early at 1:00 PM ET on Thursday, Christmas Eve, and markets are shut Friday for Christmas. So far the news has leaned soft. December consumer confidence fell to 92.2 on Tuesday, far below the roughly 102 expected, and the expectations index dropped to 73.8, back under the 80 line the Conference Board ties to recession risk. Paychex beat slightly at 1.30 and nudged its earnings growth outlook higher, while KB Home missed at 1.07 against 1.20 as deliveries and margins fell. Stocks slipped Tuesday, led by a sharp drop in chip stocks. What is left is the big one: Wednesday at 8:30 AM brings November PCE inflation, the third estimate of Q3 GDP, durable goods and weekly jobless claims, then new home sales at 10:00 AM. The Fed raised rates to 4.00 to 4.25% on December 9, futures price roughly 83 to 85% odds of another hike at the January 26 to 27 meeting, and the 10 year yield sits near 5%, so core PCE is the number to watch. Thin holiday volume can exaggerate moves on any surprise.",
+  "week_label": "December 28, 2026 to January 1, 2027",
+  "summary": "A quiet, holiday shortened week with one real event. Fed minutes from the December 8 to 9 meeting arrive Wednesday at 2:00 PM ET, and US markets are closed Friday for New Year's Day. The minutes matter because the Fed raised rates to 4.00 to 4.25% that day, its projections pointed to two more hikes in 2027, and futures put about 85% odds on another hike at the January 26 to 27 meeting. Last week's data did little to argue against it. Core PCE inflation rose to 3.4% from a year ago, above the 3.3% expected and the highest since November 2023, Q3 GDP held at 4.3%, and jobless claims stayed at 181,000. Consumer confidence was the soft spot, falling to 92.2. The 10 year yield ended Thursday at 5.04%, and the S&P 500 closed at 7,430.93, about 5% below its October record. Politics is the wild card. President Trump said Sunday he will not sign the chip export control bill but will let it become law, which is due Friday while markets are closed. No major company reports earnings this week, and thin volume can exaggerate moves.",
   "stats": [
     {
       "label": "Fed funds target",
@@ -9,200 +9,141 @@
     },
     {
       "label": "January hike odds",
-      "value": "About 84%",
-      "sub": "Quarter point hike, per fed funds futures in previews dated December 21 and 23"
+      "value": "About 85%",
+      "sub": "Quarter point hike, per CME FedWatch on December 23 and a December 24 preview"
     },
     {
-      "label": "December consumer confidence",
-      "value": "92.2",
-      "sub": "Down 10.2 points from 102.4. Consensus was about 102. Released Tuesday"
+      "label": "Weekly jobless claims",
+      "value": "185,000 to 190,000 expected",
+      "sub": "This week's key growth read. Prior 181,000. Due Thursday 8:30 AM"
     },
     {
-      "label": "November core PCE",
-      "value": "0.2% m/m consensus",
-      "sub": "October was 0.3%. Core seen 3.3% y/y. Due Wednesday 8:30 AM"
+      "label": "Core PCE, latest",
+      "value": "3.4% y/y",
+      "sub": "No major inflation report this week. November reading, versus 3.3% expected. December CPI is due January 13"
     }
   ],
   "headline": {
-    "kicker": "Biggest day of the week",
-    "title": "Wednesday Dec 23: November PCE, Q3 GDP, durable goods and jobless claims at 8:30 AM",
-    "body": "The Fed's preferred inflation gauge lands with core PCE expected up 0.2% for November after 0.3% in October, and headline expected flat on cheaper gasoline, which would ease the yearly rate to 3.7% from 3.8%. Bank forecasts for core range from 0.21% to 0.25%, so a 0.3% print is a real risk. The third estimate of Q3 GDP is expected to hold at 4.3%. With January hike odds near 84% and Tuesday's weak consumer confidence reading already in hand, a cool core print is the main way that pricing could ease before year end."
+    "kicker": "Biggest event of the week",
+    "title": "Wednesday Dec 30: Fed minutes at 2:00 PM ET",
+    "body": "The December hike was unanimous, but the minutes should show how much debate sat behind it. Governor Waller had argued for a half point move, and of 18 officials, 9 projected two hikes in 2027, 8 projected three, and 1 projected cuts. The question is how many saw another hike as likely soon. With January already about 85% priced, a hawkish tone may move expectations for later in 2027 more than January itself, while any sign of patience has more room to surprise."
   },
   "spotlight": [
     {
-      "ticker": "PAYX",
-      "name": "Paychex",
-      "when": "Tue Dec 22, before the open",
-      "eps": "Reported 1.30 vs 1.28 est",
-      "rev": "Reported $1.63B, up about 4%",
-      "watch": "Adjusted EPS beat slightly and revenue landed inside the expected range. Paychex raised its full year adjusted EPS growth outlook to 8 to 9%, from 7 to 9%, a steady read on small business hiring and pay."
+      "ticker": "STZ",
+      "name": "Constellation Brands",
+      "when": "Not this week. Wed Jan 6, after the close",
+      "eps": "2.72",
+      "rev": "$2.19B net sales",
+      "watch": "No large company reports this week, so these are the next notable dates. Watch beer demand and whether consumers are still trading down after December's weak confidence reading."
     },
     {
-      "ticker": "KBH",
-      "name": "KB Home",
-      "when": "Tue Dec 22, after the close",
-      "eps": "Reported 1.07 vs 1.20 est",
-      "rev": "Reported $1.54B, down 9%",
-      "watch": "A miss. Deliveries fell 10% and housing gross margin dropped to 14.1% from 17.0% as incentives stayed heavy with mortgage rates elevated. One report says shares still rose about 2.4% on the day. New home sales Wednesday will test the homebuilder read."
+      "ticker": "DAL",
+      "name": "Delta Air Lines",
+      "when": "Not this week. Tue Jan 12, before the open",
+      "eps": "1.40",
+      "rev": "",
+      "watch": "An early read on the new earnings season. Watch holiday travel demand, the 2027 outlook and fuel costs with crude near $81."
     }
   ],
   "days": [
     {
-      "date": "Dec 21",
+      "date": "Dec 28",
       "key": "mon",
       "label": "Monday",
       "short": "Mon",
       "macro": [
         {
-          "time": "Before the open",
-          "name": "Nasdaq 100 reconstitution and S&P 500 rebalance take effect",
-          "imp": "med",
-          "cons": "None",
-          "prior": "None",
-          "note": "Anthropic, GM, Hilton, Kimberly Clark and Medline join the Nasdaq 100 while five names, including CoreWeave, leave. Cheniere and Roivant join the S&P 500.",
-          "react": "Most index buying happened at Friday's close, so added names can fade once the demand is gone. Removed names sometimes bounce after forced selling ends."
-        },
-        {
           "time": "8:30 AM",
-          "name": "Chicago Fed National Activity Index (Nov)",
-          "imp": "low",
-          "cons": "Not found",
-          "prior": "Not found",
-          "note": "A broad index built from 85 monthly indicators of growth.",
-          "react": "Rarely moves markets on its own."
-        },
-        {
-          "time": "Times vary",
-          "name": "House vote on AI chip export controls",
+          "name": "Advance goods trade balance and inventories (Nov)",
           "imp": "med",
-          "cons": "None",
-          "prior": "None",
-          "note": "One market update reported a House vote Monday on AI chip export controls. The outcome was not confirmed by a second source.",
-          "react": "Tighter export limits would weigh on chipmakers that sell into China, such as Nvidia and AMD, and on semiconductor equipment names. A watered down bill could spark a relief bid in the group."
+          "cons": "Deficit of about $145.8B to $148B",
+          "prior": "Deficit of $149.7B",
+          "note": "The early look at November trade in goods, released with wholesale and retail inventories. Imports of capital goods tied to AI spending helped widen the October gap. Inventory consensus not confirmed.",
+          "react": "A smaller deficit would nudge fourth quarter growth estimates higher, which leans toward higher yields and a firmer dollar. A wider gap would trim those estimates, though strong equipment imports can still read as healthy AI demand. Usually a modest mover for stocks."
         },
         {
-          "time": "8:15 PM Sun",
-          "name": "Global: China loan prime rates",
+          "time": "10:30 AM",
+          "name": "Dallas Fed manufacturing survey (Dec)",
           "imp": "low",
-          "cons": "1 year 3.0%, 5 year 3.5%, unchanged",
-          "prior": "3.0% and 3.5%",
-          "note": "Set Sunday evening US time. Rates have been at record lows for 19 months.",
-          "react": "A surprise cut would lift copper, miners and China sensitive stocks. A hold is fully expected."
+          "cons": "About 6.5",
+          "prior": "6.8",
+          "note": "Texas factory activity, with useful detail on prices and energy related demand. Above zero means expansion.",
+          "react": "A strong reading with rising prices would add to the case for a January hike and pressure bonds. A drop below zero would hint at slowing and help yields ease. Rarely moves the indexes alone."
+        },
+        {
+          "time": "11:30 AM and 1:00 PM",
+          "name": "2 year and 5 year Treasury note auctions",
+          "imp": "med",
+          "cons": "$69B of 2 year and $70B of 5 year",
+          "prior": "None",
+          "note": "Two large sales in one thin holiday session, the 2 year at 11:30 AM and the 5 year at 1:00 PM. The 2 year ended Thursday at 4.85% and the 5 year at 4.86%. The 2 year is the note most tied to Fed expectations.",
+          "react": "Weak demand, shown by a yield above the level just before the sale, would push yields up and weigh on the Nasdaq, small caps and homebuilders. Strong demand would suggest buyers think enough hikes are priced and could support stocks."
         }
       ],
       "am": [],
       "pm": []
     },
     {
-      "date": "Dec 22",
+      "date": "Dec 29",
       "key": "tue",
       "label": "Tuesday",
       "short": "Tue",
       "macro": [
         {
-          "time": "10:00 AM",
-          "name": "Conference Board consumer confidence (Dec)",
-          "imp": "med",
-          "cons": "About 101.6 to 102.0",
-          "prior": "102.4 (revised from 103.3)",
-          "note": "Confidence fell to 92.2, about 10 points below consensus, with the expectations index down to 73.8, back under the 80 recession warning line. The Conference Board cited stock market losses, higher rates, inflation and weaker job perceptions.",
-          "react": "Stocks slipped Tuesday, with two market wraps showing the S&P 500 down about 0.4% and the Nasdaq down about 1.1%, led by a sharp drop in chip stocks. Other sources reported different closes, so the exact moves are not confirmed."
+          "time": "9:00 AM",
+          "name": "Case Shiller home prices, 20 city (Oct)",
+          "imp": "low",
+          "cons": "2.4% y/y",
+          "prior": "2.6% y/y",
+          "note": "Home prices in 20 large metro areas. The data lag by two months, so this covers October.",
+          "react": "Cooler prices would fit the picture of housing under strain from high mortgage rates, a mild negative for homebuilders and a small help on inflation. A firm number would do the opposite. Little effect on the broad market."
         },
         {
-          "time": "10:00 AM",
-          "name": "Richmond Fed manufacturing survey (Dec)",
+          "time": "9:00 AM",
+          "name": "FHFA house price index (Oct)",
           "imp": "low",
-          "cons": "Not found",
+          "cons": "0.1% m/m, 2.3% y/y",
           "prior": "Not found",
-          "note": "Regional factory activity and price gauges for the mid Atlantic and Southeast. Result not confirmed.",
-          "react": "Usually a small mover. Rising price measures would echo the hot regional surveys from last week."
+          "note": "A wider national measure of home prices based on homes with conforming mortgages.",
+          "react": "Mostly a homebuilder and mortgage lender story. It would take a large surprise to reach yields or the indexes."
+        },
+        {
+          "time": "10:30 AM",
+          "name": "Dallas Fed services survey (Dec)",
+          "imp": "low",
+          "cons": "About (1.0)",
+          "prior": "(2.1)",
+          "note": "Activity across Texas service companies, released with a retail survey.",
+          "react": "Rising price gauges would support the hawkish view. A weaker reading would echo the drop in consumer confidence. Usually a small mover."
         },
         {
           "time": "1:00 PM",
-          "name": "20 year Treasury bond auction",
-          "imp": "low",
-          "cons": "None",
+          "name": "7 year Treasury note auction",
+          "imp": "med",
+          "cons": "$44B",
           "prior": "None",
-          "note": "Long dated supply with the 10 year yield near 5%. Previews list the size at $13B to $16B. Results not confirmed.",
-          "react": "Weak demand, shown by a high yield versus the pre auction level, would push long yields up and weigh on growth stocks and homebuilders."
-        },
-        {
-          "time": "2:00 AM",
-          "name": "Global: UK final Q3 GDP",
-          "imp": "low",
-          "cons": "0.7%",
-          "prior": "0.5%",
-          "note": "Final estimate of UK growth, plus the current account.",
-          "react": "Mostly matters for the pound."
+          "note": "The last note sale of the year, coming one day before the Fed minutes. The 7 year ended Thursday at 4.93%.",
+          "react": "A poor sale could push the 10 year further above 5%, which tends to hurt growth stocks, real estate and small caps. Solid demand would ease that pressure heading into the minutes."
         }
       ],
-      "am": [
-        {
-          "t": "PAYX",
-          "n": "Paychex",
-          "eps": "1.28",
-          "actual": "1.30"
-        }
-      ],
-      "pm": [
-        {
-          "t": "KBH",
-          "n": "KB Home",
-          "eps": "1.20",
-          "actual": "1.07"
-        }
-      ]
+      "am": [],
+      "pm": []
     },
     {
-      "date": "Dec 23",
+      "date": "Dec 30",
       "key": "wed",
       "label": "Wednesday",
       "short": "Wed",
       "macro": [
         {
-          "time": "8:30 AM",
-          "name": "PCE inflation and personal income and spending (Nov)",
-          "imp": "high",
-          "cons": "Headline 0.0% m/m, 3.7% y/y. Core 0.2% m/m, 3.3% y/y",
-          "prior": "Headline 0.3% m/m, 3.8% y/y. Core 0.3% m/m, 3.3% y/y",
-          "note": "The Fed's preferred inflation gauge. Lower gasoline prices should hold the headline down, so core is the number that matters. Bank forecasts for core run from 0.21% (Goldman, JPMorgan) to 0.25% (BofA, Morgan Stanley), so rounding up to 0.3% is a real risk. Income and spending consensus not confirmed.",
-          "react": "Core at 0.3% or higher would cement a January hike, lift the 2 year yield and the dollar, and hit the Nasdaq, small caps and homebuilders. Core at 0.1% would pull yields lower and spark a rally in rate sensitive groups. About 80% hike odds are priced, so a cool print has more room to move markets."
-        },
-        {
-          "time": "8:30 AM",
-          "name": "GDP, third estimate (Q3)",
+          "time": "9:45 AM",
+          "name": "Chicago PMI (Dec)",
           "imp": "med",
-          "cons": "4.3% annualized",
-          "prior": "4.3%",
-          "note": "Final revision to third quarter growth, including revised consumer spending and core PCE prices for the quarter.",
-          "react": "A big revision either way would be the surprise. Usually overshadowed by the same minute PCE release."
-        },
-        {
-          "time": "8:30 AM",
-          "name": "Durable goods orders (Nov)",
-          "imp": "med",
-          "cons": "About (0.5)% to (0.7)%. Goldman sees (1.0)% on aircraft",
-          "prior": "Not found",
-          "note": "Orders for long lasting goods. Watch core capital goods orders, a proxy for business investment.",
-          "react": "Strong core orders would support industrials and add to the hawkish case. A sharp drop would add to slowdown worries and help bonds."
-        },
-        {
-          "time": "8:30 AM",
-          "name": "Initial jobless claims (week ended Dec 19)",
-          "imp": "med",
-          "cons": "About 190,000",
-          "prior": "181,000",
-          "note": "Moved up from Thursday because federal offices close for Christmas Eve. Cyberattacks on unemployment systems in at least 17 states may have kept some people from filing, so low readings may understate layoffs.",
-          "react": "A jump toward 220,000 would hint at labor cooling and help bonds. Another sub 200,000 print supports the January hike case."
-        },
-        {
-          "time": "10:00 AM",
-          "name": "New home sales (Nov)",
-          "imp": "low",
-          "cons": "About 655,000 annualized",
-          "prior": "701,000",
-          "note": "Sales of newly built homes after a strong October.",
-          "react": "Builders trade on it, especially the day after KB Home. Little effect on the broad market."
+          "cons": "56.1",
+          "prior": "57.4",
+          "note": "A survey of Chicago area business activity and an early hint for next week's national ISM factory report. Above 50 means growth. The consensus comes from one preview.",
+          "react": "A strong print would support industrials and lift yields, reinforcing the hike case. A drop toward 50 would raise growth worries, help bonds and weigh on cyclical stocks. The series swings a lot, so reactions often fade."
         },
         {
           "time": "10:30 AM",
@@ -210,55 +151,91 @@
           "imp": "low",
           "cons": "Not found",
           "prior": "Not found",
-          "note": "Weekly oil stockpile data.",
-          "react": "Moves crude and energy stocks more than the indexes."
+          "note": "Weekly US oil and fuel stockpiles. Crude ended last week near $81.",
+          "react": "A large draw would lift crude and energy stocks and add to inflation worries. A large build would do the reverse and could help airlines."
+        },
+        {
+          "time": "2:00 PM",
+          "name": "Fed minutes, December 8 to 9 meeting",
+          "imp": "high",
+          "cons": "None",
+          "prior": "None",
+          "note": "A detailed account of the meeting where the Fed raised rates to 4.00 to 4.25% by a 12 to 0 vote. Watch how many officials saw another hike as likely soon, support for a half point step, and views on sticky inflation versus the consumer. The meeting came before the latest PCE report.",
+          "react": "A hawkish read would lift the 2 year yield and the dollar and pressure the Nasdaq, small caps and homebuilders. A patient tone would pull yields lower and help those same groups. A January hike is about 85% priced, so a dovish surprise has more room to move markets. Thin volume could stretch the first reaction."
+        },
+        {
+          "time": "8:30 PM",
+          "name": "Global: China official manufacturing PMI (Dec)",
+          "imp": "med",
+          "cons": "49.3",
+          "prior": "49.4",
+          "note": "Released Thursday morning in Beijing. Below 50 means the factory sector is shrinking. The services gauge is normally released at the same time.",
+          "react": "A move back above 50 would help copper, miners and China linked stocks. A weaker number would weigh on them and could revive talk of stimulus from Beijing."
         }
       ],
       "am": [],
       "pm": []
     },
     {
-      "date": "Dec 24",
+      "date": "Dec 31",
       "key": "thu",
       "label": "Thursday",
       "short": "Thu",
       "macro": [
         {
-          "time": "1:00 PM",
-          "name": "Christmas Eve early close",
+          "time": "8:30 AM",
+          "name": "Initial jobless claims (week ended Dec 26)",
+          "imp": "med",
+          "cons": "About 185,000 to 190,000",
+          "prior": "181,000",
+          "note": "The main US growth number of the week. The four week average of 184,500 is the lowest since 1969. Continuing claims were 1.652 million. Holiday weeks are hard to adjust for, so treat one print with care.",
+          "react": "A low number would confirm a tight job market, support the January hike case and firm up yields. A jump above 210,000 would hint at cooling and help bonds, with stocks likely welcoming lower yields unless recession worry takes over. Low claims are already the baseline."
+        },
+        {
+          "time": "10:30 AM",
+          "name": "EIA weekly natural gas storage",
+          "imp": "low",
+          "cons": "Not found",
+          "prior": "Not found",
+          "note": "Weekly change in US natural gas in storage during the peak heating season.",
+          "react": "A bigger draw than expected would lift gas prices and producers. A small draw would weigh on them. No real effect on the indexes."
+        },
+        {
+          "time": "2:00 PM",
+          "name": "Bond market early close, year end",
           "imp": "med",
           "cons": "None",
           "prior": "None",
-          "note": "Stocks close at 1:00 PM ET, stock options at 1:15 PM and bonds at 2:00 PM. Federal offices are closed.",
-          "react": "Volume is usually very light, and the period sits inside the traditional Santa Claus rally window. Thin trading can exaggerate moves either way."
-        },
-        {
-          "time": "Times vary",
-          "name": "Global: BOJ Governor Ueda speaks",
-          "imp": "low",
-          "cons": "None",
-          "prior": "None",
-          "note": "Remarks after the Bank of Japan raised rates to 1.50% last week. Listed by one preview.",
-          "react": "Hints at more hikes would lift the yen and could pressure carry trades. A patient tone would weaken the yen."
+          "note": "The recommended bond market close is 2:00 PM ET. Stocks are expected to trade a regular session to 4:00 PM ET. Month, quarter and year end options also expire.",
+          "react": "Fund rebalancing and tax related trades can move individual stocks with no news behind them. The traditional Santa Claus rally window runs through January 5. Large moves on light volume often reverse in the first days of January."
         }
       ],
       "am": [],
       "pm": []
     },
     {
-      "date": "Dec 25",
+      "date": "Jan 1",
       "key": "fri",
       "label": "Friday",
       "short": "Fri",
       "macro": [
         {
           "time": "Closed",
-          "name": "Christmas Day, US markets closed",
+          "name": "New Year's Day, US markets closed",
           "imp": "low",
           "cons": "None",
           "prior": "None",
-          "note": "US stock and bond markets are closed. UK and most of Europe are also closed.",
-          "react": "No trading. Futures reopen for the following week."
+          "note": "US stock and bond markets are closed. Hong Kong and mainland China are also closed. Trading resumes Monday, January 4.",
+          "react": "No trading. Any weekend news shows up in futures ahead of Monday."
+        },
+        {
+          "time": "Times vary",
+          "name": "Chip export control bill due to become law",
+          "imp": "high",
+          "cons": "None",
+          "prior": "None",
+          "note": "President Trump said Sunday he will not sign the Export Controls Modernization Act but will let it take effect. Reports say it bans sales of Nvidia's Blackwell chips to China, requires advanced chips to carry location checks, and calls for closer work with allies on chipmaking equipment. Beijing has warned of retaliation.",
+          "react": "Chipmakers and equipment names with China sales face the most risk, and Monday is the first chance to react to Sunday's news. Passage was widely known, so much may already be priced. China's response is the bigger unknown. Action on rare earths or US companies would hurt the Nasdaq, while a mild reply could bring a relief bounce."
         }
       ],
       "am": [],
@@ -266,8 +243,8 @@
     }
   ],
   "notes": [
-    "Earnings shows large market cap names and widely traded movers, not every report. A holiday week, so only two large reports are scheduled, both now reported. EPS figures are from Robinhood data and can differ from other sources.",
-    "Consensus figures come from public week ahead previews and can change. Where sources differ, a range is shown. Figures not confirmed are marked Not found. One calendar lists jobless claims on Thursday, but the Labor Department schedule points to Wednesday.",
+    "No company worth more than $1B is scheduled to report this week, so the daily earnings lists are empty. The two companies shown near the top report in January. EPS figures are from Robinhood data and can differ from other sources.",
+    "Consensus figures come from public week ahead previews and can change. Where sources differ, a range is shown. Figures not confirmed are marked Not found. For auctions, the consensus field shows the size of the sale.",
     "Reaction notes are scenario thinking, not predictions."
   ]
 }
