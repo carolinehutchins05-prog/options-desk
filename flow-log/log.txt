@@ -17,3 +17,5 @@
 2026-12-24 07:36 uw oi_change 2026-12-24 rows=30
 2026-12-24 18:29:48 uw-after-close: flow_alerts=50 rows, unusual_screener=27 rows (17 bull, 10 bear)
 2026-12-28 07:36 uw oi_change 2026-12-28 rows=30
+2026-12-28 17:05:36 uw-after-close: flow_alerts=50 rows, unusual_screener=38 rows (20 bull, 18 bear)
+2026-12-29 09:10 uw oi_change 2026-12-29 rows=30
