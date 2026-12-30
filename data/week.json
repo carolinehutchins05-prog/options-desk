@@ -1,6 +1,6 @@
 {
   "week_label": "December 28, 2026 to January 1, 2027",
-  "summary": "A quiet, holiday shortened week with one real event. Fed minutes from the December 8 to 9 meeting arrive Wednesday at 2:00 PM ET, and US markets are closed Friday for New Year's Day. The minutes matter because the Fed raised rates to 4.00 to 4.25% that day, its projections pointed to two more hikes in 2027, and futures put about 85% odds on another hike at the January 26 to 27 meeting. Last week's data did little to argue against it. Core PCE inflation rose to 3.4% from a year ago, above the 3.3% expected and the highest since November 2023, Q3 GDP held at 4.3%, and jobless claims stayed at 181,000. Consumer confidence was the soft spot, falling to 92.2. The 10 year yield ended Thursday at 5.04%, and the S&P 500 closed at 7,430.93, about 5% below its October record. Politics is the wild card. President Trump said Sunday he will not sign the chip export control bill but will let it become law, which is due Friday while markets are closed. No major company reports earnings this week, and thin volume can exaggerate moves.",
+  "summary": "Stocks have slipped on both trading days of this holiday week, and the main event is still ahead. Fed minutes from the December 8 to 9 meeting arrive today, Wednesday, at 2:00 PM ET. The S&P 500 closed Tuesday at 7,393.40, down 0.2% Monday and 0.3% Tuesday, while the Nasdaq Composite lost 0.6% Tuesday. Three things weighed on the market: a US strike on military sites in Havana on Monday, rising Treasury yields, and weakness in technology shares. The 10 year yield ended Tuesday near 5.06%, the highest since early December, after soft demand at all three note auctions. The data were mixed. The November goods trade deficit hit a record $162.7B, well above forecasts, which points to weaker fourth quarter growth. Texas factory sentiment turned negative even as output jumped, and one national measure of home prices fell 0.6% in October. Still to come are the Chicago PMI today and jobless claims Thursday. The bond market closes early Thursday, and US markets are closed Friday for New Year's Day. The chip export control bill is also expected to become law around Friday, and China has threatened countermeasures. No major company reports earnings this week.",
   "stats": [
     {
       "label": "Fed funds target",
@@ -9,24 +9,24 @@
     },
     {
       "label": "January hike odds",
-      "value": "About 85%",
-      "sub": "Quarter point hike, per CME FedWatch on December 23 and a December 24 preview"
+      "value": "82%",
+      "sub": "Quarter point hike, per CME FedWatch on Tuesday afternoon. Reports on Monday showed about 85%"
     },
     {
       "label": "Weekly jobless claims",
-      "value": "185,000 to 190,000 expected",
-      "sub": "This week's key growth read. Prior 181,000. Due Thursday 8:30 AM"
+      "value": "187,000 to 190,000 expected",
+      "sub": "Due Thursday 8:30 AM. Prior 181,000, a figure that may be held down by cyberattacks on state systems"
     },
     {
-      "label": "Core PCE, latest",
-      "value": "3.4% y/y",
-      "sub": "No major inflation report this week. November reading, versus 3.3% expected. December CPI is due January 13"
+      "label": "10 year Treasury yield",
+      "value": "5.06%",
+      "sub": "Tuesday's close, the highest since early December. It was 5.04% on Monday"
     }
   ],
   "headline": {
-    "kicker": "Biggest event of the week",
-    "title": "Wednesday Dec 30: Fed minutes at 2:00 PM ET",
-    "body": "The December hike was unanimous, but the minutes should show how much debate sat behind it. Governor Waller had argued for a half point move, and of 18 officials, 9 projected two hikes in 2027, 8 projected three, and 1 projected cuts. The question is how many saw another hike as likely soon. With January already about 85% priced, a hawkish tone may move expectations for later in 2027 more than January itself, while any sign of patience has more room to surprise."
+    "kicker": "Still ahead, the biggest event of the week",
+    "title": "Today, Wednesday Dec 30: Fed minutes at 2:00 PM ET",
+    "body": "The December hike was unanimous, but the minutes should show how much debate sat behind it. Governor Waller had argued for a half point move, and of 18 officials, 9 projected two hikes in 2027, 8 projected three, and 1 projected cuts. The question is how many saw another hike as likely soon. Futures put a January hike at 82% as of Tuesday, so a hawkish tone may move expectations for later in 2027 more than January itself, while any sign of patience has more room to surprise. Yields go into the release at their highest since early December."
   },
   "spotlight": [
     {
@@ -43,7 +43,7 @@
       "when": "Not this week. Tue Jan 12, before the open",
       "eps": "1.40",
       "rev": "",
-      "watch": "An early read on the new earnings season. Watch holiday travel demand, the 2027 outlook and fuel costs with crude near $81."
+      "watch": "An early read on the new earnings season. Watch holiday travel demand, the 2027 outlook and fuel costs with crude near $79."
     }
   ],
   "days": [
@@ -59,8 +59,8 @@
           "imp": "med",
           "cons": "Deficit of about $145.8B to $148B",
           "prior": "Deficit of $149.7B",
-          "note": "The early look at November trade in goods, released with wholesale and retail inventories. Imports of capital goods tied to AI spending helped widen the October gap. Inventory consensus not confirmed.",
-          "react": "A smaller deficit would nudge fourth quarter growth estimates higher, which leans toward higher yields and a firmer dollar. A wider gap would trim those estimates, though strong equipment imports can still read as healthy AI demand. Usually a modest mover for stocks."
+          "note": "The deficit was $162.7B, a record and far wider than the $145.8B to $148B expected. Imports rose 1.8% to $373.6B, helped by equipment tied to AI spending, while exports fell 3.0% to $210.9B.",
+          "react": "A wider gap subtracts from fourth quarter growth estimates, though strong equipment imports also point to healthy AI investment. Stocks slipped Monday, with the S&P 500 down 0.2%, but coverage focused on Cuba and chip export limits. The 10 year yield was little changed near 5.04%."
         },
         {
           "time": "10:30 AM",
@@ -68,8 +68,8 @@
           "imp": "low",
           "cons": "About 6.5",
           "prior": "6.8",
-          "note": "Texas factory activity, with useful detail on prices and energy related demand. Above zero means expansion.",
-          "react": "A strong reading with rising prices would add to the case for a January hike and pressure bonds. A drop below zero would hint at slowing and help yields ease. Rarely moves the indexes alone."
+          "note": "The index fell to (1.9), versus about 6.5 expected, the lowest since April. The details were stronger than the headline. Production jumped to 20.2 from 4.4 and new orders turned positive at 5.1, while the raw material price gauge rose to 45.8 from 41.7.",
+          "react": "A mixed signal. Weaker sentiment hints at slowing, but faster output and higher input costs support the case for more hikes. No clear market move tied to this report was confirmed."
         },
         {
           "time": "11:30 AM and 1:00 PM",
@@ -77,8 +77,17 @@
           "imp": "med",
           "cons": "$69B of 2 year and $70B of 5 year",
           "prior": "None",
-          "note": "Two large sales in one thin holiday session, the 2 year at 11:30 AM and the 5 year at 1:00 PM. The 2 year ended Thursday at 4.85% and the 5 year at 4.86%. The 2 year is the note most tied to Fed expectations.",
-          "react": "Weak demand, shown by a yield above the level just before the sale, would push yields up and weigh on the Nasdaq, small caps and homebuilders. Strong demand would suggest buyers think enough hikes are priced and could support stocks."
+          "note": "Both sales drew soft demand and yields above the level expected beforehand. The 2 year sold at 4.864% with $2.47 in bids per dollar offered, the lowest ratio since March. The 5 year sold at 4.888% with $2.26 in bids per dollar, down from $2.37 in November.",
+          "react": "The 10 year yield still ended Monday little changed near 5.04%. The soft results set a weak tone for Tuesday's 7 year sale, when yields did move higher."
+        },
+        {
+          "time": "Times vary",
+          "name": "US strike on Cuba and tanker attacks near Hormuz",
+          "imp": "high",
+          "cons": "None",
+          "prior": "None",
+          "note": "The US struck a military facility and a naval shipyard in Havana. President Trump threatened to escalate if Cuba retaliates, and also said talks with senior Cuban officials would continue. Separately, two tankers were hit near Oman while crossing the Strait of Hormuz.",
+          "react": "The S&P 500 fell 0.2% and the Nasdaq Composite 0.4% on Monday, with cruise stocks hit harder. On Tuesday a strategist at Interactive Brokers linked higher long term yields to worries that military spending will widen the deficit. Oil rose on the tanker news but gave it back, with US crude settling Tuesday at $78.93."
         }
       ],
       "am": [],
@@ -96,8 +105,8 @@
           "imp": "low",
           "cons": "2.4% y/y",
           "prior": "2.6% y/y",
-          "note": "Home prices in 20 large metro areas. The data lag by two months, so this covers October.",
-          "react": "Cooler prices would fit the picture of housing under strain from high mortgage rates, a mild negative for homebuilders and a small help on inflation. A firm number would do the opposite. Little effect on the broad market."
+          "note": "Prices in the 20 cities rose 2.4% from a year ago, matching the consensus and slower than 2.6% in September. The national index rose 1.9%, down from 2.1%, and prices adjusted for inflation fell for a 17th straight month.",
+          "react": "Cooler prices fit the picture of housing under strain from high mortgage rates. The ITB homebuilder fund fell about 0.6% Tuesday, though yields also rose that day, so the cause is not clear."
         },
         {
           "time": "9:00 AM",
@@ -105,8 +114,8 @@
           "imp": "low",
           "cons": "0.1% m/m, 2.3% y/y",
           "prior": "Not found",
-          "note": "A wider national measure of home prices based on homes with conforming mortgages.",
-          "react": "Mostly a homebuilder and mortgage lender story. It would take a large surprise to reach yields or the indexes."
+          "note": "Prices fell 0.6% in October, versus a 0.1% gain expected. They rose 1.5% from a year ago, below the 2.3% expected. September was revised up to a 0.1% gain.",
+          "react": "A large miss for a measure that usually moves slowly, and a small help on inflation. It did not pull yields lower, as the 10 year rose on the day. Mostly a homebuilder and mortgage lender story."
         },
         {
           "time": "10:30 AM",
@@ -114,17 +123,17 @@
           "imp": "low",
           "cons": "About (1.0)",
           "prior": "(2.1)",
-          "note": "Activity across Texas service companies, released with a retail survey.",
-          "react": "Rising price gauges would support the hawkish view. A weaker reading would echo the drop in consumer confidence. Usually a small mover."
+          "note": "The index slipped to (3.5), versus about (1.0) expected, the lowest since May. Revenue growth eased to 3.0 from 4.5, but the employment index rose to 8.4 from 0.5. Input prices were little changed at 36.0.",
+          "react": "Softer activity with firm hiring and steady price pressure does little to change the Fed outlook. No clear market move tied to this report was confirmed."
         },
         {
           "time": "1:00 PM",
           "name": "7 year Treasury note auction",
           "imp": "med",
           "cons": "$44B",
-          "prior": "None",
-          "note": "The last note sale of the year, coming one day before the Fed minutes. The 7 year ended Thursday at 4.93%.",
-          "react": "A poor sale could push the 10 year further above 5%, which tends to hurt growth stocks, real estate and small caps. Solid demand would ease that pressure heading into the minutes."
+          "prior": "$2.43 in bids per dollar",
+          "note": "Demand was weak. The notes sold at 4.985% with $2.30 in bids per dollar offered, down from $2.43 at the prior sale and reported as the lowest for a 7 year sale since December 2021.",
+          "react": "The 10 year yield ended near 5.06%, up from 5.04% Monday, after touching about 5.10% during the day. Higher yields weighed on growth stocks. The Nasdaq Composite fell 0.6%, the S&P 500 fell 0.3% and the Dow was nearly flat."
         }
       ],
       "am": [],
@@ -140,9 +149,9 @@
           "time": "9:45 AM",
           "name": "Chicago PMI (Dec)",
           "imp": "med",
-          "cons": "56.1",
+          "cons": "55.9 to 57.0",
           "prior": "57.4",
-          "note": "A survey of Chicago area business activity and an early hint for next week's national ISM factory report. Above 50 means growth. The consensus comes from one preview.",
+          "note": "A survey of Chicago area business activity and an early hint for next week's national ISM factory report. Above 50 means growth. Forecasts differ by source, with most near 56.",
           "react": "A strong print would support industrials and lift yields, reinforcing the hike case. A drop toward 50 would raise growth worries, help bonds and weigh on cyclical stocks. The series swings a lot, so reactions often fade."
         },
         {
@@ -150,8 +159,8 @@
           "name": "EIA weekly crude inventories",
           "imp": "low",
           "cons": "Not found",
-          "prior": "Not found",
-          "note": "Weekly US oil and fuel stockpiles. Crude ended last week near $81.",
+          "prior": "Build of 0.8 million barrels",
+          "note": "Weekly US oil and fuel stockpiles. Crude inventories were 423.3 million barrels last week, in line with the five year average. US crude settled Tuesday at $78.93.",
           "react": "A large draw would lift crude and energy stocks and add to inflation worries. A large build would do the reverse and could help airlines."
         },
         {
@@ -161,15 +170,15 @@
           "cons": "None",
           "prior": "None",
           "note": "A detailed account of the meeting where the Fed raised rates to 4.00 to 4.25% by a 12 to 0 vote. Watch how many officials saw another hike as likely soon, support for a half point step, and views on sticky inflation versus the consumer. The meeting came before the latest PCE report.",
-          "react": "A hawkish read would lift the 2 year yield and the dollar and pressure the Nasdaq, small caps and homebuilders. A patient tone would pull yields lower and help those same groups. A January hike is about 85% priced, so a dovish surprise has more room to move markets. Thin volume could stretch the first reaction."
+          "react": "A hawkish read would lift the 2 year yield, now near 4.87%, and the dollar, and pressure the Nasdaq, small caps and homebuilders. A patient tone would pull yields lower and help those same groups. A January hike is 82% priced, so a dovish surprise has more room to move markets. Thin volume could stretch the first reaction."
         },
         {
           "time": "8:30 PM",
           "name": "Global: China official manufacturing PMI (Dec)",
           "imp": "med",
-          "cons": "49.3",
+          "cons": "49.5",
           "prior": "49.4",
-          "note": "Released Thursday morning in Beijing. Below 50 means the factory sector is shrinking. The services gauge is normally released at the same time.",
+          "note": "Released Thursday morning in Beijing along with the services gauge. The consensus is from a Reuters poll. Below 50 means the factory sector is shrinking, and this would be the third straight month.",
           "react": "A move back above 50 would help copper, miners and China linked stocks. A weaker number would weigh on them and could revive talk of stimulus from Beijing."
         }
       ],
@@ -186,18 +195,18 @@
           "time": "8:30 AM",
           "name": "Initial jobless claims (week ended Dec 26)",
           "imp": "med",
-          "cons": "About 185,000 to 190,000",
+          "cons": "187,000 to 190,000",
           "prior": "181,000",
-          "note": "The main US growth number of the week. The four week average of 184,500 is the lowest since 1969. Continuing claims were 1.652 million. Holiday weeks are hard to adjust for, so treat one print with care.",
-          "react": "A low number would confirm a tight job market, support the January hike case and firm up yields. A jump above 210,000 would hint at cooling and help bonds, with stocks likely welcoming lower yields unless recession worry takes over. Low claims are already the baseline."
+          "note": "The main US growth number left this week. Cyberattacks hit unemployment systems in at least 17 states this month, so recent low readings may be understated, and delayed filings could lift claims as systems recover. Holiday weeks are also hard to adjust for, so treat one print with care.",
+          "react": "A low number would support the January hike case and firm up yields, though the system outages make it less convincing. A jump above 210,000 would normally hint at cooling and help bonds, but this time it could simply reflect a backlog of delayed claims."
         },
         {
           "time": "10:30 AM",
           "name": "EIA weekly natural gas storage",
           "imp": "low",
-          "cons": "Not found",
-          "prior": "Not found",
-          "note": "Weekly change in US natural gas in storage during the peak heating season.",
+          "cons": "Draw of about 94 Bcf",
+          "prior": "Draw of 101 Bcf",
+          "note": "Weekly change in US natural gas in storage during the peak heating season. The estimate is from one source, Natural Gas Intelligence. Storage stood at 3,655 Bcf, which is 227 Bcf above the five year average.",
           "react": "A bigger draw than expected would lift gas prices and producers. A small draw would weigh on them. No real effect on the indexes."
         },
         {
@@ -234,8 +243,8 @@
           "imp": "high",
           "cons": "None",
           "prior": "None",
-          "note": "President Trump said Sunday he will not sign the Export Controls Modernization Act but will let it take effect. Reports say it bans sales of Nvidia's Blackwell chips to China, requires advanced chips to carry location checks, and calls for closer work with allies on chipmaking equipment. Beijing has warned of retaliation.",
-          "react": "Chipmakers and equipment names with China sales face the most risk, and Monday is the first chance to react to Sunday's news. Passage was widely known, so much may already be priced. China's response is the bigger unknown. Action on rare earths or US companies would hurt the Nasdaq, while a mild reply could bring a relief bounce."
+          "note": "President Trump said Sunday he will not sign the Export Controls Modernization Act but will let it take effect. One report puts that on Friday and another says early January. It bans sales of Nvidia's Blackwell chips to China and requires location checks or similar safeguards on advanced chips. On Monday, China's foreign ministry urged the US to halt the bill and threatened resolute countermeasures, without details.",
+          "react": "The first reaction was mild. Nvidia ended Monday nearly flat and the SMH chip fund rose about 0.7%, before falling 1.7% Tuesday as Micron and other technology shares dropped. China's response is the bigger unknown. Limits on rare earths or US companies would hurt the Nasdaq, while a mild reply could bring a relief bounce."
         }
       ],
       "am": [],
@@ -243,6 +252,7 @@
     }
   ],
   "notes": [
+    "Updated Wednesday morning, December 30, before the Chicago PMI and the Fed minutes. Monday and Tuesday items show actual results.",
     "No company worth more than $1B is scheduled to report this week, so the daily earnings lists are empty. The two companies shown near the top report in January. EPS figures are from Robinhood data and can differ from other sources.",
     "Consensus figures come from public week ahead previews and can change. Where sources differ, a range is shown. Figures not confirmed are marked Not found. For auctions, the consensus field shows the size of the sale.",
     "Reaction notes are scenario thinking, not predictions."
