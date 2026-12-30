@@ -16,11 +16,11 @@
   <div class="wrap">
     <a class="brand" href="{{ '/' | relative_url }}"><span class="logo">OD</span>Options Desk</a>
     <nav>
-      <a href="{{ '/best-options/' | relative_url }}">Best Options</a>
-      <a href="{{ '/week-ahead/' | relative_url }}">Week Ahead</a>
-      <a href="{{ '/archive' | relative_url }}"{% if page.url contains '/archive' %} class="on"{% endif %}>Daily log</a>
-      <a href="{{ '/research' | relative_url }}"{% if page.url contains '/research' %} class="on"{% endif %}>Research</a>
-      <a href="{{ '/methodology' | relative_url }}"{% if page.url contains '/methodology' %} class="on"{% endif %}>Methodology</a>
+      <a href="{{ '/' | relative_url }}">Today</a>
+      <a href="{{ '/best-options/' | relative_url }}">Best options</a>
+      <a href="{{ '/week-ahead/' | relative_url }}">Week</a>
+      <a href="{{ '/archive/' | relative_url }}"{% if page.url contains '/archive' %} class="on"{% endif %}>Log</a>
+      <a href="{{ '/methodology' | relative_url }}"{% if page.url contains '/methodology' %} class="on"{% endif %}>Rules</a>
     </nav>
   </div>
 </header>

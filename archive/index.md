@@ -23,13 +23,13 @@ title: Daily log
 <div class="runrow"><span class="d">Mon, Dec 14</span><a href="2026-12-14-verdict.html">Live Verdict</a></div>
 <div class="runrow"><span class="d">Fri, Dec 11</span><a href="2026-12-11-verdict.html">Live Verdict</a></div>
 <div class="runrow"><span class="d">Thu, Dec 10</span><a href="2026-12-10-premarket.html">Premarket Plan</a><a href="2026-12-10-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Wed, Dec 09</span><a href="2026-12-09-premarket.html">Premarket Plan</a><a href="2026-12-09-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Tue, Dec 08</span><a href="2026-12-08-premarket.html">Premarket Plan</a><a href="2026-12-08-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Mon, Dec 07</span><a href="2026-12-07-premarket.html">Premarket Plan</a><a href="2026-12-07-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Fri, Dec 04</span><a href="2026-12-04-premarket.html">Premarket Plan</a><a href="2026-12-04-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Thu, Dec 03</span><a href="2026-12-03-premarket.html">Premarket Plan</a><a href="2026-12-03-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Wed, Dec 02</span><a href="2026-12-02-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Tue, Dec 01</span><a href="2026-12-01-premarket.html">Premarket Plan</a><a href="2026-12-01-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Wed, Dec 9</span><a href="2026-12-09-premarket.html">Premarket Plan</a><a href="2026-12-09-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Tue, Dec 8</span><a href="2026-12-08-premarket.html">Premarket Plan</a><a href="2026-12-08-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Mon, Dec 7</span><a href="2026-12-07-premarket.html">Premarket Plan</a><a href="2026-12-07-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Fri, Dec 4</span><a href="2026-12-04-premarket.html">Premarket Plan</a><a href="2026-12-04-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Thu, Dec 3</span><a href="2026-12-03-premarket.html">Premarket Plan</a><a href="2026-12-03-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Wed, Dec 2</span><a href="2026-12-02-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Tue, Dec 1</span><a href="2026-12-01-premarket.html">Premarket Plan</a><a href="2026-12-01-verdict.html">Live Verdict</a></div>
 <div class="runrow"><span class="d">Mon, Nov 30</span><a href="2026-11-30-premarket.html">Premarket Plan</a><a href="2026-11-30-verdict.html">Live Verdict</a></div>
 <div class="runrow"><span class="d">Fri, Nov 27</span><a href="2026-11-27-premarket.html">Premarket Plan</a><a href="2026-11-27-verdict.html">Live Verdict</a></div>
 <div class="runrow"><span class="d">Wed, Nov 25</span><a href="2026-11-25-premarket.html">Premarket Plan</a><a href="2026-11-25-verdict.html">Live Verdict</a></div>
@@ -44,12 +44,12 @@ title: Daily log
 <div class="runrow"><span class="d">Thu, Nov 12</span><a href="2026-11-12-premarket.html">Premarket Plan</a><a href="2026-11-12-verdict.html">Live Verdict</a></div>
 <div class="runrow"><span class="d">Wed, Nov 11</span><a href="2026-11-11-premarket.html">Premarket Plan</a><a href="2026-11-11-verdict.html">Live Verdict</a></div>
 <div class="runrow"><span class="d">Tue, Nov 10</span><a href="2026-11-10-premarket.html">Premarket Plan</a></div>
-<div class="runrow"><span class="d">Mon, Nov 09</span><a href="2026-11-09-premarket.html">Premarket Plan</a><a href="2026-11-09-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Fri, Nov 06</span><a href="2026-11-06-premarket.html">Premarket Plan</a><a href="2026-11-06-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Thu, Nov 05</span><a href="2026-11-05-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Wed, Nov 04</span><a href="2026-11-04-premarket.html">Premarket Plan</a><a href="2026-11-04-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Tue, Nov 03</span><a href="2026-11-03-premarket.html">Premarket Plan</a><a href="2026-11-03-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Mon, Nov 02</span><a href="2026-11-02-premarket.html">Premarket Plan</a><a href="2026-11-02-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Mon, Nov 9</span><a href="2026-11-09-premarket.html">Premarket Plan</a><a href="2026-11-09-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Fri, Nov 6</span><a href="2026-11-06-premarket.html">Premarket Plan</a><a href="2026-11-06-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Thu, Nov 5</span><a href="2026-11-05-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Wed, Nov 4</span><a href="2026-11-04-premarket.html">Premarket Plan</a><a href="2026-11-04-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Tue, Nov 3</span><a href="2026-11-03-premarket.html">Premarket Plan</a><a href="2026-11-03-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Mon, Nov 2</span><a href="2026-11-02-premarket.html">Premarket Plan</a><a href="2026-11-02-verdict.html">Live Verdict</a></div>
 <div class="runrow"><span class="d">Fri, Oct 30</span><a href="2026-10-30-premarket.html">Premarket Plan</a><a href="2026-10-30-verdict.html">Live Verdict</a></div>
 <div class="runrow"><span class="d">Thu, Oct 29</span><a href="2026-10-29-premarket.html">Premarket Plan</a><a href="2026-10-29-verdict.html">Live Verdict</a></div>
 <div class="runrow"><span class="d">Wed, Oct 28</span><a href="2026-10-28-verdict.html">Live Verdict</a></div>
@@ -65,8 +65,8 @@ title: Daily log
 <div class="runrow"><span class="d">Wed, Oct 14</span><a href="2026-10-14-premarket.html">Premarket Plan</a><a href="2026-10-14-verdict.html">Live Verdict</a></div>
 <div class="runrow"><span class="d">Tue, Oct 13</span><a href="2026-10-13-premarket.html">Premarket Plan</a><a href="2026-10-13-verdict.html">Live Verdict</a></div>
 <div class="runrow"><span class="d">Mon, Oct 12</span><a href="2026-10-12-premarket.html">Premarket Plan</a><a href="2026-10-12-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Fri, Oct 09</span><a href="2026-10-09-premarket.html">Premarket Plan</a><a href="2026-10-09-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Thu, Oct 08</span><a href="2026-10-08-premarket.html">Premarket Plan</a><a href="2026-10-08-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Wed, Oct 07</span><a href="2026-10-07-premarket.html">Premarket Plan</a><a href="2026-10-07-verdict.html">Live Verdict</a></div>
-<div class="runrow"><span class="d">Tue, Oct 06</span><a href="2026-10-06-premarket.html">Premarket Plan</a><a href="2026-10-06-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Fri, Oct 9</span><a href="2026-10-09-premarket.html">Premarket Plan</a><a href="2026-10-09-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Thu, Oct 8</span><a href="2026-10-08-premarket.html">Premarket Plan</a><a href="2026-10-08-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Wed, Oct 7</span><a href="2026-10-07-premarket.html">Premarket Plan</a><a href="2026-10-07-verdict.html">Live Verdict</a></div>
+<div class="runrow"><span class="d">Tue, Oct 6</span><a href="2026-10-06-premarket.html">Premarket Plan</a><a href="2026-10-06-verdict.html">Live Verdict</a></div>
 </div>

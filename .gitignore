@@ -9,3 +9,4 @@ positions*.json
 *.pem
 _redacted*.md
 redacted*.md
+__pycache__/

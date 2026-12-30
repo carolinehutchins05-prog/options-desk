@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Premarket Plan, 2026-12-30"
+updated: "8:39 AM ET"
 ---
 
 # Premarket Calls and Puts, December 30, 2026

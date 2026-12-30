@@ -13,3 +13,7 @@ exclude:
   - options_card.py
   - publish_board.sh
   - build_board.py
+  - desk.py
+  - home.template.html
+  - clean_for_web.py
+  - tests

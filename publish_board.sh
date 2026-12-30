@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 python3 build_board.py data/board.json best-options.html
-if grep -qIE '487766214|434964649|607733078|bot[0-9]{8,}|TELEGRAM_[A-Z_]*=|AAE[A-Za-z0-9_-]{30,}' data/board.json best-options.html; then
+if grep -qIE '(^|[^0-9,.$])[0-9]{9}([^0-9,.]|$)|bot[0-9]{8,}|TELEGRAM_[A-Z_]*=|AAE[A-Za-z0-9_-]{30,}' data/board.json best-options.html; then
   echo "REFUSED: account number or credential found. Nothing published." >&2; exit 2
 fi
 git pull -q --rebase --autostash origin main || true

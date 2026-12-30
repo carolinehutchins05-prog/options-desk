@@ -11,8 +11,8 @@ d = json.load(open(src))
 e = html.escape
 stamp = datetime.now(ZoneInfo("America/New_York")).strftime("%a %b %-d, %-I:%M %p ET")
 
-NAV = [("Best Options", "/options-desk/best-options/"), ("Week Ahead", "/options-desk/week-ahead/"), ("Daily log", "/options-desk/archive/"),
-       ("Research", "/options-desk/research/"), ("Methodology", "/options-desk/methodology")]
+NAV = [("Today", "/options-desk/"), ("Best options", "/options-desk/best-options/"), ("Week", "/options-desk/week-ahead/"),
+       ("Log", "/options-desk/archive/"), ("Rules", "/options-desk/methodology")]
 
 def chip(label, val):
     return f'<span class="chip"><b>{e(label)}</b>{e(val)}</span>' if val else ""
@@ -66,7 +66,7 @@ spot = "".join(f'''<div class="spot"><div class="spot-top"><b>{e(s["ticker"])}</
   <p class="note">{e(s["watch"])}</p></div>''' for s in d["spotlight"])
 tabs = '<button class="tab on" data-f="all" aria-pressed="true">Full week</button>' + "".join(
     f'<button class="tab" data-f="{e(x["key"])}" aria-pressed="false">{e(x["short"])}<small>{e(x["date"])}</small></button>' for x in d["days"])
-nav = "".join(f'<a href="{u}"{" class=on" if t == "Week Ahead" else ""}>{t}</a>' for t, u in NAV)
+nav = "".join(f'<a href="{u}"{" class=on" if t == "Week" else ""}>{t}</a>' for t, u in NAV)
 notes = "".join(f"<p>{e(n)}</p>" for n in d["notes"])
 h = d["headline"]
 

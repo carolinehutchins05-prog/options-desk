@@ -9,8 +9,8 @@ dst = sys.argv[2] if len(sys.argv) > 2 else "best-options.html"
 b = json.load(open(src))
 e = html.escape
 
-NAV = [("Best Options", "/options-desk/best-options/"), ("Week Ahead", "/options-desk/week-ahead/"), ("Daily log", "/options-desk/archive/"),
-       ("Research", "/options-desk/research/"), ("Methodology", "/options-desk/methodology")]
+NAV = [("Today", "/options-desk/"), ("Best options", "/options-desk/best-options/"), ("Week", "/options-desk/week-ahead/"),
+       ("Log", "/options-desk/archive/"), ("Rules", "/options-desk/methodology")]
 
 def usd(x):
     x = round(x)
@@ -72,7 +72,7 @@ core = section("Core calls", "The strictest list: 45 to 75 days, spread 3% or le
                "Nothing passes the core rules right now." if spy["above"] else "Core calls are off while the S&P 500 is below its 200 day average.")
 tact_c = section("Tactical calls", "Looser on timing and price: 21 to 75 days, spread 4% or less, break even within 5%. For a quick trade.", b["calls_tactical"], "No tactical calls pass right now.")
 tact_p = section("Tactical puts", "Stocks below their 50 day average. Puts are tactical only: in the backtest, trend puts lost money on average, so keep them short and small.", b["puts_tactical"], "No puts pass right now.")
-nav = "".join(f'<a href="{u}"{" class=on" if t == "Best Options" else ""}>{t}</a>' for t, u in NAV)
+nav = "".join(f'<a href="{u}"{" class=on" if t == "Best options" else ""}>{t}</a>' for t, u in NAV)
 
 page = f'''---
 layout: none

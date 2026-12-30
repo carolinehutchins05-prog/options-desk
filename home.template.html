@@ -1,0 +1,53 @@
+---
+layout: null
+permalink: /
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Options Desk</title>
+<meta name="description" content="Today's calls and puts, market news, sector outlook and unusual options flow on one page.">
+<meta name="apple-mobile-web-app-title" content="Options Desk">
+<meta name="theme-color" content="#0f1b2d">
+<link rel="apple-touch-icon" href="/options-desk/assets/icon-180.png">
+<link rel="icon" type="image/png" href="/options-desk/assets/icon-180.png">
+<link rel="manifest" href="/options-desk/assets/site.webmanifest">
+<link rel="stylesheet" href="/options-desk/assets/home.css?v={{V}}">
+</head>
+<body>
+<div class="top"><div class="w">
+<h1>Options Desk</h1>
+<nav aria-label="More pages"><a href="best-options/">Best options</a><a href="week-ahead/">Week</a><a href="archive/">Log</a><a href="methodology">Rules</a></nav>
+</div></div>
+<main class="w">
+<section class="gate {{LEVEL}}"><h2><i></i>{{LEVELTEXT}}</h2><ul>{{GATE}}</ul></section>
+<div class="tabs" role="tablist" aria-label="Sections">
+<button role="tab" id="t-picks" aria-controls="picks" aria-selected="true">Picks</button>
+<button role="tab" id="t-news" aria-controls="news" aria-selected="false">News</button>
+<button role="tab" id="t-sectors" aria-controls="sectors" aria-selected="false">Sectors</button>
+<button role="tab" id="t-whales" aria-controls="whales" aria-selected="false">Whales</button>
+</div>
+<section class="panel on" id="picks" role="tabpanel" aria-labelledby="t-picks">
+<div class="ph"><h2>Calls and puts</h2>{{STAMP}}</div>
+<div class="filter" role="group" aria-label="Show"><button type="button" data-f="all" aria-pressed="true">All {{ALL}}</button><button type="button" data-f="call" aria-pressed="false">Calls {{CALLS}}</button><button type="button" data-f="put" aria-pressed="false">Puts {{PUTS}}</button></div>
+<div class="grid">
+{{CARDS}}
+</div>
+<details class="lead"><summary>Read before you trade</summary><ul>{{LEAD}}</ul><p><a href="{{LOG}}">Full write up, with every reject</a></p></details>
+</section>
+{{NEWS}}
+{{SECTORS}}
+{{WHALES}}
+<section class="ask" id="ask">
+<h2>Ask Claude</h2>
+<form id="askf"><label class="sr" for="q">Your question</label><textarea id="q" rows="2" placeholder="Is AMZN still a good call?"></textarea><button type="submit">Ask</button></form>
+<div class="chips"><button type="button" data-q="Give me the best calls and puts right now.">Calls and puts now</button><button type="button" data-q="Is there a niche stock that truly sticks out today? Say no if nothing does.">Anything niche?</button><button type="button" data-q="What changed in the market since this morning, and does it change today's picks?">What changed?</button></div>
+<p class="fine">Opens Claude with your rules filled in. Tap send there.</p>
+</section>
+</main>
+<footer class="w"><p>Not investment advice. A personal research log with no account or position data. <a href="research/">Research</a></p></footer>
+<script src="/options-desk/assets/home.js?v={{V}}"></script>
+</body>
+</html>
