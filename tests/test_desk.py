@@ -27,6 +27,18 @@ class Privacy(unittest.TestCase):
         out = desk.redact("- {{ site.x }} {% include y %}")
         self.assertNotIn("{{", out); self.assertNotIn("{%", out)
 
+class Render(unittest.TestCase):
+    def test_italic(self):
+        self.assertIn("<i>Late edition.</i>", desk.md("*Late edition.*"))
+        self.assertNotIn("<i>", desk.md("2 * 3 * 4"))
+
+    def test_sector_table(self):
+        t = "| Sector | ETF | Last session | 3 months | Call | Conviction |\n|---|---|---|---|---|---|\n| Energy | **XLE** | +1.3% | +2.6% | Neutral | Low |"
+        out = desk.md(t)
+        self.assertEqual(out.count("<th>"), 4)
+        self.assertIn("<b>XLE</b> Energy</td><td>Neutral, low", out)
+        self.assertEqual(desk.md("| A | B |\n|---|---|\n| 1 | 2 |").count("<th>"), 2)
+
 class Parse(unittest.TestCase):
     def test_pick_fields(self):
         p = desk.picks("# T\n\n" + PICK)[0]

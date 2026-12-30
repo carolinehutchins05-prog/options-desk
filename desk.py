@@ -116,6 +116,7 @@ def publish(kind, date, src, source, now):
 def inline(s):
     s = html.escape(s, quote=False)
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
+    s = re.sub(r"(?<![*\w])\*(?![*\s])([^*]+?)(?<!\s)\*(?![*\w])", r"<i>\1</i>", s)
     s = re.sub(r"\[([^\]]+)\]\((https://[^)\s\"<>]+)\)", r'<a href="\2" rel="noopener">\1</a>', s)
     return color(s)
 
@@ -123,6 +124,19 @@ def inline(s):
 def color(s):
     s = re.sub(r"(?<![\w$.])(\+\d[\d,.]*%)", r'<span class="up">\1</span>', s)
     return re.sub(r"(?<![\w$.])([\u2212-]\d[\d,.]*%)", r'<span class="dn">\1</span>', s)
+
+
+def compact(rows):
+    """Fit the six column sector table on a phone: Sector, Call, then the moves."""
+    cells = [[c.strip() for c in r.strip().strip("|").split("|")] for r in rows]
+    head = [c.lower() for c in cells[0]]
+    if not {"sector", "etf", "call", "conviction"} <= set(head) or any(len(c) != len(head) for c in cells):
+        return rows
+    s, e, c, v = (head.index(k) for k in ("sector", "etf", "call", "conviction"))
+    rest = [i for i in range(len(head)) if i not in (s, e, c, v)]
+    out = [["Sector", "Call"] + [cells[0][i] for i in rest], ["---"] * (2 + len(rest))]
+    out += [[f"{r[e]} {r[s]}", f"{r[c]}, {r[v].lower()}"] + [r[i] for i in rest] for r in cells[2:]]
+    return ["| " + " | ".join(r) + " |" for r in out]
 
 
 def md(text):
@@ -136,6 +150,11 @@ def md(text):
         l = lines[i].rstrip()
         if l.lstrip().startswith("|") and i + 1 < len(lines) and re.fullmatch(r"\s*\|[\s:\-|]+\|\s*", lines[i + 1]):
             end()
+            n = i
+            while n < len(lines) and lines[n].lstrip().startswith("|"):
+                n += 1
+            lines[i:n] = compact(lines[i:n])
+            l = lines[i]
             row = lambda r, t: "<tr>" + "".join(f"<{t}>{inline(c.strip())}</{t}>" for c in r.strip().strip("|").split("|")) + "</tr>"
             out.append('<div class="tbl"><table><thead>' + row(l, "th") + "</thead><tbody>")
             i += 2
