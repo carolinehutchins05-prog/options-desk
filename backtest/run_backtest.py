@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Backtest of the Options Desk screen against the S&P 500.
+"""Backtest of the Hutchins Market Research screen against the S&P 500.
 
 Everything below is fixed BEFORE any result is seen. Nothing is tuned.
 

@@ -84,7 +84,7 @@ title: Best Options
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Best Options &middot; Options Desk</title>
+<title>Best Options &middot; Hutchins Market Research</title>
 <meta name="description" content="The most liquid calls and puts ranked by estimated return on a normal move, refreshed each trading day.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -94,7 +94,7 @@ title: Best Options
 </head>
 <body>
 <header class="top"><div class="bar">
-  <a class="brand" href="/options-desk/"><span class="logo">OD</span>Options Desk</a>
+  <a class="brand" href="/options-desk/"><span class="logo">HM</span>Hutchins Market Research</a>
   <nav>{nav}</nav>
 </div></header>
 <main class="shell">

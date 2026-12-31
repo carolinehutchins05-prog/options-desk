@@ -1,26 +1,28 @@
 <div align="center">
 
-# Options Desk
+# Hutchins Market Research
 
-**A daily research desk for single leg calls, built to be tested and to say "no" most days.**
+**A daily research desk for single leg options, built to be tested and to say "no" most days.**
 
 [![Live site](https://img.shields.io/badge/live%20site-open-1d4ed8?style=for-the-badge&labelColor=101828)](https://carolinehutchins05-prog.github.io/options-desk/)
 [![Week ahead](https://img.shields.io/badge/this%20week-calendar-1d4ed8?style=for-the-badge&labelColor=101828)](https://carolinehutchins05-prog.github.io/options-desk/week-ahead/)
 [![Best options](https://img.shields.io/badge/best%20options-today-1d4ed8?style=for-the-badge&labelColor=101828)](https://carolinehutchins05-prog.github.io/options-desk/best-options/)
 [![Backtest](https://img.shields.io/badge/backtest-S%26P%20500-1d4ed8?style=for-the-badge&labelColor=101828)](https://carolinehutchins05-prog.github.io/options-desk/research/backtest.html)
 
-<img src="docs/home.png" alt="The Options Desk front page" width="760">
+<img src="docs/home.png" alt="The Hutchins Market Research front page" width="760">
 
 </div>
 
 ## What it is
 
-Every weekday two automated passes screen the S&P 500 for liquid, trend aligned call options, then publish what passed, what failed and why. Most days nothing clears, and that is the intended result. Nothing here is a trade recommendation, it is a public research log.
+Every weekday automated runs screen the market for liquid, trend aligned options, then publish what passed, what failed and why. Most days nothing clears, and that is the intended result. Nothing here is a trade recommendation, it is a public research log.
 
 | Run | Time, ET | Output |
 |---|---|---|
-| Premarket plan | 8:36 | Candidates with trend check, dated catalyst and a provisional contract |
-| Live verdict | 10:11 | The same candidates regraded on live chains, with entry, stop and target |
+| News, sectors and options flow | 7:10 | Market digest, a call on each sector, and new options positions confirmed by open interest |
+| Premarket plan | 8:25 | Candidates with trend check, dated catalyst and a provisional contract |
+| Live verdict | 9:50 | The same candidates regraded on live chains, with entry, stop and target |
+| Options flow | 12:05 and 4:20 | What large traders bought and sold, midday and after the close |
 
 When a contract clears every gate, its heading gets a **View more** card that shows the dollar gain or loss for one contract at a range of stock moves.
 
@@ -40,7 +42,7 @@ Fourteen gates, all of which must pass. The reason behind each one is on the [me
 The rules were backtested on 503 S&P 500 stocks over ten years, with the index as the benchmark. The honest summary:
 
 - The trend gate alone matched the index, so it is a filter and not an edge.
-- Trend based puts lost money in both halves of the sample and are now off.
+- Trend based puts lost money in both halves of the sample, so puts are tactical only and kept small.
 - After costs the calls come out near breakeven, and the spread is what decides it.
 - The current rules shrink the worst trades and lose less, but the gain is small and not proven.
 

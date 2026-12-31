@@ -1,5 +1,5 @@
 #!/bin/bash
-# Publish one run to the public Options Desk site.
+# Publish one run to the public Hutchins Market Research site.
 # Usage: publish.sh KIND YYYY-MM-DD body.md
 # KIND: news, sectors, premarket, verdict, whales-premarket, whales-midday, whales-close
 # The body must already be free of positions, sizing and account data. desk.py checks again.

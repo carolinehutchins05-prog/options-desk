@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Options Desk site tool. Works on Python 3.9 and later, standard library only.
+"""Hutchins Market Research site tool. Works on Python 3.9 and later, standard library only.
 
   desk.py publish KIND YYYY-MM-DD body.md   redact, write archive page, rebuild home and log
   desk.py build                             rebuild home and log only
