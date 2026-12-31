@@ -278,7 +278,7 @@ def regime(body):
     return level, gate
 
 
-CSS_JS_V = "4"
+CSS_JS_V = "5"
 
 
 def latest(kinds):
@@ -302,11 +302,22 @@ def stamp(p):
     return f'<span class="stamp" data-day="{p["day"]}">{LABEL[p["kind"]]} &middot; {nice(p["day"])}{" &middot; " + html.escape(t) if t else ""}</span>'
 
 
+# Usual publish times. Keep in step with the scheduled runs.
+SCHED = {
+    "PICKS": "8:25 AM and 9:50 AM", "NEWS": "7:10 AM",
+    "SECTORS": "7:10 AM", "WHALES": "7:10 AM, 12:05 PM and 4:20 PM",
+}
+
+
+def sched(key):
+    return f'<p class="sched">Updates around {SCHED[key]} ET on market days</p>'
+
+
 def panel(id_, title, p, empty):
     if not p:
         inner = f'<p class="empty">{empty}</p>'
     else:
-        inner = f'<div class="ph"><h2>{title}</h2>{stamp(p)}</div><div class="prose">{md(p["body"])}</div>'
+        inner = f'<div class="ph"><h2>{title}</h2>{stamp(p)}</div>{sched(id_.upper())}<div class="prose">{md(p["body"])}</div>'
     return f'<section class="panel" id="{id_}" role="tabpanel" aria-labelledby="t-{id_}">{inner}</section>'
 
 
@@ -321,7 +332,7 @@ def build_home():
     page = (ROOT / "home.template.html").read_text(encoding="utf-8")
     rep = {
         "V": CSS_JS_V, "LEVEL": lv, "LEVELTEXT": lvtext, "GATE": "".join(f"<li>{inline(b)}</li>" for b in gate),
-        "STAMP": stamp(p) if p else "", "LEAD": "".join(f"<li>{inline(b)}</li>" for b in lead),
+        "STAMP": stamp(p) if p else "", "SCHED": sched("PICKS"), "LEAD": "".join(f"<li>{inline(b)}</li>" for b in lead),
         "ALL": str(len(ps)), "CALLS": str(calls), "PUTS": str(len(ps) - calls), "CARDS": cards,
         "LOG": p["url"] if p else "archive/",
         "NEWS": panel("news", "Market news", latest(["news"]), "The first news digest arrives with the next morning run."),

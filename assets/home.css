@@ -91,3 +91,5 @@ summary{cursor:pointer;color:var(--link);font-size:14.5px;font-weight:600;paddin
 .fine{font-size:13px;color:var(--mut);margin-top:8px}
 footer{color:var(--mut);font-size:13px;padding-top:8px!important;padding-bottom:calc(28px + env(safe-area-inset-bottom))!important}
 @media(max-width:480px){.top .w{padding-bottom:4px}}
+.sched{font-size:13px;color:var(--mut);margin:-4px 0 10px}
+.times{margin-bottom:12px}.times summary{cursor:pointer;padding:6px 0;font-weight:600}.times td{padding:4px 14px 4px 0;vertical-align:top}.times td:first-child{white-space:nowrap;font-weight:600}

@@ -31,6 +31,7 @@ permalink: /
 </div>
 <section class="panel on" id="picks" role="tabpanel" aria-labelledby="t-picks">
 <div class="ph"><h2>Calls and puts</h2>{{STAMP}}</div>
+{{SCHED}}
 <div class="filter" role="group" aria-label="Show"><button type="button" data-f="all" aria-pressed="true">All {{ALL}}</button><button type="button" data-f="call" aria-pressed="false">Calls {{CALLS}}</button><button type="button" data-f="put" aria-pressed="false">Puts {{PUTS}}</button></div>
 <div class="grid">
 {{CARDS}}
@@ -47,7 +48,15 @@ permalink: /
 <p class="fine">Opens Claude with your rules filled in. Tap send there.</p>
 </section>
 </main>
-<footer class="w"><p>Not investment advice. A personal research log with no account or position data. <a href="research/">Research</a></p></footer>
+<footer class="w"><details class="times"><summary>When everything updates</summary><table><tbody>
+<tr><td>7:10 AM</td><td>News, sectors, whales premarket</td></tr>
+<tr><td>8:25 AM</td><td>Premarket calls and puts</td></tr>
+<tr><td>9:50 AM</td><td>Live calls and puts</td></tr>
+<tr><td>12:05 PM</td><td>Whales midday</td></tr>
+<tr><td>4:20 PM</td><td>Whales after the close</td></tr>
+<tr><td>Around 5 PM</td><td>Best options</td></tr>
+<tr><td>Wed and Sun</td><td>Week ahead</td></tr>
+</tbody></table><p>Usual times, Eastern, on days the market is open.</p></details><p>Not investment advice. A personal research log with no account or position data. <a href="research/">Research</a></p></footer>
 <script src="/options-desk/assets/home.js?v={{V}}"></script>
 </body>
 </html>
