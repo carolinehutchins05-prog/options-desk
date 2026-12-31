@@ -64,7 +64,8 @@ A dashboard of the week's economic releases, earnings reports and how markets co
 
 | Path | What it is |
 |---|---|
-| `index.md`, `methodology.md`, `research/` | The site pages |
+| `desk.py`, `home.template.html` | Builds the front page and daily log, with redaction |
+| `methodology.md`, `research/` | The site pages |
 | `archive/` | Every daily run, generated |
 | `week-ahead.html`, `data/week.json` | The Week Ahead page and the data it is built from |
 | `best-options.html`, `build_board.py` | The Best Options board and its builder |
