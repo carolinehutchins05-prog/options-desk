@@ -22,7 +22,8 @@ Every weekday automated runs screen the market for liquid, trend aligned options
 | News, sectors and options flow | 7:10 | Market digest, a call on each sector, and new options positions confirmed by open interest |
 | Premarket plan | 8:25 | Candidates with trend check, dated catalyst and a provisional contract |
 | Live verdict | 9:50 | The same candidates regraded on live chains, with entry, stop and target |
-| Options flow | 12:05 and 4:20 | What large traders bought and sold, midday and after the close |
+| Intraday refresh | 10:30, 12:00, 1:30, 2:00, 3:15 | Picks regraded at current prices, with fresh news and options flow |
+| After the close | 4:20 | What large traders bought and sold |
 
 When a contract clears every gate, its heading gets a **View more** card that shows the dollar gain or loss for one contract at a range of stock moves.
 

@@ -304,8 +304,8 @@ def stamp(p):
 
 # Usual publish times. Keep in step with the scheduled runs.
 SCHED = {
-    "PICKS": "8:25 and 9:50 AM, then hourly to 3:55 PM", "NEWS": "7:10 AM, then hourly 10:55 AM to 3:55 PM",
-    "SECTORS": "7:10 AM", "WHALES": "7:10 AM, hourly 10:55 AM to 3:55 PM, and 4:20 PM",
+    "PICKS": "8:25, 9:50 and 10:30 AM, 12:00, 1:30, 2:00 and 3:15 PM", "NEWS": "7:10 and 10:30 AM, 12:00, 1:30, 2:00 and 3:15 PM",
+    "SECTORS": "7:10 AM", "WHALES": "7:10 and 10:30 AM, 12:00, 1:30, 2:00, 3:15 and 4:20 PM",
 }
 
 
