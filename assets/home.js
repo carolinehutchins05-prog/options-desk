@@ -41,4 +41,20 @@
   }
   document.getElementById('askf').addEventListener('submit', function (e) { e.preventDefault(); ask(document.getElementById('q').value); });
   $('.chips button,.askit').forEach(function (b) { b.addEventListener('click', function () { ask(b.dataset.q); }); });
+
+  // A phone can keep an old copy open for hours. Look for a newer one on open, on return, and every 5 minutes.
+  var mine = +document.body.dataset.build, last = 0;
+  function check() {
+    if (document.hidden || Date.now() - last < 60000) return;
+    last = Date.now();
+    fetch(location.pathname + '?t=' + last, { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
+      var m = h.match(/data-build="(\d+)"/), box = document.getElementById('q');
+      if (!m || +m[1] <= mine || box.value.trim() || document.activeElement === box) return;
+      if (location.search === '?b=' + m[1]) return;
+      location.replace(location.pathname + '?b=' + m[1] + location.hash);
+    }).catch(function () {});
+  }
+  check(); setInterval(check, 300000);
+  document.addEventListener('visibilitychange', check);
+  window.addEventListener('pageshow', check);
 })();

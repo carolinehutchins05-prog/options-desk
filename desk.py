@@ -278,7 +278,7 @@ def regime(body):
     return level, gate
 
 
-CSS_JS_V = "5"
+CSS_JS_V = "6"
 
 
 def latest(kinds):
@@ -304,8 +304,8 @@ def stamp(p):
 
 # Usual publish times. Keep in step with the scheduled runs.
 SCHED = {
-    "PICKS": "8:25 AM and 9:50 AM", "NEWS": "7:10 AM",
-    "SECTORS": "7:10 AM", "WHALES": "7:10 AM, 12:05 PM and 4:20 PM",
+    "PICKS": "8:25 and 9:50 AM, then hourly to 3:55 PM", "NEWS": "7:10 AM, then hourly 10:55 AM to 3:55 PM",
+    "SECTORS": "7:10 AM", "WHALES": "7:10 AM, hourly 10:55 AM to 3:55 PM, and 4:20 PM",
 }
 
 
@@ -321,6 +321,17 @@ def panel(id_, title, p, empty):
     return f'<section class="panel" id="{id_}" role="tabpanel" aria-labelledby="t-{id_}">{inner}</section>'
 
 
+def build_id(pages):
+    """Newest publish time as a number, so an open page can tell when it is out of date."""
+    best = 0
+    for p in pages:
+        m = p and re.search(r"(\d+):(\d\d) ([AP])M", p["meta"].get("updated") or "")
+        if m:
+            h = int(m[1]) % 12 + (12 if m[3] == "P" else 0)
+            best = max(best, int(p["day"].replace("-", "") + f"{h:02d}{m[2]}"))
+    return str(best)
+
+
 def build_home():
     p = latest(["verdict", "premarket"])
     ps = picks(p["body"]) if p else []
@@ -331,7 +342,7 @@ def build_home():
     whales = latest(["whales"])
     page = (ROOT / "home.template.html").read_text(encoding="utf-8")
     rep = {
-        "V": CSS_JS_V, "LEVEL": lv, "LEVELTEXT": lvtext, "GATE": "".join(f"<li>{inline(b)}</li>" for b in gate),
+        "V": CSS_JS_V, "BUILD": build_id([p, whales, latest(["news"]), latest(["sectors"])]), "LEVEL": lv, "LEVELTEXT": lvtext, "GATE": "".join(f"<li>{inline(b)}</li>" for b in gate),
         "STAMP": stamp(p) if p else "", "SCHED": sched("PICKS"), "LEAD": "".join(f"<li>{inline(b)}</li>" for b in lead),
         "ALL": str(len(ps)), "CALLS": str(calls), "PUTS": str(len(ps) - calls), "CARDS": cards,
         "LOG": p["url"] if p else "archive/",

@@ -39,6 +39,13 @@ class Render(unittest.TestCase):
         self.assertIn("<b>XLE</b> Energy</td><td>Neutral, low", out)
         self.assertEqual(desk.md("| A | B |\n|---|---|\n| 1 | 2 |").count("<th>"), 2)
 
+class Build(unittest.TestCase):
+    def test_build_id(self):
+        f = lambda d, t: {"day": d, "meta": {"updated": t}}
+        ids = [int(desk.build_id([f(d, t)])) for d, t in (("2026-12-31", "9:51 AM ET"), ("2026-12-31", "12:04 PM ET"), ("2026-12-31", "3:51 PM ET"), ("2027-01-04", "7:07 AM ET"))]
+        self.assertEqual(ids, sorted(ids)); self.assertEqual(ids[0], 202612310951)
+        self.assertEqual(desk.build_id([None]), "0")
+
 class Parse(unittest.TestCase):
     def test_pick_fields(self):
         p = desk.picks("# T\n\n" + PICK)[0]
